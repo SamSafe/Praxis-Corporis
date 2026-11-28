@@ -1,7 +1,7 @@
 {
   "female": {
-    "sha256": "c6b2e8c8683513a6fb240167a0f289716e19123752ee39fb802f585967b851ee",
-    "bytes": 140465200,
+    "sha256": "82673883ede81f654c219000bbc26ddb7091495664855aa7f0b3d91c4289063b",
+    "bytes": 143539604,
     "generator": "babylon.js glTF exporter for Autodesk MAYA 2022.2 v20211115.1",
     "anatomy_root": 0,
     "total_nodes": 1312,
@@ -244,8 +244,8 @@
     "note": "Source node counts are not verified anatomical coverage or clinical review."
   },
   "male": {
-    "sha256": "b93902655372d6e3f1b9c1a2b4d713b0495d77f82b82bc43ed5b1db71ff56178",
-    "bytes": 101654584,
+    "sha256": "fd8c62df20de260d9af1edaaec842b956b81cdcf47bf35d8367a1686f939aa74",
+    "bytes": 104472704,
     "generator": "babylon.js glTF exporter for Autodesk MAYA 2022.2 v20211115.1",
     "anatomy_root": 115,
     "total_nodes": 1273,

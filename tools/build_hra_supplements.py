@@ -7,6 +7,10 @@ landmarks; see docs/audit/HRA_SUPPLEMENTS.md). This tool appends their nodes, me
 materials and buffer data after the United body's own, so every existing node index,
 and so every catalogue ID, stays the same. Source files are unchanged; the
 supplemented body is a derived file.
+
+Parts traced from the Visible Human CT arrive without vertex normals, which the viewer
+then draws flat and unshaded. Smooth, area-weighted normals are computed from their
+triangles (whose winding faces outward) and appended as a NORMAL attribute.
 """
 
 from __future__ import annotations
@@ -16,6 +20,8 @@ import hashlib
 import json
 import pathlib
 import struct
+
+import numpy as np
 
 from glb_inventory import read_glb
 
@@ -40,6 +46,56 @@ def verified(path: pathlib.Path, record: dict) -> None:
     payload = path.read_bytes()
     if len(payload) != record["bytes"] or hashlib.sha256(payload).hexdigest() != record["sha256"]:
         raise ValueError("Pinned file differs from the manifest: " + record["local_path"])
+
+
+COMPONENTS = {"SCALAR": 1, "VEC3": 3}
+TYPES = {5121: np.uint8, 5123: np.uint16, 5125: np.uint32, 5126: np.float32}
+
+
+def read_accessor(document: dict, extra: bytes, index: int) -> np.ndarray:
+    accessor = document["accessors"][index]
+    view = document["bufferViews"][accessor["bufferView"]]
+    dtype = np.dtype(TYPES[accessor["componentType"]])
+    width = COMPONENTS[accessor["type"]]
+    if view.get("byteStride", dtype.itemsize * width) != dtype.itemsize * width:
+        raise ValueError("Interleaved accessors are unsupported")
+    start = view.get("byteOffset", 0) + accessor.get("byteOffset", 0)
+    return np.frombuffer(extra, dtype, accessor["count"] * width, start).reshape(-1, width)
+
+
+def smooth_normals(positions: np.ndarray, faces: np.ndarray) -> np.ndarray:
+    """Area-weighted vertex normals from the triangles' winding (outward for these meshes)."""
+    corners = positions.astype(np.float64)[faces]
+    weighted = np.cross(corners[:, 1] - corners[:, 0], corners[:, 2] - corners[:, 0])
+    normals = np.zeros((len(positions), 3))
+    for k in range(3):
+        np.add.at(normals, faces[:, k], weighted)
+    length = np.linalg.norm(normals, axis=1)
+    normals[length > 0] /= length[length > 0, None]
+    normals[length == 0] = (0.0, 1.0, 0.0)
+    return normals.astype(np.float32)
+
+
+def add_normals(document: dict, extra: bytes) -> bytes:
+    """Append a NORMAL accessor to every triangle primitive that has none."""
+    added = bytearray(extra)
+    for mesh in document.get("meshes", []):
+        for primitive in mesh["primitives"]:
+            if "NORMAL" in primitive["attributes"] or primitive.get("mode", 4) != 4:
+                continue
+            positions = read_accessor(document, extra, primitive["attributes"]["POSITION"])
+            if "indices" in primitive:
+                faces = read_accessor(document, extra, primitive["indices"]).reshape(-1, 3).astype(np.int64)
+            else:
+                faces = np.arange(len(positions)).reshape(-1, 3)
+            normals = smooth_normals(positions, faces)
+            added.extend(b"\0" * (-len(added) % 4))
+            document["bufferViews"].append({"buffer": 0, "byteOffset": len(added), "byteLength": normals.nbytes, "target": 34962})
+            added.extend(normals.tobytes())
+            document["accessors"].append({"bufferView": len(document["bufferViews"]) - 1, "componentType": 5126,
+                                          "count": len(normals), "type": "VEC3"})
+            primitive["attributes"]["NORMAL"] = len(document["accessors"]) - 1
+    return bytes(added)
 
 
 def append(base: dict, binary: bytearray, document: dict, extra: bytes) -> list[int]:
@@ -97,6 +153,7 @@ def build(body_id: str, anatomy_root: str) -> pathlib.Path:
             path = ROOT / record["local_path"]
             verified(path, record)
             document, extra = chunks(path)
+            extra = add_normals(document, extra)
             roots += append(base, binary, document, extra)
         if group.get("node_name"):
             base["nodes"].append({"name": group["node_name"], "children": roots,

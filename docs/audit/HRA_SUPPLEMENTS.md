@@ -54,6 +54,13 @@ female and 59 male records were added). `tools/build_sample_pack.py` then reads
 the supplemented file. `tools/build_full_body.py` adds the 4.3 meshes to the
 complete body, checking each file's hash and `File ID` header.
 
+The parts traced from the Visible Human CT carry no vertex normals, and the viewer drew
+them flat and unshaded: the traced ribs, shoulder bones, humeri, discs and muscles
+showed as solid silhouettes. Since 2026-11-28 the builder computes smooth,
+area-weighted normals from their triangles (all 126 female and 119 male such parts are
+indexed with outward winding) and appends them as a NORMAL attribute. Positions are
+unchanged.
+
 After building, `tools/skin_conform.py` pulls every part that pokes through the skin
 back just under it, in each supplemented body and the complete body. It moves vertex
 positions only, so node indices and catalogue IDs stay the same; see
