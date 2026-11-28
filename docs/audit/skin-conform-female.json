@@ -1,0 +1,458 @@
+{
+ "body": "female-supplemented.glb",
+ "sha256": "c6b2e8c8683513a6fb240167a0f289716e19123752ee39fb802f585967b851ee",
+ "bytes": 140465200,
+ "skin": "VH_F_skin",
+ "skin_surface": "closed",
+ "margin_mm": 1.0,
+ "side_radius_mm": 15.0,
+ "side_growth": 3.0,
+ "depth_min_mm": 3.0,
+ "depth_growth": 2.0,
+ "surface_parts_left": [],
+ "parts_outside_before": 37,
+ "parts_moved": 49,
+ "parts": [
+  {
+   "node": 1242,
+   "name": "VH_F_trapezius_L",
+   "label": "Left trapezius",
+   "outside_before_mm": 33.6,
+   "max_shift_mm": 34.6,
+   "vertices_moved": 564,
+   "vertices": 3996
+  },
+  {
+   "node": 1243,
+   "name": "VH_F_trapezius_R",
+   "label": "Right trapezius",
+   "outside_before_mm": 20.61,
+   "max_shift_mm": 28.15,
+   "vertices_moved": 504,
+   "vertices": 3998
+  },
+  {
+   "node": 1164,
+   "name": "VH_F_parotid_gland_R",
+   "label": "Right parotid gland",
+   "outside_before_mm": 14.45,
+   "max_shift_mm": 15.45,
+   "vertices_moved": 3002,
+   "vertices": 3002
+  },
+  {
+   "node": 1086,
+   "name": "VH_F_fat_L",
+   "label": "Interlobar adipose tissue of left mammary gland",
+   "outside_before_mm": 13.35,
+   "max_shift_mm": 14.35,
+   "vertices_moved": 14035,
+   "vertices": 33134
+  },
+  {
+   "node": 1095,
+   "name": "VH_F_fat_R",
+   "label": "Interlobar adipose tissue of right mammary gland",
+   "outside_before_mm": 12.53,
+   "max_shift_mm": 13.53,
+   "vertices_moved": 112255,
+   "vertices": 186580
+  },
+  {
+   "node": 1096,
+   "name": "VH_F_areolar_tubercles_R",
+   "label": "areolar tubercle",
+   "outside_before_mm": 11.37,
+   "max_shift_mm": 12.37,
+   "vertices_moved": 9737,
+   "vertices": 9737
+  },
+  {
+   "node": 1087,
+   "name": "VH_F_areolar_tubercles_L",
+   "label": "areolar tubercle",
+   "outside_before_mm": 11.33,
+   "max_shift_mm": 12.33,
+   "vertices_moved": 9737,
+   "vertices": 9737
+  },
+  {
+   "node": 1098,
+   "name": "VH_F_areola_R",
+   "label": "Right female areola",
+   "outside_before_mm": 11.15,
+   "max_shift_mm": 12.28,
+   "vertices_moved": 48161,
+   "vertices": 48161
+  },
+  {
+   "node": 1089,
+   "name": "VH_F_areola_L",
+   "label": "Left female areola",
+   "outside_before_mm": 11.12,
+   "max_shift_mm": 12.25,
+   "vertices_moved": 48161,
+   "vertices": 48161
+  },
+  {
+   "node": 1097,
+   "name": "VH_F_nipple_R",
+   "label": "right nipple",
+   "outside_before_mm": 10.89,
+   "max_shift_mm": 11.89,
+   "vertices_moved": 19504,
+   "vertices": 19504
+  },
+  {
+   "node": 1088,
+   "name": "VH_F_nipple_L",
+   "label": "left nipple",
+   "outside_before_mm": 10.76,
+   "max_shift_mm": 11.76,
+   "vertices_moved": 19504,
+   "vertices": 19504
+  },
+  {
+   "node": 1100,
+   "name": "VH_F_main_lactiferous_ducts_R",
+   "label": "main lactiferous duct",
+   "outside_before_mm": 10.51,
+   "max_shift_mm": 11.76,
+   "vertices_moved": 58346,
+   "vertices": 69326
+  },
+  {
+   "node": 1154,
+   "name": "VH_F_thoracic_vertebra_11",
+   "label": "thoracic vertebra 11",
+   "outside_before_mm": 0.0,
+   "max_shift_mm": 11.35,
+   "vertices_moved": 776,
+   "vertices": 7811
+  },
+  {
+   "node": 1091,
+   "name": "VH_F_main_lactiferous_ducts_L",
+   "label": "main lactiferous duct",
+   "outside_before_mm": 9.55,
+   "max_shift_mm": 11.33,
+   "vertices_moved": 56006,
+   "vertices": 69517
+  },
+  {
+   "node": 1099,
+   "name": "VH_F_main_lactiferous_sinuses_R",
+   "label": "Lactiferous sinus",
+   "outside_before_mm": 9.21,
+   "max_shift_mm": 11.26,
+   "vertices_moved": 22907,
+   "vertices": 22907
+  },
+  {
+   "node": 1092,
+   "name": "VH_F_main_lactiferous_sinuses_L",
+   "label": "Lactiferous sinus",
+   "outside_before_mm": 8.22,
+   "max_shift_mm": 10.84,
+   "vertices_moved": 22922,
+   "vertices": 22922
+  },
+  {
+   "node": 1102,
+   "name": "VH_F_suspensory_ligaments_R",
+   "label": "Suspensory ligament of right breast",
+   "outside_before_mm": 7.68,
+   "max_shift_mm": 10.75,
+   "vertices_moved": 67032,
+   "vertices": 103364
+  },
+  {
+   "node": 1093,
+   "name": "VH_F_suspensory_ligaments_L",
+   "label": "Suspensory ligament of left breast",
+   "outside_before_mm": 7.04,
+   "max_shift_mm": 10.42,
+   "vertices_moved": 56344,
+   "vertices": 88556
+  },
+  {
+   "node": 1153,
+   "name": "VH_F_thoracic_vertebra_10",
+   "label": "thoracic vertebra 10",
+   "outside_before_mm": 0.0,
+   "max_shift_mm": 10.2,
+   "vertices_moved": 689,
+   "vertices": 8205
+  },
+  {
+   "node": 1209,
+   "name": "VH_F_deep_back_muscles_L",
+   "label": "Left deep back muscles",
+   "outside_before_mm": 8.6,
+   "max_shift_mm": 9.6,
+   "vertices_moved": 422,
+   "vertices": 4002
+  },
+  {
+   "node": 1210,
+   "name": "VH_F_deep_back_muscles_R",
+   "label": "Right deep back muscles",
+   "outside_before_mm": 7.7,
+   "max_shift_mm": 9.52,
+   "vertices_moved": 430,
+   "vertices": 4002
+  },
+  {
+   "node": 1217,
+   "name": "VH_F_masseter_R",
+   "label": "Right masseter",
+   "outside_before_mm": 6.24,
+   "max_shift_mm": 9.42,
+   "vertices_moved": 878,
+   "vertices": 2000
+  },
+  {
+   "node": 1163,
+   "name": "VH_F_parotid_gland_L",
+   "label": "Left parotid gland",
+   "outside_before_mm": 8.15,
+   "max_shift_mm": 9.15,
+   "vertices_moved": 2245,
+   "vertices": 3002
+  },
+  {
+   "node": 1155,
+   "name": "VH_F_thoracic_vertebra_12",
+   "label": "thoracic vertebra 12",
+   "outside_before_mm": 0.0,
+   "max_shift_mm": 9.13,
+   "vertices_moved": 905,
+   "vertices": 8872
+  },
+  {
+   "node": 1262,
+   "name": "VH_F_humerus_R",
+   "label": "Right humerus",
+   "outside_before_mm": 8.02,
+   "max_shift_mm": 9.02,
+   "vertices_moved": 1954,
+   "vertices": 16688
+  },
+  {
+   "node": 1090,
+   "name": "VH_F_mammary_lobes_L",
+   "label": "mammary lobe",
+   "outside_before_mm": 2.34,
+   "max_shift_mm": 6.81,
+   "vertices_moved": 43115,
+   "vertices": 151586
+  },
+  {
+   "node": 1138,
+   "name": "VH_F_lumbar_vertebra_1",
+   "label": "lumbar vertebra 1",
+   "outside_before_mm": 0.0,
+   "max_shift_mm": 6.67,
+   "vertices_moved": 630,
+   "vertices": 9108
+  },
+  {
+   "node": 1101,
+   "name": "VH_F_mammary_lobes_R",
+   "label": "mammary lobe",
+   "outside_before_mm": 2.19,
+   "max_shift_mm": 6.64,
+   "vertices_moved": 46653,
+   "vertices": 151586
+  },
+  {
+   "node": 1152,
+   "name": "VH_F_thoracic_vertebra_9",
+   "label": "thoracic vertebra 9",
+   "outside_before_mm": 0.0,
+   "max_shift_mm": 6.24,
+   "vertices_moved": 497,
+   "vertices": 8247
+  },
+  {
+   "node": 1265,
+   "name": "VH_F_levator_scapulae_R",
+   "label": "Right levator scapulae",
+   "outside_before_mm": 5.22,
+   "max_shift_mm": 6.22,
+   "vertices_moved": 496,
+   "vertices": 2002
+  },
+  {
+   "node": 1141,
+   "name": "VH_F_lumbar_vertebra_4",
+   "label": "lumbar vertebra 4",
+   "outside_before_mm": 5.13,
+   "max_shift_mm": 6.13,
+   "vertices_moved": 381,
+   "vertices": 9623
+  },
+  {
+   "node": 1140,
+   "name": "VH_F_lumbar_vertebra_3",
+   "label": "lumbar vertebra 3",
+   "outside_before_mm": 4.28,
+   "max_shift_mm": 6.07,
+   "vertices_moved": 571,
+   "vertices": 9274
+  },
+  {
+   "node": 1241,
+   "name": "VH_F_latissimus_dorsi_R",
+   "label": "Right latissimus dorsi",
+   "outside_before_mm": 5.01,
+   "max_shift_mm": 6.01,
+   "vertices_moved": 239,
+   "vertices": 4000
+  },
+  {
+   "node": 1213,
+   "name": "VH_F_submandibular_gland_R",
+   "label": "Right submandibular gland",
+   "outside_before_mm": 2.43,
+   "max_shift_mm": 5.63,
+   "vertices_moved": 670,
+   "vertices": 1252
+  },
+  {
+   "node": 1225,
+   "name": "VH_F_mandible",
+   "label": "Mandible",
+   "outside_before_mm": 0.33,
+   "max_shift_mm": 5.58,
+   "vertices_moved": 517,
+   "vertices": 5002
+  },
+  {
+   "node": 1236,
+   "name": "VH_F_pectoralis_major_L",
+   "label": "Left pectoralis major",
+   "outside_before_mm": 0.0,
+   "max_shift_mm": 4.77,
+   "vertices_moved": 180,
+   "vertices": 4008
+  },
+  {
+   "node": 1282,
+   "name": "VH_F_internal_jugular_vein_R",
+   "label": "Right internal jugular vein",
+   "outside_before_mm": 0.0,
+   "max_shift_mm": 4.72,
+   "vertices_moved": 397,
+   "vertices": 2002
+  },
+  {
+   "node": 1240,
+   "name": "VH_F_latissimus_dorsi_L",
+   "label": "Left latissimus dorsi",
+   "outside_before_mm": 1.59,
+   "max_shift_mm": 4.13,
+   "vertices_moved": 215,
+   "vertices": 3998
+  },
+  {
+   "node": 1212,
+   "name": "VH_F_submandibular_gland_L",
+   "label": "Left submandibular gland",
+   "outside_before_mm": 2.43,
+   "max_shift_mm": 3.43,
+   "vertices_moved": 352,
+   "vertices": 1252
+  },
+  {
+   "node": 938,
+   "name": "VH_F_fibula_R",
+   "label": "Right fibula",
+   "outside_before_mm": 2.22,
+   "max_shift_mm": 3.22,
+   "vertices_moved": 19,
+   "vertices": 607
+  },
+  {
+   "node": 1139,
+   "name": "VH_F_lumbar_vertebra_2",
+   "label": "lumbar vertebra 2",
+   "outside_before_mm": 2.06,
+   "max_shift_mm": 3.06,
+   "vertices_moved": 330,
+   "vertices": 8810
+  },
+  {
+   "node": 916,
+   "name": "VH_F_fibular_collateral_ligament_R",
+   "label": "Right fibular collateral ligament",
+   "outside_before_mm": 1.65,
+   "max_shift_mm": 2.98,
+   "vertices_moved": 205,
+   "vertices": 842
+  },
+  {
+   "node": 1216,
+   "name": "VH_F_masseter_L",
+   "label": "Left masseter",
+   "outside_before_mm": 0.75,
+   "max_shift_mm": 2.52,
+   "vertices_moved": 245,
+   "vertices": 2002
+  },
+  {
+   "node": 1261,
+   "name": "VH_F_humerus_L",
+   "label": "Left humerus",
+   "outside_before_mm": 1.49,
+   "max_shift_mm": 2.49,
+   "vertices_moved": 163,
+   "vertices": 2502
+  },
+  {
+   "node": 1237,
+   "name": "VH_F_pectoralis_major_R",
+   "label": "Right pectoralis major",
+   "outside_before_mm": 0.0,
+   "max_shift_mm": 2.46,
+   "vertices_moved": 97,
+   "vertices": 4002
+  },
+  {
+   "node": 1221,
+   "name": "VH_F_medial_pterygoid_R",
+   "label": "Right medial pterygoid",
+   "outside_before_mm": 0.0,
+   "max_shift_mm": 1.81,
+   "vertices_moved": 142,
+   "vertices": 2002
+  },
+  {
+   "node": 1151,
+   "name": "VH_F_thoracic_vertebra_8",
+   "label": "thoracic vertebra 8",
+   "outside_before_mm": 0.0,
+   "max_shift_mm": 1.36,
+   "vertices_moved": 189,
+   "vertices": 8419
+  },
+  {
+   "node": 1275,
+   "name": "VH_F_digastric_L",
+   "label": "Left digastric",
+   "outside_before_mm": 0.0,
+   "max_shift_mm": 0.12,
+   "vertices_moved": 78,
+   "vertices": 1252
+  },
+  {
+   "node": 1276,
+   "name": "VH_F_digastric_R",
+   "label": "Right digastric",
+   "outside_before_mm": 0.0,
+   "max_shift_mm": 0.12,
+   "vertices_moved": 152,
+   "vertices": 1252
+  }
+ ]
+}

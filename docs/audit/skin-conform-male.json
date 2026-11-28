@@ -1,0 +1,170 @@
+{
+ "body": "male-supplemented.glb",
+ "sha256": "b93902655372d6e3f1b9c1a2b4d713b0495d77f82b82bc43ed5b1db71ff56178",
+ "bytes": 101654584,
+ "skin": "VH_M_skin",
+ "skin_surface": "closed",
+ "margin_mm": 1.0,
+ "side_radius_mm": 15.0,
+ "side_growth": 3.0,
+ "depth_min_mm": 3.0,
+ "depth_growth": 2.0,
+ "surface_parts_left": [],
+ "parts_outside_before": 10,
+ "parts_moved": 17,
+ "parts": [
+  {
+   "node": 1135,
+   "name": "VH_M_parotid_gland_L",
+   "label": "Left parotid gland",
+   "outside_before_mm": 13.83,
+   "max_shift_mm": 14.83,
+   "vertices_moved": 2453,
+   "vertices": 3002
+  },
+  {
+   "node": 1136,
+   "name": "VH_M_parotid_gland_R",
+   "label": "Right parotid gland",
+   "outside_before_mm": 13.05,
+   "max_shift_mm": 14.05,
+   "vertices_moved": 2516,
+   "vertices": 3002
+  },
+  {
+   "node": 1171,
+   "name": "VH_M_gluteus_medius_L",
+   "label": "Left gluteus medius",
+   "outside_before_mm": 9.34,
+   "max_shift_mm": 10.34,
+   "vertices_moved": 343,
+   "vertices": 3002
+  },
+  {
+   "node": 1183,
+   "name": "VH_M_masseter_L",
+   "label": "Left masseter",
+   "outside_before_mm": 0.0,
+   "max_shift_mm": 7.32,
+   "vertices_moved": 509,
+   "vertices": 2002
+  },
+  {
+   "node": 1192,
+   "name": "VH_M_mandible",
+   "label": "Mandible",
+   "outside_before_mm": 5.21,
+   "max_shift_mm": 6.21,
+   "vertices_moved": 692,
+   "vertices": 5000
+  },
+  {
+   "node": 1207,
+   "name": "VH_M_pectoralis_major_R",
+   "label": "Right pectoralis major",
+   "outside_before_mm": 5.08,
+   "max_shift_mm": 6.08,
+   "vertices_moved": 387,
+   "vertices": 4002
+  },
+  {
+   "node": 1179,
+   "name": "VH_M_deep_back_muscles_L",
+   "label": "Left deep back muscles",
+   "outside_before_mm": 4.62,
+   "max_shift_mm": 5.62,
+   "vertices_moved": 220,
+   "vertices": 4002
+  },
+  {
+   "node": 1184,
+   "name": "VH_M_masseter_R",
+   "label": "Right masseter",
+   "outside_before_mm": 0.0,
+   "max_shift_mm": 5.53,
+   "vertices_moved": 451,
+   "vertices": 2002
+  },
+  {
+   "node": 1211,
+   "name": "VH_M_latissimus_dorsi_R",
+   "label": "Right latissimus dorsi",
+   "outside_before_mm": 3.68,
+   "max_shift_mm": 4.68,
+   "vertices_moved": 58,
+   "vertices": 4000
+  },
+  {
+   "node": 1193,
+   "name": "VH_M_sternocleidomastoid_L",
+   "label": "Left sternocleidomastoid",
+   "outside_before_mm": 0.0,
+   "max_shift_mm": 3.91,
+   "vertices_moved": 171,
+   "vertices": 2002
+  },
+  {
+   "node": 1194,
+   "name": "VH_M_sternocleidomastoid_R",
+   "label": "Right sternocleidomastoid",
+   "outside_before_mm": 1.31,
+   "max_shift_mm": 3.02,
+   "vertices_moved": 294,
+   "vertices": 2002
+  },
+  {
+   "node": 1172,
+   "name": "VH_M_gluteus_medius_R",
+   "label": "Right gluteus medius",
+   "outside_before_mm": 1.55,
+   "max_shift_mm": 2.55,
+   "vertices_moved": 100,
+   "vertices": 3002
+  },
+  {
+   "node": 1247,
+   "name": "VH_M_internal_jugular_vein_R",
+   "label": "Right internal jugular vein",
+   "outside_before_mm": 0.0,
+   "max_shift_mm": 2.12,
+   "vertices_moved": 249,
+   "vertices": 2002
+  },
+  {
+   "node": 1210,
+   "name": "VH_M_latissimus_dorsi_L",
+   "label": "Left latissimus dorsi",
+   "outside_before_mm": 0.0,
+   "max_shift_mm": 2.02,
+   "vertices_moved": 52,
+   "vertices": 4002
+  },
+  {
+   "node": 1188,
+   "name": "VH_M_medial_pterygoid_R",
+   "label": "Right medial pterygoid",
+   "outside_before_mm": 0.0,
+   "max_shift_mm": 1.31,
+   "vertices_moved": 105,
+   "vertices": 2002
+  },
+  {
+   "node": 1213,
+   "name": "VH_M_trapezius_R",
+   "label": "Right trapezius",
+   "outside_before_mm": 0.24,
+   "max_shift_mm": 1.24,
+   "vertices_moved": 69,
+   "vertices": 4003
+  },
+  {
+   "node": 1187,
+   "name": "VH_M_medial_pterygoid_L",
+   "label": "Left medial pterygoid",
+   "outside_before_mm": 0.0,
+   "max_shift_mm": 0.25,
+   "vertices_moved": 10,
+   "vertices": 2002
+  }
+ ]
+}

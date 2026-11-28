@@ -366,6 +366,16 @@ latissimus dorsi. The right side and both recti are unchanged. Only
 `female-abdominal-wall-muscles.glb` and the female supplemented body changed; the male
 body is byte for byte the same and no catalogue ID moved.
 
+## Pulled under the skin, 2026-11-28
+
+The 20% rule counted how many points of a part lay outside the skin, not how far. A part
+could pass at 10% yet poke 3 cm through, as the left trapezius did at the upper back.
+The app audit of 2026-11-28 found traced parts and the HRA v1.3 breast models showing
+through the skin on both bodies. `tools/skin_conform.py` now runs on each supplemented
+body after `tools/build_hra_supplements.py` and pulls every such part at least 1 mm
+under the skin. The traced GLBs in `assets/vhp-ct/` are unchanged; the correction is in
+the supplemented bodies only. See [the skin correction audit](SKIN_CONFORM.md).
+
 ## Licence
 
 As for the parotid glands: NLM Terms and Conditions ("Courtesy of the U.S. National

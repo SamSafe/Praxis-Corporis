@@ -5,7 +5,7 @@
   "source": "HuBMAP / Human Reference Atlas 3D Reference Object Library",
   "license": "CC-BY-4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
-  "modifications": "Source GLB files unchanged. tools/build_hra_supplements.py appends their nodes to a derived copy of each United v1.1 body without altering existing nodes.",
+  "modifications": "Source GLB files unchanged. tools/build_hra_supplements.py appends their nodes to a derived copy of each United v1.1 body without altering existing nodes; tools/skin_conform.py then pulls parts poking through the skin just under it (positions only; docs/audit/SKIN_CONFORM.md).",
   "bodies": [
     {
       "body_id": "female",

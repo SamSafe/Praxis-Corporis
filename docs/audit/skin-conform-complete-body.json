@@ -1,0 +1,1649 @@
+{
+ "body": "complete-body.glb",
+ "sha256": "fb93490f234d330d594caa14b004992402cdd828d12564e49c0dad218c60e194",
+ "bytes": 183463076,
+ "skin": "FJ2810",
+ "skin_surface": "open shell, outer surface",
+ "margin_mm": 1.0,
+ "side_radius_mm": 15.0,
+ "side_growth": 3.0,
+ "depth_min_mm": 3.0,
+ "depth_growth": 2.0,
+ "surface_parts_left": [
+  "FJ1282 (Anterior chamber of left eyeball)",
+  "FJ1284 (Check ligament of left lateral rectus)",
+  "FJ1285 (Left choroid)",
+  "FJ1286 (Left choroid)",
+  "FJ1287 (Left corona ciliaris)",
+  "FJ1289 (Left cornea)",
+  "FJ1292 (Check ligament of left medial rectus)",
+  "FJ1295 (Left inferior rectus)",
+  "FJ1297 (Left iris)",
+  "FJ1298 (Left lacrimal canaliculus)",
+  "FJ1301 (Left lacrimal lake)",
+  "FJ1304 (Left lateral rectus)",
+  "FJ1305 (Left lens)",
+  "FJ1308 (Left medial rectus)",
+  "FJ1316 (Optic part of left retina)",
+  "FJ1317 (Left sclera)",
+  "FJ1320 (Suspensory ligament of left lens)",
+  "FJ1323 (Left superior rectus)",
+  "FJ1324 (Tarsal plate of left upper eyelid)",
+  "FJ1328 (Tarsal plate of left lower eyelid)",
+  "FJ1331 (Left vitreous body)",
+  "FJ1332 (Anterior chamber of right eyeball)",
+  "FJ1334 (Check ligament of right lateral rectus)",
+  "FJ1335 (Check ligament of right medial rectus)",
+  "FJ1336 (Right choroid)",
+  "FJ1337 (Right choroid)",
+  "FJ1338 (Right corona ciliaris)",
+  "FJ1340 (Right cornea)",
+  "FJ1346 (Right inferior rectus)",
+  "FJ1348 (Right iris)",
+  "FJ1349 (Right lacrimal canaliculus)",
+  "FJ1352 (Right lacrimal lake)",
+  "FJ1355 (Right lateral rectus)",
+  "FJ1356 (Right lens)",
+  "FJ1359 (Right medial rectus)",
+  "FJ1367 (Optic part of right retina)",
+  "FJ1368 (Right sclera)",
+  "FJ1371 (Suspensory ligament of right lens)",
+  "FJ1374 (Right superior rectus)",
+  "FJ1375 (Tarsal plate of right upper eyelid)",
+  "FJ1379 (Tarsal plate of right lower eyelid)",
+  "FJ1382 (Right vitreous body)",
+  "FJ2811 (External ear)",
+  "FJ2812 (Eyebrow)",
+  "FJ2813 (Hair of head)",
+  "FJ2814 (Lip)",
+  "FJ2815 (Pubic hair)"
+ ],
+ "parts_outside_before": 53,
+ "parts_moved": 176,
+ "parts": [
+  {
+   "node": 892,
+   "name": "FJ2145",
+   "label": "Right great saphenous vein",
+   "outside_before_mm": 9.37,
+   "max_shift_mm": 10.37,
+   "vertices_moved": 4619,
+   "vertices": 15163
+  },
+  {
+   "node": 152,
+   "name": "FJ1397",
+   "label": "Medial head of right gastrocnemius",
+   "outside_before_mm": 8.82,
+   "max_shift_mm": 9.82,
+   "vertices_moved": 350,
+   "vertices": 2263
+  },
+  {
+   "node": 865,
+   "name": "FJ2103",
+   "label": "Left great saphenous vein",
+   "outside_before_mm": 8.0,
+   "max_shift_mm": 9.0,
+   "vertices_moved": 3766,
+   "vertices": 15199
+  },
+  {
+   "node": 153,
+   "name": "FJ1397M",
+   "label": "Medial head of left gastrocnemius",
+   "outside_before_mm": 7.55,
+   "max_shift_mm": 8.55,
+   "vertices_moved": 272,
+   "vertices": 2264
+  },
+  {
+   "node": 205,
+   "name": "FJ1423M",
+   "label": "Left iliotibial tract",
+   "outside_before_mm": 5.8,
+   "max_shift_mm": 6.8,
+   "vertices_moved": 3068,
+   "vertices": 9425
+  },
+  {
+   "node": 1252,
+   "name": "FJ2555",
+   "label": "Left major alar cartilage",
+   "outside_before_mm": 4.91,
+   "max_shift_mm": 5.91,
+   "vertices_moved": 169,
+   "vertices": 249
+  },
+  {
+   "node": 1251,
+   "name": "FJ2554",
+   "label": "Right major alar cartilage",
+   "outside_before_mm": 4.86,
+   "max_shift_mm": 5.86,
+   "vertices_moved": 150,
+   "vertices": 219
+  },
+  {
+   "node": 204,
+   "name": "FJ1423",
+   "label": "Right iliotibial tract",
+   "outside_before_mm": 4.59,
+   "max_shift_mm": 5.59,
+   "vertices_moved": 2144,
+   "vertices": 9425
+  },
+  {
+   "node": 1253,
+   "name": "FJ2556",
+   "label": "Left lateral nasal cartilage",
+   "outside_before_mm": 4.0,
+   "max_shift_mm": 5.46,
+   "vertices_moved": 173,
+   "vertices": 319
+  },
+  {
+   "node": 1255,
+   "name": "FJ2558",
+   "label": "Right lateral nasal cartilage",
+   "outside_before_mm": 3.9,
+   "max_shift_mm": 5.42,
+   "vertices_moved": 172,
+   "vertices": 352
+  },
+  {
+   "node": 1254,
+   "name": "FJ2557",
+   "label": "Septal nasal cartilage",
+   "outside_before_mm": 3.75,
+   "max_shift_mm": 5.37,
+   "vertices_moved": 113,
+   "vertices": 301
+  },
+  {
+   "node": 226,
+   "name": "FJ1434",
+   "label": "Right sartorius",
+   "outside_before_mm": 4.25,
+   "max_shift_mm": 5.25,
+   "vertices_moved": 321,
+   "vertices": 2630
+  },
+  {
+   "node": 200,
+   "name": "FJ1421",
+   "label": "Right gracilis",
+   "outside_before_mm": 3.48,
+   "max_shift_mm": 5.23,
+   "vertices_moved": 477,
+   "vertices": 2086
+  },
+  {
+   "node": 483,
+   "name": "FJ1587",
+   "label": "Right platysma",
+   "outside_before_mm": 3.98,
+   "max_shift_mm": 4.98,
+   "vertices_moved": 1690,
+   "vertices": 7857
+  },
+  {
+   "node": 912,
+   "name": "FJ2175",
+   "label": "Set of plantar digital veins",
+   "outside_before_mm": 3.98,
+   "max_shift_mm": 4.98,
+   "vertices_moved": 2257,
+   "vertices": 3940
+  },
+  {
+   "node": 454,
+   "name": "FJ1558",
+   "label": "Left platysma",
+   "outside_before_mm": 3.94,
+   "max_shift_mm": 4.94,
+   "vertices_moved": 1398,
+   "vertices": 7290
+  },
+  {
+   "node": 873,
+   "name": "FJ2120",
+   "label": "Set of plantar digital veins",
+   "outside_before_mm": 3.87,
+   "max_shift_mm": 4.87,
+   "vertices_moved": 2311,
+   "vertices": 4054
+  },
+  {
+   "node": 216,
+   "name": "FJ1429",
+   "label": "Right plantaris",
+   "outside_before_mm": 0.0,
+   "max_shift_mm": 4.84,
+   "vertices_moved": 118,
+   "vertices": 1466
+  },
+  {
+   "node": 491,
+   "name": "FJ1595",
+   "label": "Right sternocleidomastoid",
+   "outside_before_mm": 2.12,
+   "max_shift_mm": 4.28,
+   "vertices_moved": 511,
+   "vertices": 6642
+  },
+  {
+   "node": 469,
+   "name": "FJ1573",
+   "label": "Left sternocleidomastoid",
+   "outside_before_mm": 2.13,
+   "max_shift_mm": 4.27,
+   "vertices_moved": 478,
+   "vertices": 6210
+  },
+  {
+   "node": 227,
+   "name": "FJ1434M",
+   "label": "Left sartorius",
+   "outside_before_mm": 3.23,
+   "max_shift_mm": 4.23,
+   "vertices_moved": 228,
+   "vertices": 2633
+  },
+  {
+   "node": 201,
+   "name": "FJ1421M",
+   "label": "Left gracilis",
+   "outside_before_mm": 2.32,
+   "max_shift_mm": 4.06,
+   "vertices_moved": 333,
+   "vertices": 2085
+  },
+  {
+   "node": 243,
+   "name": "FJ1442M",
+   "label": "Left vastus lateralis",
+   "outside_before_mm": 1.83,
+   "max_shift_mm": 3.81,
+   "vertices_moved": 737,
+   "vertices": 3974
+  },
+  {
+   "node": 232,
+   "name": "FJ1437",
+   "label": "Right soleus",
+   "outside_before_mm": 0.0,
+   "max_shift_mm": 3.72,
+   "vertices_moved": 46,
+   "vertices": 2674
+  },
+  {
+   "node": 2188,
+   "name": "FJ3618",
+   "label": "Right testicular vein",
+   "outside_before_mm": 2.49,
+   "max_shift_mm": 3.49,
+   "vertices_moved": 445,
+   "vertices": 6899
+  },
+  {
+   "node": 217,
+   "name": "FJ1429M",
+   "label": "Left plantaris",
+   "outside_before_mm": 0.0,
+   "max_shift_mm": 3.42,
+   "vertices_moved": 80,
+   "vertices": 1466
+  },
+  {
+   "node": 940,
+   "name": "FJ2205",
+   "label": "Set of plantar digital arteries proper",
+   "outside_before_mm": 0.0,
+   "max_shift_mm": 3.42,
+   "vertices_moved": 1037,
+   "vertices": 3499
+  },
+  {
+   "node": 2125,
+   "name": "FJ3532",
+   "label": "Left testicular artery",
+   "outside_before_mm": 2.34,
+   "max_shift_mm": 3.34,
+   "vertices_moved": 464,
+   "vertices": 6233
+  },
+  {
+   "node": 2126,
+   "name": "FJ3533",
+   "label": "Left testicular vein",
+   "outside_before_mm": 2.23,
+   "max_shift_mm": 3.3,
+   "vertices_moved": 502,
+   "vertices": 7286
+  },
+  {
+   "node": 2187,
+   "name": "FJ3617",
+   "label": "Right testicular artery",
+   "outside_before_mm": 1.8,
+   "max_shift_mm": 3.25,
+   "vertices_moved": 391,
+   "vertices": 6497
+  },
+  {
+   "node": 197,
+   "name": "FJ1419M",
+   "label": "Left gluteus medius",
+   "outside_before_mm": 0.0,
+   "max_shift_mm": 2.95,
+   "vertices_moved": 81,
+   "vertices": 2308
+  },
+  {
+   "node": 933,
+   "name": "FJ2198",
+   "label": "Set of dorsal digital veins",
+   "outside_before_mm": 1.94,
+   "max_shift_mm": 2.94,
+   "vertices_moved": 929,
+   "vertices": 2707
+  },
+  {
+   "node": 184,
+   "name": "FJ1413",
+   "label": "Right flexor digitorum brevis",
+   "outside_before_mm": 0.16,
+   "max_shift_mm": 2.91,
+   "vertices_moved": 838,
+   "vertices": 2468
+  },
+  {
+   "node": 185,
+   "name": "FJ1413M",
+   "label": "Left flexor digitorum brevis",
+   "outside_before_mm": 0.0,
+   "max_shift_mm": 2.84,
+   "vertices_moved": 832,
+   "vertices": 2479
+  },
+  {
+   "node": 1090,
+   "name": "FJ2355",
+   "label": "Proper palmar digital vein of right index finger",
+   "outside_before_mm": 1.78,
+   "max_shift_mm": 2.78,
+   "vertices_moved": 152,
+   "vertices": 444
+  },
+  {
+   "node": 186,
+   "name": "FJ1414",
+   "label": "Right flexor digitorum longus",
+   "outside_before_mm": 0.0,
+   "max_shift_mm": 2.76,
+   "vertices_moved": 201,
+   "vertices": 3037
+  },
+  {
+   "node": 1099,
+   "name": "FJ2364",
+   "label": "Medial proper palmar digital artery of right index finger",
+   "outside_before_mm": 1.75,
+   "max_shift_mm": 2.75,
+   "vertices_moved": 157,
+   "vertices": 442
+  },
+  {
+   "node": 187,
+   "name": "FJ1414M",
+   "label": "Left flexor digitorum longus",
+   "outside_before_mm": 0.0,
+   "max_shift_mm": 2.67,
+   "vertices_moved": 193,
+   "vertices": 3039
+  },
+  {
+   "node": 920,
+   "name": "FJ2185",
+   "label": "Set of dorsal digital veins",
+   "outside_before_mm": 1.61,
+   "max_shift_mm": 2.61,
+   "vertices_moved": 923,
+   "vertices": 2703
+  },
+  {
+   "node": 242,
+   "name": "FJ1442",
+   "label": "Right vastus lateralis",
+   "outside_before_mm": 0.72,
+   "max_shift_mm": 2.59,
+   "vertices_moved": 605,
+   "vertices": 3975
+  },
+  {
+   "node": 228,
+   "name": "FJ1435",
+   "label": "Right semimembranosus",
+   "outside_before_mm": 0.0,
+   "max_shift_mm": 2.57,
+   "vertices_moved": 272,
+   "vertices": 2588
+  },
+  {
+   "node": 233,
+   "name": "FJ1437M",
+   "label": "Left soleus",
+   "outside_before_mm": 0.0,
+   "max_shift_mm": 2.38,
+   "vertices_moved": 17,
+   "vertices": 2674
+  },
+  {
+   "node": 1954,
+   "name": "FJ3324",
+   "label": "Proximal phalanx of right little toe",
+   "outside_before_mm": 0.0,
+   "max_shift_mm": 2.37,
+   "vertices_moved": 88,
+   "vertices": 238
+  },
+  {
+   "node": 1935,
+   "name": "FJ3305",
+   "label": "Middle phalanx of right little toe",
+   "outside_before_mm": 0.0,
+   "max_shift_mm": 2.32,
+   "vertices_moved": 85,
+   "vertices": 102
+  },
+  {
+   "node": 1928,
+   "name": "FJ3298",
+   "label": "Middle phalanx of left little toe",
+   "outside_before_mm": 0.0,
+   "max_shift_mm": 2.29,
+   "vertices_moved": 117,
+   "vertices": 143
+  },
+  {
+   "node": 1015,
+   "name": "FJ2280",
+   "label": "Dorsal venous network of right hand",
+   "outside_before_mm": 1.23,
+   "max_shift_mm": 2.23,
+   "vertices_moved": 549,
+   "vertices": 2187
+  },
+  {
+   "node": 1945,
+   "name": "FJ3315",
+   "label": "Proximal phalanx of left little toe",
+   "outside_before_mm": 0.0,
+   "max_shift_mm": 2.23,
+   "vertices_moved": 79,
+   "vertices": 231
+  },
+  {
+   "node": 1810,
+   "name": "FJ3178",
+   "label": "Body of sternum",
+   "outside_before_mm": 1.09,
+   "max_shift_mm": 2.09,
+   "vertices_moved": 172,
+   "vertices": 3691
+  },
+  {
+   "node": 910,
+   "name": "FJ2173",
+   "label": "Right posterior tibial vein",
+   "outside_before_mm": 1.06,
+   "max_shift_mm": 2.06,
+   "vertices_moved": 1086,
+   "vertices": 6983
+  },
+  {
+   "node": 2123,
+   "name": "FJ3530",
+   "label": "Left superior epigastric vein",
+   "outside_before_mm": 0.91,
+   "max_shift_mm": 1.91,
+   "vertices_moved": 684,
+   "vertices": 1597
+  },
+  {
+   "node": 875,
+   "name": "FJ2122",
+   "label": "Left superficial epigastric vein",
+   "outside_before_mm": 0.88,
+   "max_shift_mm": 1.9,
+   "vertices_moved": 354,
+   "vertices": 833
+  },
+  {
+   "node": 1785,
+   "name": "FJ3153",
+   "label": "Xiphoid process",
+   "outside_before_mm": 0.78,
+   "max_shift_mm": 1.87,
+   "vertices_moved": 181,
+   "vertices": 495
+  },
+  {
+   "node": 196,
+   "name": "FJ1419",
+   "label": "Right gluteus medius",
+   "outside_before_mm": 0.0,
+   "max_shift_mm": 1.82,
+   "vertices_moved": 37,
+   "vertices": 2312
+  },
+  {
+   "node": 188,
+   "name": "FJ1415",
+   "label": "Right flexor hallucis longus",
+   "outside_before_mm": 0.0,
+   "max_shift_mm": 1.81,
+   "vertices_moved": 172,
+   "vertices": 1847
+  },
+  {
+   "node": 1081,
+   "name": "FJ2346",
+   "label": "Set of dorsal digital arteries",
+   "outside_before_mm": 0.23,
+   "max_shift_mm": 1.77,
+   "vertices_moved": 872,
+   "vertices": 4264
+  },
+  {
+   "node": 1107,
+   "name": "FJ2372",
+   "label": "Right arteria princeps pollicis",
+   "outside_before_mm": 0.71,
+   "max_shift_mm": 1.71,
+   "vertices_moved": 129,
+   "vertices": 401
+  },
+  {
+   "node": 1827,
+   "name": "FJ3195",
+   "label": "Distal phalanx of right little toe",
+   "outside_before_mm": 0.0,
+   "max_shift_mm": 1.7,
+   "vertices_moved": 85,
+   "vertices": 178
+  },
+  {
+   "node": 1060,
+   "name": "FJ2325",
+   "label": "Proper palmar digital vein of left index finger",
+   "outside_before_mm": 0.68,
+   "max_shift_mm": 1.68,
+   "vertices_moved": 156,
+   "vertices": 438
+  },
+  {
+   "node": 189,
+   "name": "FJ1415M",
+   "label": "Left flexor hallucis longus",
+   "outside_before_mm": 0.0,
+   "max_shift_mm": 1.67,
+   "vertices_moved": 170,
+   "vertices": 1847
+  },
+  {
+   "node": 260,
+   "name": "FJ1452M",
+   "label": "Left external oblique",
+   "outside_before_mm": 0.65,
+   "max_shift_mm": 1.65,
+   "vertices_moved": 2114,
+   "vertices": 63893
+  },
+  {
+   "node": 1068,
+   "name": "FJ2333",
+   "label": "Medial proper palmar digital artery of left index finger",
+   "outside_before_mm": 0.6,
+   "max_shift_mm": 1.65,
+   "vertices_moved": 160,
+   "vertices": 446
+  },
+  {
+   "node": 1824,
+   "name": "FJ3192",
+   "label": "Distal phalanx of right big toe",
+   "outside_before_mm": 0.0,
+   "max_shift_mm": 1.59,
+   "vertices_moved": 85,
+   "vertices": 289
+  },
+  {
+   "node": 1772,
+   "name": "FJ3140",
+   "label": "Right deferent duct",
+   "outside_before_mm": 0.0,
+   "max_shift_mm": 1.58,
+   "vertices_moved": 89,
+   "vertices": 787
+  },
+  {
+   "node": 1814,
+   "name": "FJ3182",
+   "label": "Distal phalanx of left big toe",
+   "outside_before_mm": 0.0,
+   "max_shift_mm": 1.57,
+   "vertices_moved": 77,
+   "vertices": 256
+  },
+  {
+   "node": 1959,
+   "name": "FJ3329",
+   "label": "Proximal phalanx of left big toe",
+   "outside_before_mm": 0.0,
+   "max_shift_mm": 1.57,
+   "vertices_moved": 43,
+   "vertices": 318
+  },
+  {
+   "node": 891,
+   "name": "FJ2144",
+   "label": "Right femoral vein",
+   "outside_before_mm": 0.56,
+   "max_shift_mm": 1.56,
+   "vertices_moved": 27,
+   "vertices": 336
+  },
+  {
+   "node": 963,
+   "name": "FJ2228",
+   "label": "Dorsal venous network of left hand",
+   "outside_before_mm": 0.55,
+   "max_shift_mm": 1.55,
+   "vertices_moved": 457,
+   "vertices": 2157
+  },
+  {
+   "node": 2094,
+   "name": "FJ3485",
+   "label": "Left internal jugular vein",
+   "outside_before_mm": 0.0,
+   "max_shift_mm": 1.55,
+   "vertices_moved": 39,
+   "vertices": 158
+  },
+  {
+   "node": 1767,
+   "name": "FJ3135",
+   "label": "Left deferent duct",
+   "outside_before_mm": 0.0,
+   "max_shift_mm": 1.54,
+   "vertices_moved": 85,
+   "vertices": 863
+  },
+  {
+   "node": 259,
+   "name": "FJ1452",
+   "label": "Right external oblique",
+   "outside_before_mm": 0.52,
+   "max_shift_mm": 1.52,
+   "vertices_moved": 1662,
+   "vertices": 63907
+  },
+  {
+   "node": 2185,
+   "name": "FJ3615",
+   "label": "Right superior epigastric vein",
+   "outside_before_mm": 0.47,
+   "max_shift_mm": 1.47,
+   "vertices_moved": 611,
+   "vertices": 1649
+  },
+  {
+   "node": 179,
+   "name": "FJ1410M",
+   "label": "Left fibularis longus",
+   "outside_before_mm": 0.46,
+   "max_shift_mm": 1.46,
+   "vertices_moved": 138,
+   "vertices": 2947
+  },
+  {
+   "node": 1817,
+   "name": "FJ3185",
+   "label": "Distal phalanx of left little toe",
+   "outside_before_mm": 0.0,
+   "max_shift_mm": 1.46,
+   "vertices_moved": 98,
+   "vertices": 160
+  },
+  {
+   "node": 914,
+   "name": "FJ2178",
+   "label": "Right superficial epigastric vein",
+   "outside_before_mm": 0.42,
+   "max_shift_mm": 1.45,
+   "vertices_moved": 315,
+   "vertices": 832
+  },
+  {
+   "node": 1952,
+   "name": "FJ3322",
+   "label": "Proximal phalanx of right index finger",
+   "outside_before_mm": 0.0,
+   "max_shift_mm": 1.44,
+   "vertices_moved": 50,
+   "vertices": 226
+  },
+  {
+   "node": 1088,
+   "name": "FJ2353",
+   "label": "Right palmar metacarpal vein",
+   "outside_before_mm": 0.23,
+   "max_shift_mm": 1.42,
+   "vertices_moved": 146,
+   "vertices": 377
+  },
+  {
+   "node": 337,
+   "name": "FJ1493",
+   "label": "Right extensor indicis",
+   "outside_before_mm": 0.0,
+   "max_shift_mm": 1.39,
+   "vertices_moved": 32,
+   "vertices": 690
+  },
+  {
+   "node": 1923,
+   "name": "FJ3293",
+   "label": "Middle phalanx of left second toe",
+   "outside_before_mm": 0.0,
+   "max_shift_mm": 1.39,
+   "vertices_moved": 60,
+   "vertices": 197
+  },
+  {
+   "node": 1931,
+   "name": "FJ3301",
+   "label": "Middle phalanx of right third toe",
+   "outside_before_mm": 0.0,
+   "max_shift_mm": 1.36,
+   "vertices_moved": 33,
+   "vertices": 190
+  },
+  {
+   "node": 229,
+   "name": "FJ1435M",
+   "label": "Left semimembranosus",
+   "outside_before_mm": 0.0,
+   "max_shift_mm": 1.29,
+   "vertices_moved": 151,
+   "vertices": 2588
+  },
+  {
+   "node": 335,
+   "name": "FJ1492",
+   "label": "Right extensor digitorum",
+   "outside_before_mm": 0.0,
+   "max_shift_mm": 1.28,
+   "vertices_moved": 413,
+   "vertices": 3355
+  },
+  {
+   "node": 838,
+   "name": "FJ2072",
+   "label": "Dorsal digital artery of foot",
+   "outside_before_mm": 0.0,
+   "max_shift_mm": 1.26,
+   "vertices_moved": 248,
+   "vertices": 2988
+  },
+  {
+   "node": 1924,
+   "name": "FJ3294",
+   "label": "Middle phalanx of left third toe",
+   "outside_before_mm": 0.0,
+   "max_shift_mm": 1.25,
+   "vertices_moved": 36,
+   "vertices": 185
+  },
+  {
+   "node": 1005,
+   "name": "FJ2270",
+   "label": "Right basilic vein",
+   "outside_before_mm": 0.19,
+   "max_shift_mm": 1.19,
+   "vertices_moved": 871,
+   "vertices": 9080
+  },
+  {
+   "node": 921,
+   "name": "FJ2186",
+   "label": "Dorsal metacarpal vein",
+   "outside_before_mm": 0.17,
+   "max_shift_mm": 1.18,
+   "vertices_moved": 512,
+   "vertices": 2161
+  },
+  {
+   "node": 1930,
+   "name": "FJ3300",
+   "label": "Middle phalanx of right second toe",
+   "outside_before_mm": 0.0,
+   "max_shift_mm": 1.18,
+   "vertices_moved": 36,
+   "vertices": 192
+  },
+  {
+   "node": 889,
+   "name": "FJ2141",
+   "label": "Dorsal digital artery of foot",
+   "outside_before_mm": 0.0,
+   "max_shift_mm": 1.17,
+   "vertices_moved": 198,
+   "vertices": 2717
+  },
+  {
+   "node": 1940,
+   "name": "FJ3310",
+   "label": "Proximal phalanx of right big toe",
+   "outside_before_mm": 0.0,
+   "max_shift_mm": 1.17,
+   "vertices_moved": 51,
+   "vertices": 281
+  },
+  {
+   "node": 1830,
+   "name": "FJ3198",
+   "label": "Distal phalanx of right thumb",
+   "outside_before_mm": 0.0,
+   "max_shift_mm": 1.15,
+   "vertices_moved": 86,
+   "vertices": 187
+  },
+  {
+   "node": 2162,
+   "name": "FJ3585",
+   "label": "Right internal jugular vein",
+   "outside_before_mm": 0.0,
+   "max_shift_mm": 1.14,
+   "vertices_moved": 30,
+   "vertices": 153
+  },
+  {
+   "node": 1941,
+   "name": "FJ3311",
+   "label": "Proximal phalanx of left third toe",
+   "outside_before_mm": 0.0,
+   "max_shift_mm": 1.11,
+   "vertices_moved": 32,
+   "vertices": 248
+  },
+  {
+   "node": 1950,
+   "name": "FJ3320",
+   "label": "Proximal phalanx of right third toe",
+   "outside_before_mm": 0.0,
+   "max_shift_mm": 1.07,
+   "vertices_moved": 28,
+   "vertices": 276
+  },
+  {
+   "node": 1957,
+   "name": "FJ3327",
+   "label": "Proximal phalanx of right thumb",
+   "outside_before_mm": 0.0,
+   "max_shift_mm": 1.07,
+   "vertices_moved": 47,
+   "vertices": 197
+  },
+  {
+   "node": 1975,
+   "name": "FJ3345",
+   "label": "Right seventh costal cartilage",
+   "outside_before_mm": 0.0,
+   "max_shift_mm": 1.07,
+   "vertices_moved": 137,
+   "vertices": 1538
+  },
+  {
+   "node": 286,
+   "name": "FJ1467M",
+   "label": "Acromial part of left deltoid",
+   "outside_before_mm": 0.06,
+   "max_shift_mm": 1.06,
+   "vertices_moved": 8,
+   "vertices": 918
+  },
+  {
+   "node": 934,
+   "name": "FJ2199",
+   "label": "Dorsal metacarpal vein",
+   "outside_before_mm": 0.0,
+   "max_shift_mm": 1.04,
+   "vertices_moved": 299,
+   "vertices": 2157
+  },
+  {
+   "node": 1958,
+   "name": "FJ3328",
+   "label": "Proximal phalanx of left second toe",
+   "outside_before_mm": 0.0,
+   "max_shift_mm": 1.04,
+   "vertices_moved": 40,
+   "vertices": 233
+  },
+  {
+   "node": 1949,
+   "name": "FJ3319",
+   "label": "Proximal phalanx of right second toe",
+   "outside_before_mm": 0.0,
+   "max_shift_mm": 0.94,
+   "vertices_moved": 37,
+   "vertices": 236
+  },
+  {
+   "node": 1105,
+   "name": "FJ2370",
+   "label": "Right fourth common palmar digital artery",
+   "outside_before_mm": 0.0,
+   "max_shift_mm": 0.93,
+   "vertices_moved": 230,
+   "vertices": 511
+  },
+  {
+   "node": 872,
+   "name": "FJ2119",
+   "label": "Set of perforating veins",
+   "outside_before_mm": 0.0,
+   "max_shift_mm": 0.92,
+   "vertices_moved": 64,
+   "vertices": 1087
+  },
+  {
+   "node": 1086,
+   "name": "FJ2351",
+   "label": "Proper palmar digital vein of right little finger",
+   "outside_before_mm": 0.0,
+   "max_shift_mm": 0.92,
+   "vertices_moved": 222,
+   "vertices": 479
+  },
+  {
+   "node": 1774,
+   "name": "FJ3142",
+   "label": "Right testis",
+   "outside_before_mm": 0.0,
+   "max_shift_mm": 0.9,
+   "vertices_moved": 26,
+   "vertices": 108
+  },
+  {
+   "node": 1885,
+   "name": "FJ3255",
+   "label": "Left seventh costal cartilage",
+   "outside_before_mm": 0.0,
+   "max_shift_mm": 0.89,
+   "vertices_moved": 124,
+   "vertices": 1367
+  },
+  {
+   "node": 281,
+   "name": "FJ1464M",
+   "label": "Sternocostal part of left pectoralis major",
+   "outside_before_mm": 0.0,
+   "max_shift_mm": 0.87,
+   "vertices_moved": 7,
+   "vertices": 5466
+  },
+  {
+   "node": 1826,
+   "name": "FJ3194",
+   "label": "Distal phalanx of right little finger",
+   "outside_before_mm": 0.0,
+   "max_shift_mm": 0.87,
+   "vertices_moved": 103,
+   "vertices": 140
+  },
+  {
+   "node": 333,
+   "name": "FJ1491",
+   "label": "Right extensor digiti minimi",
+   "outside_before_mm": 0.0,
+   "max_shift_mm": 0.83,
+   "vertices_moved": 46,
+   "vertices": 1014
+  },
+  {
+   "node": 863,
+   "name": "FJ2100",
+   "label": "Set of perforating veins",
+   "outside_before_mm": 0.0,
+   "max_shift_mm": 0.81,
+   "vertices_moved": 117,
+   "vertices": 698
+  },
+  {
+   "node": 1053,
+   "name": "FJ2318",
+   "label": "Set of dorsal digital arteries",
+   "outside_before_mm": 0.0,
+   "max_shift_mm": 0.77,
+   "vertices_moved": 142,
+   "vertices": 4237
+  },
+  {
+   "node": 1951,
+   "name": "FJ3321",
+   "label": "Proximal phalanx of right fourth toe",
+   "outside_before_mm": 0.0,
+   "max_shift_mm": 0.77,
+   "vertices_moved": 25,
+   "vertices": 254
+  },
+  {
+   "node": 280,
+   "name": "FJ1464",
+   "label": "Sternocostal part of right pectoralis major",
+   "outside_before_mm": 0.0,
+   "max_shift_mm": 0.76,
+   "vertices_moved": 7,
+   "vertices": 5480
+  },
+  {
+   "node": 1770,
+   "name": "FJ3138",
+   "label": "Left testis",
+   "outside_before_mm": 0.0,
+   "max_shift_mm": 0.75,
+   "vertices_moved": 25,
+   "vertices": 107
+  },
+  {
+   "node": 168,
+   "name": "FJ1405",
+   "label": "Right calcaneal tendon",
+   "outside_before_mm": 0.0,
+   "max_shift_mm": 0.73,
+   "vertices_moved": 203,
+   "vertices": 3663
+  },
+  {
+   "node": 1918,
+   "name": "FJ3288",
+   "label": "Left hip bone",
+   "outside_before_mm": 0.0,
+   "max_shift_mm": 0.69,
+   "vertices_moved": 14,
+   "vertices": 1257
+  },
+  {
+   "node": 336,
+   "name": "FJ1492M",
+   "label": "Left extensor digitorum",
+   "outside_before_mm": 0.0,
+   "max_shift_mm": 0.68,
+   "vertices_moved": 176,
+   "vertices": 3350
+  },
+  {
+   "node": 1942,
+   "name": "FJ3312",
+   "label": "Proximal phalanx of left fourth toe",
+   "outside_before_mm": 0.0,
+   "max_shift_mm": 0.65,
+   "vertices_moved": 25,
+   "vertices": 255
+  },
+  {
+   "node": 338,
+   "name": "FJ1493M",
+   "label": "Left extensor indicis",
+   "outside_before_mm": 0.0,
+   "max_shift_mm": 0.62,
+   "vertices_moved": 22,
+   "vertices": 692
+  },
+  {
+   "node": 297,
+   "name": "FJ1473",
+   "label": "Humeral head of right flexor carpi ulnaris",
+   "outside_before_mm": 0.0,
+   "max_shift_mm": 0.57,
+   "vertices_moved": 76,
+   "vertices": 1887
+  },
+  {
+   "node": 1934,
+   "name": "FJ3304",
+   "label": "Middle phalanx of right little finger",
+   "outside_before_mm": 0.0,
+   "max_shift_mm": 0.53,
+   "vertices_moved": 76,
+   "vertices": 169
+  },
+  {
+   "node": 1932,
+   "name": "FJ3302",
+   "label": "Middle phalanx of right fourth toe",
+   "outside_before_mm": 0.0,
+   "max_shift_mm": 0.51,
+   "vertices_moved": 25,
+   "vertices": 220
+  },
+  {
+   "node": 170,
+   "name": "FJ1406",
+   "label": "Right extensor digitorum longus",
+   "outside_before_mm": 0.0,
+   "max_shift_mm": 0.5,
+   "vertices_moved": 164,
+   "vertices": 3964
+  },
+  {
+   "node": 2016,
+   "name": "FJ3387",
+   "label": "Right tibia",
+   "outside_before_mm": 0.0,
+   "max_shift_mm": 0.49,
+   "vertices_moved": 7,
+   "vertices": 857
+  },
+  {
+   "node": 195,
+   "name": "FJ1418M",
+   "label": "Left gluteus maximus",
+   "outside_before_mm": 0.0,
+   "max_shift_mm": 0.45,
+   "vertices_moved": 70,
+   "vertices": 2053
+  },
+  {
+   "node": 2122,
+   "name": "FJ3529",
+   "label": "Left superficial epigastric artery",
+   "outside_before_mm": 0.0,
+   "max_shift_mm": 0.44,
+   "vertices_moved": 330,
+   "vertices": 1391
+  },
+  {
+   "node": 334,
+   "name": "FJ1491M",
+   "label": "Left extensor digiti minimi",
+   "outside_before_mm": 0.0,
+   "max_shift_mm": 0.43,
+   "vertices_moved": 25,
+   "vertices": 1017
+  },
+  {
+   "node": 1103,
+   "name": "FJ2368",
+   "label": "Lateral proper palmar digital artery of right little finger",
+   "outside_before_mm": 0.0,
+   "max_shift_mm": 0.43,
+   "vertices_moved": 188,
+   "vertices": 335
+  },
+  {
+   "node": 1943,
+   "name": "FJ3313",
+   "label": "Proximal phalanx of left index finger",
+   "outside_before_mm": 0.0,
+   "max_shift_mm": 0.43,
+   "vertices_moved": 12,
+   "vertices": 222
+  },
+  {
+   "node": 283,
+   "name": "FJ1466",
+   "label": "Abductor digiti minimi of right hand",
+   "outside_before_mm": 0.0,
+   "max_shift_mm": 0.4,
+   "vertices_moved": 222,
+   "vertices": 625
+  },
+  {
+   "node": 371,
+   "name": "FJ1510",
+   "label": "Set of lumbricals of right hand",
+   "outside_before_mm": 0.0,
+   "max_shift_mm": 0.4,
+   "vertices_moved": 428,
+   "vertices": 3008
+  },
+  {
+   "node": 1811,
+   "name": "FJ3179",
+   "label": "Distal phalanx of left second toe",
+   "outside_before_mm": 0.0,
+   "max_shift_mm": 0.4,
+   "vertices_moved": 21,
+   "vertices": 169
+  },
+  {
+   "node": 1953,
+   "name": "FJ3323",
+   "label": "Proximal phalanx of right little finger",
+   "outside_before_mm": 0.0,
+   "max_shift_mm": 0.38,
+   "vertices_moved": 44,
+   "vertices": 187
+  },
+  {
+   "node": 171,
+   "name": "FJ1406M",
+   "label": "Left extensor digitorum longus",
+   "outside_before_mm": 0.0,
+   "max_shift_mm": 0.36,
+   "vertices_moved": 183,
+   "vertices": 3965
+  },
+  {
+   "node": 1812,
+   "name": "FJ3180",
+   "label": "Distal phalanx of left third toe",
+   "outside_before_mm": 0.0,
+   "max_shift_mm": 0.36,
+   "vertices_moved": 45,
+   "vertices": 188
+  },
+  {
+   "node": 138,
+   "name": "FJ1390",
+   "label": "Abductor digiti minimi of right foot",
+   "outside_before_mm": 0.0,
+   "max_shift_mm": 0.33,
+   "vertices_moved": 19,
+   "vertices": 1492
+  },
+  {
+   "node": 139,
+   "name": "FJ1390M",
+   "label": "Abductor digiti minimi of left foot",
+   "outside_before_mm": 0.0,
+   "max_shift_mm": 0.3,
+   "vertices_moved": 19,
+   "vertices": 1492
+  },
+  {
+   "node": 140,
+   "name": "FJ1391",
+   "label": "Flexor digiti minimi brevis of right foot",
+   "outside_before_mm": 0.0,
+   "max_shift_mm": 0.29,
+   "vertices_moved": 61,
+   "vertices": 820
+  },
+  {
+   "node": 1095,
+   "name": "FJ2360",
+   "label": "Proper palmar digital vein of right little finger",
+   "outside_before_mm": 0.0,
+   "max_shift_mm": 0.27,
+   "vertices_moved": 151,
+   "vertices": 302
+  },
+  {
+   "node": 141,
+   "name": "FJ1391M",
+   "label": "Flexor digiti minimi brevis of left foot",
+   "outside_before_mm": 0.0,
+   "max_shift_mm": 0.25,
+   "vertices_moved": 56,
+   "vertices": 821
+  },
+  {
+   "node": 871,
+   "name": "FJ2118",
+   "label": "Left posterior tibial vein",
+   "outside_before_mm": 0.0,
+   "max_shift_mm": 0.25,
+   "vertices_moved": 14,
+   "vertices": 6982
+  },
+  {
+   "node": 274,
+   "name": "FJ1461",
+   "label": "Right transversus thoracis",
+   "outside_before_mm": 0.0,
+   "max_shift_mm": 0.24,
+   "vertices_moved": 25,
+   "vertices": 4749
+  },
+  {
+   "node": 1988,
+   "name": "FJ3358",
+   "label": "Right fifth metacarpal bone",
+   "outside_before_mm": 0.0,
+   "max_shift_mm": 0.24,
+   "vertices_moved": 6,
+   "vertices": 279
+  },
+  {
+   "node": 2184,
+   "name": "FJ3614",
+   "label": "Right superficial epigastric artery",
+   "outside_before_mm": 0.0,
+   "max_shift_mm": 0.22,
+   "vertices_moved": 246,
+   "vertices": 1565
+  },
+  {
+   "node": 1925,
+   "name": "FJ3295",
+   "label": "Middle phalanx of left fourth toe",
+   "outside_before_mm": 0.0,
+   "max_shift_mm": 0.19,
+   "vertices_moved": 7,
+   "vertices": 183
+  },
+  {
+   "node": 341,
+   "name": "FJ1495",
+   "label": "Right extensor pollicis longus",
+   "outside_before_mm": 0.0,
+   "max_shift_mm": 0.18,
+   "vertices_moved": 71,
+   "vertices": 1177
+  },
+  {
+   "node": 1069,
+   "name": "FJ2334",
+   "label": "Lateral proper palmar digital artery of left middle finger",
+   "outside_before_mm": 0.0,
+   "max_shift_mm": 0.17,
+   "vertices_moved": 56,
+   "vertices": 439
+  },
+  {
+   "node": 169,
+   "name": "FJ1405M",
+   "label": "Left calcaneal tendon",
+   "outside_before_mm": 0.0,
+   "max_shift_mm": 0.15,
+   "vertices_moved": 52,
+   "vertices": 3661
+  },
+  {
+   "node": 275,
+   "name": "FJ1461M",
+   "label": "Left transversus thoracis",
+   "outside_before_mm": 0.0,
+   "max_shift_mm": 0.15,
+   "vertices_moved": 25,
+   "vertices": 4745
+  },
+  {
+   "node": 372,
+   "name": "FJ1510M",
+   "label": "Set of lumbricals of left hand",
+   "outside_before_mm": 0.0,
+   "max_shift_mm": 0.15,
+   "vertices_moved": 223,
+   "vertices": 3012
+  },
+  {
+   "node": 1989,
+   "name": "FJ3359",
+   "label": "Right fifth metatarsal bone",
+   "outside_before_mm": 0.0,
+   "max_shift_mm": 0.12,
+   "vertices_moved": 10,
+   "vertices": 436
+  },
+  {
+   "node": 177,
+   "name": "FJ1409M",
+   "label": "Left fibularis brevis",
+   "outside_before_mm": 0.0,
+   "max_shift_mm": 0.11,
+   "vertices_moved": 24,
+   "vertices": 1605
+  },
+  {
+   "node": 1061,
+   "name": "FJ2326",
+   "label": "Proper palmar digital vein of left middle finger",
+   "outside_before_mm": 0.0,
+   "max_shift_mm": 0.11,
+   "vertices_moved": 34,
+   "vertices": 394
+  },
+  {
+   "node": 1082,
+   "name": "FJ2347",
+   "label": "Set of dorsal metacarpal arteries",
+   "outside_before_mm": 0.0,
+   "max_shift_mm": 0.11,
+   "vertices_moved": 95,
+   "vertices": 2167
+  },
+  {
+   "node": 301,
+   "name": "FJ1475",
+   "label": "Right flexor digitorum superficialis",
+   "outside_before_mm": 0.0,
+   "max_shift_mm": 0.1,
+   "vertices_moved": 16,
+   "vertices": 6109
+  },
+  {
+   "node": 887,
+   "name": "FJ2137",
+   "label": "Right descending genicular artery",
+   "outside_before_mm": 0.0,
+   "max_shift_mm": 0.09,
+   "vertices_moved": 85,
+   "vertices": 3338
+  },
+  {
+   "node": 1784,
+   "name": "FJ3152",
+   "label": "Right hip bone",
+   "outside_before_mm": 0.0,
+   "max_shift_mm": 0.09,
+   "vertices_moved": 8,
+   "vertices": 1282
+  },
+  {
+   "node": 942,
+   "name": "FJ2207",
+   "label": "Plantar metatarsal vein",
+   "outside_before_mm": 0.0,
+   "max_shift_mm": 0.08,
+   "vertices_moved": 132,
+   "vertices": 1923
+  },
+  {
+   "node": 926,
+   "name": "FJ2191",
+   "label": "Plantar metatarsal vein",
+   "outside_before_mm": 0.0,
+   "max_shift_mm": 0.07,
+   "vertices_moved": 117,
+   "vertices": 1953
+  },
+  {
+   "node": 2007,
+   "name": "FJ3378",
+   "label": "Right nasal bone",
+   "outside_before_mm": 0.0,
+   "max_shift_mm": 0.07,
+   "vertices_moved": 52,
+   "vertices": 265
+  },
+  {
+   "node": 230,
+   "name": "FJ1436",
+   "label": "Right semitendinosus",
+   "outside_before_mm": 0.0,
+   "max_shift_mm": 0.06,
+   "vertices_moved": 21,
+   "vertices": 1812
+  },
+  {
+   "node": 1021,
+   "name": "FJ2286",
+   "label": "Right median antebrachial vein",
+   "outside_before_mm": 0.0,
+   "max_shift_mm": 0.06,
+   "vertices_moved": 302,
+   "vertices": 2716
+  },
+  {
+   "node": 1092,
+   "name": "FJ2357",
+   "label": "Proper palmar digital vein of right middle finger",
+   "outside_before_mm": 0.0,
+   "max_shift_mm": 0.06,
+   "vertices_moved": 58,
+   "vertices": 455
+  },
+  {
+   "node": 1821,
+   "name": "FJ3189",
+   "label": "Distal phalanx of right second toe",
+   "outside_before_mm": 0.0,
+   "max_shift_mm": 0.06,
+   "vertices_moved": 12,
+   "vertices": 170
+  },
+  {
+   "node": 1822,
+   "name": "FJ3190",
+   "label": "Distal phalanx of right third toe",
+   "outside_before_mm": 0.0,
+   "max_shift_mm": 0.06,
+   "vertices_moved": 14,
+   "vertices": 162
+  },
+  {
+   "node": 1883,
+   "name": "FJ3253",
+   "label": "Left fifth metatarsal bone",
+   "outside_before_mm": 0.0,
+   "max_shift_mm": 0.06,
+   "vertices_moved": 7,
+   "vertices": 447
+  },
+  {
+   "node": 1882,
+   "name": "FJ3252",
+   "label": "Left fifth metacarpal bone",
+   "outside_before_mm": 0.0,
+   "max_shift_mm": 0.04,
+   "vertices_moved": 5,
+   "vertices": 282
+  },
+  {
+   "node": 1955,
+   "name": "FJ3325",
+   "label": "Proximal phalanx of right middle finger",
+   "outside_before_mm": 0.0,
+   "max_shift_mm": 0.04,
+   "vertices_moved": 6,
+   "vertices": 271
+  },
+  {
+   "node": 1085,
+   "name": "FJ2350",
+   "label": "Right palmar metacarpal vein",
+   "outside_before_mm": 0.0,
+   "max_shift_mm": 0.03,
+   "vertices_moved": 25,
+   "vertices": 624
+  },
+  {
+   "node": 347,
+   "name": "FJ1498",
+   "label": "Right flexor pollicis longus",
+   "outside_before_mm": 0.0,
+   "max_shift_mm": 0.02,
+   "vertices_moved": 15,
+   "vertices": 1781
+  },
+  {
+   "node": 1102,
+   "name": "FJ2367",
+   "label": "Medial proper palmar digital artery of right middle finger",
+   "outside_before_mm": 0.0,
+   "max_shift_mm": 0.02,
+   "vertices_moved": 48,
+   "vertices": 451
+  },
+  {
+   "node": 1813,
+   "name": "FJ3181",
+   "label": "Distal phalanx of left fourth toe",
+   "outside_before_mm": 0.0,
+   "max_shift_mm": 0.02,
+   "vertices_moved": 14,
+   "vertices": 146
+  },
+  {
+   "node": 284,
+   "name": "FJ1466M",
+   "label": "Abductor digiti minimi of left hand",
+   "outside_before_mm": 0.0,
+   "max_shift_mm": 0.01,
+   "vertices_moved": 17,
+   "vertices": 620
+  },
+  {
+   "node": 194,
+   "name": "FJ1418",
+   "label": "Right gluteus maximus",
+   "outside_before_mm": 0.0,
+   "max_shift_mm": 0.0,
+   "vertices_moved": 11,
+   "vertices": 2053
+  },
+  {
+   "node": 235,
+   "name": "FJ1438M",
+   "label": "Left tensor fasciae latae",
+   "outside_before_mm": 0.0,
+   "max_shift_mm": 0.0,
+   "vertices_moved": 4,
+   "vertices": 1087
+  },
+  {
+   "node": 1083,
+   "name": "FJ2348",
+   "label": "Set of dorsal metacarpal arteries",
+   "outside_before_mm": 0.0,
+   "max_shift_mm": 0.0,
+   "vertices_moved": 12,
+   "vertices": 2169
+  },
+  {
+   "node": 1106,
+   "name": "FJ2371",
+   "label": "Right arteria princeps pollicis",
+   "outside_before_mm": 0.0,
+   "max_shift_mm": 0.0,
+   "vertices_moved": 13,
+   "vertices": 579
+  },
+  {
+   "node": 1902,
+   "name": "FJ3272",
+   "label": "Left nasal bone",
+   "outside_before_mm": 0.0,
+   "max_shift_mm": 0.0,
+   "vertices_moved": 2,
+   "vertices": 263
+  },
+  {
+   "node": 1933,
+   "name": "FJ3303",
+   "label": "Middle phalanx of right index finger",
+   "outside_before_mm": 0.0,
+   "max_shift_mm": 0.0,
+   "vertices_moved": 6,
+   "vertices": 190
+  }
+ ]
+}

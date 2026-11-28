@@ -5,7 +5,9 @@ listed only in the IS-A tree (mostly individual muscles, smaller vessels, nerves
 and brain structures) are grouped by their IS-A ancestry. Source duplicates, meshes the
 archive repeats under another file ID, are kept once. Geometry conversion matches the
 bone study: millimetres to metres, Z-up to Y-up, source normals kept. No registration
-to the HRA bodies is applied.
+to the HRA bodies is applied. Afterwards tools/skin_conform.py pulls the few parts that
+poke through the skin just under it (docs/audit/SKIN_CONFORM.md); record the corrected
+file's hash and size in the catalogue and content/reference_frames.json.
 """
 
 from __future__ import annotations

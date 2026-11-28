@@ -54,6 +54,11 @@ female and 59 male records were added). `tools/build_sample_pack.py` then reads
 the supplemented file. `tools/build_full_body.py` adds the 4.3 meshes to the
 complete body, checking each file's hash and `File ID` header.
 
+After building, `tools/skin_conform.py` pulls every part that pokes through the skin
+back just under it, in each supplemented body and the complete body. It moves vertex
+positions only, so node indices and catalogue IDs stay the same; see
+[the skin correction audit](SKIN_CONFORM.md).
+
 The supplemented bodies have new file hashes, so the prepared caches, the
 orientation records and any saved views tied to the old female or male file
 are refreshed or reported as changed.

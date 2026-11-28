@@ -6,7 +6,7 @@
   "version": "United source files v1.1 (deliberately pinned; not a latest-release claim)",
   "license": "CC-BY-4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
-  "modifications": "GLB files unchanged. The draft catalogue excludes extraction-site roots; display materials and inspection displacement are runtime changes. The female and male bodies also carry later HRA organs appended by tools/build_hra_supplements.py (content/hra_supplements_manifest.json); United nodes are unchanged.",
+  "modifications": "GLB files unchanged. The draft catalogue excludes extraction-site roots; display materials and inspection displacement are runtime changes. The female and male bodies also carry later HRA organs appended by tools/build_hra_supplements.py (content/hra_supplements_manifest.json); United nodes are unchanged except that tools/skin_conform.py then pulls parts poking through the skin just under it (positions only; docs/audit/SKIN_CONFORM.md).",
   "files": [
     {
       "local_path": "assets/hra/female.glb",
@@ -17,8 +17,8 @@
       "label": "Female reference (HRA v1.1)",
       "anatomy_root": "VH_F",
       "supplemented_path": "assets/hra/female-supplemented.glb",
-      "supplemented_sha256": "07f4d50b29add03126c7ba98253454f55818fb0545640ce86c1b16f95c740553",
-      "supplemented_bytes": 140463672
+      "supplemented_sha256": "c6b2e8c8683513a6fb240167a0f289716e19123752ee39fb802f585967b851ee",
+      "supplemented_bytes": 140465200
     },
     {
       "local_path": "assets/hra/male.glb",
@@ -29,8 +29,8 @@
       "label": "Male reference (HRA v1.1)",
       "anatomy_root": "VH_M",
       "supplemented_path": "assets/hra/male-supplemented.glb",
-      "supplemented_sha256": "69c13b7c5cec3574007a2367470c2138baa23d2680d7edf01ce542170e19af56",
-      "supplemented_bytes": 101654380
+      "supplemented_sha256": "b93902655372d6e3f1b9c1a2b4d713b0495d77f82b82bc43ed5b1db71ff56178",
+      "supplemented_bytes": 101654584
     },
     {
       "local_path": "third_party/HRA-LICENSE.txt",

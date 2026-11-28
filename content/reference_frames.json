@@ -3,7 +3,7 @@
   "review_status": "source geometry checked; medical review pending",
   "references": {
     "female": {
-      "source_sha256": "07f4d50b29add03126c7ba98253454f55818fb0545640ce86c1b16f95c740553",
+      "source_sha256": "c6b2e8c8683513a6fb240167a0f289716e19123752ee39fb802f585967b851ee",
       "left": [
         1,
         0,
@@ -21,7 +21,7 @@
       ]
     },
     "male": {
-      "source_sha256": "69c13b7c5cec3574007a2367470c2138baa23d2680d7edf01ce542170e19af56",
+      "source_sha256": "b93902655372d6e3f1b9c1a2b4d713b0495d77f82b82bc43ed5b1db71ff56178",
       "left": [
         1,
         0,
@@ -57,7 +57,7 @@
       ]
     },
     "bodyparts-male-complete": {
-      "source_sha256": "9e3b751a4f34cc018cc01c127a7e6187d29bf29c5b9ef9b222eb22353c6eac9c",
+      "source_sha256": "fb93490f234d330d594caa14b004992402cdd828d12564e49c0dad218c60e194",
       "left": [
         1,
         0,

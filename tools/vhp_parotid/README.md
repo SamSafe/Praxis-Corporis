@@ -52,7 +52,10 @@ byte, restore their committed GLBs from `assets/vhp-ct/` into the parts folder b
 | Check renders | `render.py` | PNG |
 | Register with the bodies and cards | `integrate_ct_parts.py PARTS` then `--map` after `build_sample_pack.py` | manifest groups, card mappings |
 
-After registering: `tools/build_hra_supplements.py`, update the supplemented hashes in
-`content/source_manifest.json` and `content/reference_frames.json`,
+After registering: `tools/build_hra_supplements.py`, then `tools/skin_conform.py` on each
+supplemented body (this venv; `--skin VH_F_skin` or `VH_M_skin`, report to
+`docs/audit/skin-conform-<body>.json`; see [the audit](../../docs/audit/SKIN_CONFORM.md)),
+update the supplemented hashes in `content/source_manifest.json` and
+`content/reference_frames.json`,
 `tools/build_sample_pack.py`, `integrate_ct_parts.py --map`, coverage notes, then
 `tools/prepare_assets.gd`.
