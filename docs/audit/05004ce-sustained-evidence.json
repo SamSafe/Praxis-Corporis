@@ -1,0 +1,41 @@
+{
+  "scope": "Exact private Windows archive of 05004ce, 57 one-minute measurements across 19 workloads; 36 of 57 samples retained focus, which was lost from the end of repetition 2.",
+  "profiler_sha256": "0542a41c02e9d139311b24c24174fd2470bb700c1c1960a58cfacbabcd9e4abf",
+  "verifier_sha256": "fe6599f6d9b7d76af7a37e599fe0c241cb6675a553c2377cc6fd280d8b0d4080",
+  "validator_sha256": "bf85f5992659d0238370a5df4004961e6876db65bcd74a07744adfaef690165d",
+  "formatter_sha256": "e46f730bdd77362806e8ca65f0b552195f9c994c1d65b911d9330dce5ad21bbc",
+  "files": {
+    "05004ce-sustained-profile.json": {
+      "sha256": "1c249fec1f02f45ae76bc070d85f094046b7e709d955921462f929d8479a304f",
+      "bytes": 2534980
+    },
+    "05004ce-sustained-profile-qa.json": {
+      "sha256": "1645bdac08638900b551609f2c69b665ad1404e0f4c928064a2f7e6649bb7aad",
+      "bytes": 28124
+    },
+    "05004ce-sustained-profile-attempt.json": {
+      "sha256": "8ca592fefb24ca03a0a422b9d0b0f1c791596606bda2fcd6f58611163f35b4d1",
+      "bytes": 1729
+    },
+    "05004ce-sustained-profile-runtime.log.txt": {
+      "sha256": "b9faec3d2404a8ad1b319317b81d4307d3e1d2618b4229c094d7a116286e359e",
+      "bytes": 10499
+    },
+    "05004ce-sustained-profile-engine.log.txt": {
+      "sha256": "aa8f5cc6d751232a24255302884d3a2696231348c9aaf76e8c09cfb0ff1faba7",
+      "bytes": 10238
+    },
+    "WINDOWS_05004CE_SUSTAINED.md": {
+      "sha256": "9074951e5e8fa6d085d3323a4ab7dfc9d5a367b14e217779c5abaccb0c181e59",
+      "bytes": 19737
+    },
+    "05004ce-sustained-validation.json": {
+      "sha256": "e5a594488bcd2e71586eafecc280518192fe1034e58e11e0afb694676a414701",
+      "bytes": 2030
+    },
+    "05004ce-sustained-python.log.txt": {
+      "sha256": "7231f26fdca01d0b0a07300da2e1fe867f59e87ff772786c5c44e9ea3229a5a4",
+      "bytes": 18278
+    }
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "result": "complete raw measurement validation; 36 of 57 samples retained focus; host conditions uncontrolled",
+  "source_revision": "05004cee40e7be0cf8a5a9cb52123fecbb93bd50",
+  "artifact": {
+    "file": "PraxisCorporis-Windows-x64-private.zip",
+    "bytes": 670412054,
+    "sha256": "4aead181a2dbb5ee059e1a4cb8d844614e0666981cadaa4689ce5ace40fa6ec8",
+    "architectures": [
+      "x86_64"
+    ]
+  },
+  "samples": 57,
+  "loads": 24,
+  "distinct_workloads": 19,
+  "focus": {
+    "focused_throughout": {
+      "samples": 36,
+      "minimum_fps": 52.739474958780725,
+      "maximum_fps": 59.91052983139427
+    },
+    "focus_interrupted": {
+      "samples": 21
+    }
+  },
+  "measured_seconds": 3420.48306,
+  "frames": 200611,
+  "intervals_over_33_33_ms": 861,
+  "intervals_over_100_ms": 5,
+  "maximum_interval_ms": 118.515,
+  "all_scene_buffers_native_1920x1080": true,
+  "process_memory_observations": {
+    "peak_working_set_bytes_observed": 2652688384,
+    "maximum_private_bytes_sampled": 2871836672,
+    "sampling_interval_ms": 500,
+    "scope": "Entire native process; not per-scene or GPU memory."
+  },
+  "session_cleanup": {
+    "status": "removed",
+    "path": "C:\\Users\\king-\\AppData\\Local\\Temp\\PraxisCorporis-QA-443ba421c24f46ea9f08ffce81f4303a"
+  },
+  "limitations": [
+    "Focus flags record whether focus held throughout; foreground use, background work and thermal state were not observed.",
+    "Window focus was lost for 21 of 57 samples: the male vertebrae study in repetition 2 and all of repetition 3. What took focus was not observed; those samples ran slower and are retained in the raw data.",
+    "In focused samples the complete male body is the slowest reference: whole-body orbit 52.7-54.3 FPS, chest orbit 54.8 FPS; every other focused workload averages 59.9 FPS.",
+    "All five intervals over 100 ms occurred in the complete body chest orbit of repetition 3, after focus was lost.",
+    "No Mac, representative-device, additional-workload or minimum-hardware acceptance is established."
+  ]
+}

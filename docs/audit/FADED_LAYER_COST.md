@@ -77,8 +77,10 @@ quarters and the side show the heart unobstructed.
 
 ## Limits
 
-- These are development-run diagnostics. The exported build has not had a sustained
-  profile with this change; that needs an hour on an idle PC.
+- These are development-run diagnostics. The exported build `05004ce` was then
+  profiled at 1080p ([current observations](CURRENT_PERFORMANCE_VERIFICATION.md)). In its
+  36 focused samples, the complete body's chest orbit averages 54.8 FPS, against
+  39.3–41.5 FPS before.
 - The complete body's whole-body orbit (50–53 FPS) has no faded layers. Its frame time
   is dominated by about 2,280 draw calls, and this change does not address it.
 - The visual comparison is numerical and by eye, not a review.

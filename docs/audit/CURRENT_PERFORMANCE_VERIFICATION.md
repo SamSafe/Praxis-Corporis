@@ -1,6 +1,62 @@
 # Current native performance observations
 
-The exact `853a6bb` private Windows archive completed all 57 one-minute samples at
+The exact `05004ce` private Windows archive completed all 57 one-minute samples at
+actual 1920 × 1080: nineteen workloads across eight references, repeated three times.
+Checked 2026-11-29. **Window focus held for 36 of 57 samples:** it was lost near the end
+of the second repetition and stayed lost through the third. What took focus was not
+observed. Power was on AC. The run started after the PC had no keyboard or mouse input
+for 31 minutes and total CPU stayed below 12% for 3 minutes.
+
+Build `05004ce` lights faded parts per vertex instead of per pixel, and fades the
+female body's breasts over a selection beneath them. The [faded-layer diagnostic](FADED_LAYER_COST.md)
+explains both changes. Geometry and content are those of `853a6bb`. The Windows ZIP is
+670,412,054 bytes, SHA-256 `4aead181a2dbb5ee059e1a4cb8d844614e0666981cadaa4689ce5ace40fa6ec8`.
+The same archive passes [native headless QA](windows-qa-05004ce/report.json).
+
+## Build 05004ce
+
+| Measurement | Recorded result |
+| --- | --- |
+| Completed samples / reference loads | 57 / 24 |
+| Retained rendered intervals / measured duration | 200,611 / 3,420.48 seconds |
+| Fully focused samples | 36 of 57 (repetitions 1 and 2, except the male vertebrae study in repetition 2) |
+| Focused: complete male body, chest orbit with faded lungs and labels | 54.8 FPS in both focused repeats; p95 32.7–32.8 ms; about 5% of intervals over 33.33 ms |
+| Focused: complete male body, whole-body orbit | 52.7–54.3 FPS; p95 20.2–20.4 ms |
+| Focused: every other workload | 59.9 FPS |
+| Focused: intervals above 33.33 ms / 100 ms | 322 / 0 |
+| Focused: largest rendered interval | 50.89 ms |
+| All samples: intervals above 33.33 ms / 100 ms | 861 / 5 (all five in the complete body's chest orbit, after focus was lost) |
+| Largest reference load (wall time) | 5.89 seconds in repetitions 1 and 2; 7.82 seconds after focus was lost |
+| Observed peak process working set | 2,652,688,384 bytes |
+| Maximum sampled private memory | 2,871,836,672 bytes |
+
+**Compared with `853a6bb` (all samples focused):**
+
+- The complete body's chest orbit rose from 39.3–41.5 to 54.8 FPS. Its intervals over
+  33.33 ms fell from about 14% to about 5%.
+- The female and male chest orbits held 59.9 FPS, with p95 frame time down from
+  23.0–25.0 ms to 19.2–20.1 ms.
+- The complete body's whole-body orbit has no faded layers. It rose from 50.2–52.8 to
+  52.7–54.3 FPS, within the earlier run's repeat-to-repeat spread.
+
+Samples that lost focus ran slower, for example 37.2 FPS for the complete body's
+whole-body orbit. They are kept in the raw data and the generated observations.
+
+Per-workload ranges, percentiles, loading stages and source geometry fingerprints are
+in the [generated observations](WINDOWS_05004CE_SUSTAINED.md). Evidence:
+
+- [Raw measurements](05004ce-sustained-profile.json).
+- [Exact-artifact native report](05004ce-sustained-profile-qa.json) and
+  [attempt record](05004ce-sustained-profile-attempt.json).
+- [Runtime](05004ce-sustained-profile-runtime.log.txt) and
+  [engine](05004ce-sustained-profile-engine.log.txt) logs.
+- [Derived scope checks](05004ce-sustained-validation.json).
+- [Evidence hashes](05004ce-sustained-evidence.json).
+- [All 102 Python checks](05004ce-sustained-python.log.txt).
+
+## Build 853a6bb: the latest run with every sample focused
+
+The `853a6bb` private Windows archive completed all 57 one-minute samples at
 actual 1920 × 1080: nineteen workloads across eight references, repeated three times.
 Checked 2026-11-29. **Window focus held throughout every sample.** Power was on AC.
 The run started after the PC had no keyboard or mouse input for 21 minutes and total
@@ -22,7 +78,7 @@ The Windows ZIP is 670,412,447 bytes, SHA-256
 `5975d20ae8ac767fff591ad4873213776884ccddc71194b6a22bb5abc26e4f0b`. The same archive
 passes [native headless QA](windows-qa-853a6bb/report.json).
 
-## Observed results
+### Observed results
 
 | Measurement | Recorded result |
 | --- | --- |
@@ -56,8 +112,8 @@ costs the most. All samples and outliers remain in the raw report.
 
 A later [diagnostic](FADED_LAYER_COST.md) found that the chest orbit's frame time goes
 mostly to the 758 see-through layers the heart selection fades. Faded parts are now lit
-per vertex, which saves 14–26% of GPU time in the chest scene in development runs. No
-sustained profile of an exported build with that change exists yet.
+per vertex, which saves 14–26% of GPU time in the chest scene in development runs.
+Build `05004ce`, above, measures that change in an exported build.
 
 The host reports Windows 11 Home build 26300, Ryzen 5 PRO 6650U, AMD Radeon Graphics
 (driver 32.0.21037.3009) and 15,859,003,392 bytes of physical RAM, with the Balanced
@@ -66,7 +122,7 @@ fingerprints are in the [generated observations](WINDOWS_853A6BB_SUSTAINED.md).
 These are frame-callback cadence and process-memory observations; they do not
 measure GPU execution or presentation latency, or establish minimum hardware.
 
-## Discarded first attempt
+### Discarded first attempt
 
 An earlier run of the same archive, from 02:00 UTC on 2026-11-29, also passed
 validation, but it measured the host rather than the build:
@@ -80,7 +136,7 @@ The process was ended and the run repeated. The discarded raw report's hash is i
 [derived scope checks](853a6bb-sustained-validation.json); its data is not kept in the
 repository.
 
-## Validation and evidence
+### Validation and evidence
 
 The native process exits with code 0. Its complete workload plan, repetitions,
 reference hashes, raw interval arithmetic/percentiles, exact viewport configuration,
