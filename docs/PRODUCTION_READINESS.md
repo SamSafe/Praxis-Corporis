@@ -40,10 +40,10 @@ controls are rejected. [Exact pair, evidence and limits](audit/PRIVATE_UPGRADE_V
 
 Rendering measurements of build `05004ce` (revision 17 content, corrected body
 geometry, faded parts lit per vertex) cover all nineteen workloads at actual 1080p: 57
-one-minute samples retain 200,611 intervals. Focus held in 36 of 57 samples. In those,
-seventeen workloads average 59.9 FPS, the complete male body's whole-body and chest
-orbits average 52.7–54.3 and 54.8 FPS, and no interval exceeds 100 ms. The previous
-build, `853a6bb`, held focus in every sample, with that chest orbit at 39.3–41.5 FPS. Background work and thermal state were uncontrolled, so
+one-minute samples retain 202,268 intervals, with focus held in every sample.
+Seventeen workloads average 59.8–59.9 FPS, the complete male body's whole-body and chest
+orbits average 51.2–53.2 and 53.1–53.5 FPS, and no interval exceeds 100 ms. In the
+previous build, `853a6bb`, that chest orbit measured 39.3–41.5 FPS. Background work and thermal state were uncontrolled, so
 controlled foreground acceptance remains open. All 102 Python checks pass.
 [Current evidence and limits](audit/CURRENT_PERFORMANCE_VERIFICATION.md).
 
@@ -97,7 +97,7 @@ tasks. Its presence is a plan, not a completed trial record.
 | Declared scope and coverage in both bodies | [Coverage inventory](../content/coverage_notes.json) and [scope](SCOPE.md) explicitly retain missing skeleton/muscle/nerve coverage, unregistered studies, unavailable cutaways/comparisons and injury scenarios. Final release inventory and required content remain unresolved. |
 | Qualified review of published content | [Study content](../content/study_content.json) retains 247 cards, 173 conditions and one route as drafts, with human source and expert reviews pending. The [version-specific review packet](CONTENT_REVIEW_PACKET.md) covers build `853a6bb` (revision 17, with the corrected body geometry) with reviewer-readable text, frozen JSON, exact build identities and a 421-row results template. Geometry/labels also remain unreviewed. Obtain actual human evidence; preparation and automated checks cannot supply it. |
 | Private pilot | Complete and retain actual task observations on representative Windows and Mac devices, including keyboard and trackpad use. No completed acceptance record is supplied by the automated runtime reports. |
-| Performance | [Current 57-sample measurements](audit/CURRENT_PERFORMANCE_VERIFICATION.md) cover `05004ce`, nineteen workloads and actual 1080p on one Windows host; 36 of 57 samples retained focus, and in those the complete male body's chest orbit averages 54.8 FPS (39.3–41.5 in the all-focused `853a6bb` run). Controlled foreground, representative Windows/Mac, additional-density/overlay/transition and agreed load/memory-budget evidence remain required by the [protocol](PERFORMANCE_PROTOCOL.md). Historical all-focused measurements remain tied to `ae600197`. |
+| Performance | [Current 57-sample measurements](audit/CURRENT_PERFORMANCE_VERIFICATION.md) cover `05004ce`, nineteen workloads and actual 1080p on one Windows host, with every sample focused; the complete male body's chest orbit averages 53.1–53.5 FPS (39.3–41.5 for `853a6bb`). Controlled foreground, representative Windows/Mac, additional-density/overlay/transition and agreed load/memory-budget evidence remain required by the [protocol](PERFORMANCE_PROTOCOL.md). Historical all-focused measurements remain tied to `ae600197`. |
 | Accessibility | Keyboard, focus, scalable text and text alternatives are implemented and checked. Native names, 3D focus, query updates and page/filter actions pass. Native assistive scrolling/row activation, actual screen-reader trials and conformance evidence remain open. |
 | Persistence and upgrades | Current-version save/reopen/recovery and the [exact Windows private pair](audit/PRIVATE_UPGRADE_VERIFICATION.md) pass. The [update/rollback guide](PRIVATE_UPDATE_TRIAL.md) covers backups and preserving later notes. Actual Mac, future schema/content changes and the public update process remain open. |
 | Offline behavior and downloads | Starter content is bundled; local behavior is implemented. Confirm the actual device experience and document any eventual update/download flow. |

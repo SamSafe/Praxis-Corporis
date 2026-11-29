@@ -1,11 +1,12 @@
 # Current native performance observations
 
-The exact `05004ce` private Windows archive completed all 57 one-minute samples at
-actual 1920 × 1080: nineteen workloads across eight references, repeated three times.
-Checked 2026-11-29. **Window focus held for 36 of 57 samples:** it was lost near the end
-of the second repetition and stayed lost through the third. What took focus was not
-observed. Power was on AC. The run started after the PC had no keyboard or mouse input
-for 31 minutes and total CPU stayed below 12% for 3 minutes.
+The exact `05004ce` private Windows archive was measured twice at actual 1920 × 1080,
+each time with 57 one-minute samples: nineteen workloads across eight references,
+repeated three times. Checked 2026-11-29. **In the second run, window focus held
+throughout every sample.** Power was on AC. That run started after the PC had no
+keyboard or mouse input for 200 minutes and total CPU stayed below 12% for 3 minutes.
+Background work and thermal state during the run were not observed or controlled, so
+this is a complete measurement, not a controlled foreground trial.
 
 Build `05004ce` lights faded parts per vertex instead of per pixel, and fades the
 female body's breasts over a selection beneath them. The [faded-layer diagnostic](FADED_LAYER_COST.md)
@@ -13,48 +14,68 @@ explains both changes. Geometry and content are those of `853a6bb`. The Windows 
 670,412,054 bytes, SHA-256 `4aead181a2dbb5ee059e1a4cb8d844614e0666981cadaa4689ce5ace40fa6ec8`.
 The same archive passes [native headless QA](windows-qa-05004ce/report.json).
 
-## Build 05004ce
+## Build 05004ce, second run: every sample focused
 
 | Measurement | Recorded result |
 | --- | --- |
 | Completed samples / reference loads | 57 / 24 |
-| Retained rendered intervals / measured duration | 200,611 / 3,420.48 seconds |
-| Fully focused samples | 36 of 57 (repetitions 1 and 2, except the male vertebrae study in repetition 2) |
-| Focused: complete male body, chest orbit with faded lungs and labels | 54.8 FPS in both focused repeats; p95 32.7–32.8 ms; about 5% of intervals over 33.33 ms |
-| Focused: complete male body, whole-body orbit | 52.7–54.3 FPS; p95 20.2–20.4 ms |
-| Focused: every other workload | 59.9 FPS |
-| Focused: intervals above 33.33 ms / 100 ms | 322 / 0 |
-| Focused: largest rendered interval | 50.89 ms |
-| All samples: intervals above 33.33 ms / 100 ms | 861 / 5 (all five in the complete body's chest orbit, after focus was lost) |
-| Largest reference load (wall time) | 5.89 seconds in repetitions 1 and 2; 7.82 seconds after focus was lost |
-| Observed peak process working set | 2,652,688,384 bytes |
-| Maximum sampled private memory | 2,871,836,672 bytes |
+| Retained rendered intervals / measured duration | 202,268 / 3,420.51 seconds |
+| Fully focused samples | 57 of 57 |
+| Complete male body, chest orbit with faded lungs and labels | 53.1–53.5 FPS; p95 33.6–34.2 ms; 5.1–6.1% of intervals over 33.33 ms |
+| Complete male body, whole-body orbit | 51.2–53.2 FPS; p95 20.6–23.2 ms |
+| Every other workload | 59.8–59.9 FPS |
+| Intervals above 33.33 ms | 554: 543 in the complete body's chest orbit, 6 in its whole-body orbit, 4 and 1 in the male and female chest orbits |
+| Intervals above 100 ms | 0 |
+| Largest rendered interval | 53.28 ms |
+| Largest reference load (wall time) | 5.94 seconds (complete male body) |
+| Largest process gap while loading | 384.66 ms |
+| Observed peak process working set | 2,656,317,440 bytes |
+| Maximum sampled private memory | 2,873,090,048 bytes |
 
-**Compared with `853a6bb` (all samples focused):**
+**Compared with `853a6bb` (also all samples focused):**
 
-- The complete body's chest orbit rose from 39.3–41.5 to 54.8 FPS. Its intervals over
-  33.33 ms fell from about 14% to about 5%.
+- The complete body's chest orbit rose from 39.3–41.5 to 53.1–53.5 FPS. Its intervals
+  over 33.33 ms fell from about 14% to 5–6%.
 - The female and male chest orbits held 59.9 FPS, with p95 frame time down from
-  23.0–25.0 ms to 19.2–20.1 ms.
-- The complete body's whole-body orbit has no faded layers. It rose from 50.2–52.8 to
-  52.7–54.3 FPS, within the earlier run's repeat-to-repeat spread.
-
-Samples that lost focus ran slower, for example 37.2 FPS for the complete body's
-whole-body orbit. They are kept in the raw data and the generated observations.
+  23.0–25.0 ms to 19.5–20.9 ms.
+- The complete body's whole-body orbit has no faded layers. It measured 51.2–53.2 FPS,
+  against 50.2–52.8 before, within the repeat-to-repeat spread.
+- No interval went past 100 ms, against one before.
 
 Per-workload ranges, percentiles, loading stages and source geometry fingerprints are
-in the [generated observations](WINDOWS_05004CE_SUSTAINED.md). Evidence:
+in the [generated observations](WINDOWS_05004CE_RERUN_SUSTAINED.md). Evidence:
 
-- [Raw measurements](05004ce-sustained-profile.json).
-- [Exact-artifact native report](05004ce-sustained-profile-qa.json) and
-  [attempt record](05004ce-sustained-profile-attempt.json).
-- [Runtime](05004ce-sustained-profile-runtime.log.txt) and
+- [Raw measurements](05004ce-rerun-sustained-profile.json).
+- [Exact-artifact native report](05004ce-rerun-sustained-profile-qa.json) and
+  [attempt record](05004ce-rerun-sustained-profile-attempt.json).
+- [Runtime](05004ce-rerun-sustained-profile-runtime.log.txt) and
+  [engine](05004ce-rerun-sustained-profile-engine.log.txt) logs.
+- [Derived scope checks](05004ce-rerun-sustained-validation.json).
+- [Evidence hashes](05004ce-rerun-sustained-evidence.json).
+- [All 102 Python checks](05004ce-rerun-sustained-python.log.txt).
+
+### First run: focus lost in 21 samples
+
+The first run of the same archive, earlier the same day, held focus for 36 of 57
+samples. Focus was lost near the end of the second repetition and stayed lost through
+the third; what took it was not observed. In its focused samples the complete body's
+chest orbit averaged 54.8 FPS (p95 32.7–32.8 ms) and its whole-body orbit 52.7–54.3
+FPS, slightly faster than the second run. The two runs differ by less than the
+`853a6bb` run's repeat-to-repeat spread. Samples that lost focus ran slower, for
+example 37.2 FPS for the complete body's whole-body orbit, and all five of that run's
+intervals over 100 ms came after focus was lost. The run is kept unchanged:
+
+- [Generated observations](WINDOWS_05004CE_SUSTAINED.md) and
+  [raw measurements](05004ce-sustained-profile.json).
+- [Exact-artifact native report](05004ce-sustained-profile-qa.json),
+  [attempt record](05004ce-sustained-profile-attempt.json),
+  [runtime](05004ce-sustained-profile-runtime.log.txt) and
   [engine](05004ce-sustained-profile-engine.log.txt) logs.
-- [Derived scope checks](05004ce-sustained-validation.json).
-- [Evidence hashes](05004ce-sustained-evidence.json).
-- [All 102 Python checks](05004ce-sustained-python.log.txt).
+- [Derived scope checks](05004ce-sustained-validation.json),
+  [evidence hashes](05004ce-sustained-evidence.json) and
+  [Python checks](05004ce-sustained-python.log.txt).
 
-## Build 853a6bb: the latest run with every sample focused
+## Build 853a6bb: the previous build
 
 The `853a6bb` private Windows archive completed all 57 one-minute samples at
 actual 1920 × 1080: nineteen workloads across eight references, repeated three times.

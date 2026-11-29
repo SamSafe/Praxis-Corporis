@@ -34,11 +34,11 @@ The `c86cfba` [48-sample observation](audit/WINDOWS_CURRENT_SUSTAINED.md) comple
 that plan with 18 of 48 samples focused throughout; it is retained as history.
 The [current 57-sample observation](audit/CURRENT_PERFORMANCE_VERIFICATION.md) of
 build `05004ce` covers nineteen workloads across eight references, the complete male
-body included. Focus held in 36 of 57 samples; it was lost from the end of the second
-repetition. In focused samples, seventeen workloads average 59.9 FPS, and the complete
-male body's whole-body and chest orbits average 52.7–54.3 and 54.8 FPS. Faded parts
-are now lit per vertex, which raised that chest orbit from 39.3–41.5 FPS in the
-all-focused `853a6bb` run. That run is kept, along with `22e9943`. The runs started on
+body included. Focus held in every sample of the second run. Seventeen workloads
+average 59.8–59.9 FPS, and the complete male body's whole-body and chest orbits average
+51.2–53.2 and 53.1–53.5 FPS. Faded parts are now lit per vertex, which raised that chest
+orbit from 39.3–41.5 FPS in the `853a6bb` run. The first `05004ce` run, which lost focus
+in 21 samples, is kept, along with `853a6bb` and `22e9943`. The runs started on
 an idle PC, but background work and thermal state were uncontrolled, so
 controlled/device acceptance remains open.
 

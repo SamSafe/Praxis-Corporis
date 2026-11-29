@@ -78,9 +78,9 @@ quarters and the side show the heart unobstructed.
 ## Limits
 
 - These are development-run diagnostics. The exported build `05004ce` was then
-  profiled at 1080p ([current observations](CURRENT_PERFORMANCE_VERIFICATION.md)). In its
-  36 focused samples, the complete body's chest orbit averages 54.8 FPS, against
-  39.3–41.5 FPS before.
-- The complete body's whole-body orbit (50–53 FPS) has no faded layers. Its frame time
+  profiled at 1080p ([current observations](CURRENT_PERFORMANCE_VERIFICATION.md)). In a
+  run with every sample focused, the complete body's chest orbit averages 53.1–53.5 FPS,
+  against 39.3–41.5 FPS before.
+- The complete body's whole-body orbit (51–53 FPS) has no faded layers. Its frame time
   is dominated by about 2,280 draw calls, and this change does not address it.
 - The visual comparison is numerical and by eye, not a review.

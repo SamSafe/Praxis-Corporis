@@ -1,0 +1,41 @@
+{
+  "scope": "Second run of the exact private Windows archive of 05004ce, 57 one-minute measurements across 19 workloads; all 57 samples retained focus.",
+  "profiler_sha256": "0542a41c02e9d139311b24c24174fd2470bb700c1c1960a58cfacbabcd9e4abf",
+  "verifier_sha256": "fe6599f6d9b7d76af7a37e599fe0c241cb6675a553c2377cc6fd280d8b0d4080",
+  "validator_sha256": "bf85f5992659d0238370a5df4004961e6876db65bcd74a07744adfaef690165d",
+  "formatter_sha256": "e46f730bdd77362806e8ca65f0b552195f9c994c1d65b911d9330dce5ad21bbc",
+  "files": {
+    "05004ce-rerun-sustained-profile.json": {
+      "sha256": "d8e0d81fdb01128054b62bf7b326170e43fed7b1c95b12daf5e62c8677827184",
+      "bytes": 2553723
+    },
+    "05004ce-rerun-sustained-profile-qa.json": {
+      "sha256": "985da2ca1476e927927f2a1611ea21a952dd176a20a5c974d801d4ce3f94eee3",
+      "bytes": 28054
+    },
+    "05004ce-rerun-sustained-profile-attempt.json": {
+      "sha256": "698f441829db73a9ea8533a18d622e8d918cbb944ec62b8b785a7b5e73a8ec30",
+      "bytes": 1790
+    },
+    "05004ce-rerun-sustained-profile-runtime.log.txt": {
+      "sha256": "babc15271425dc6e075956d7fd646e8fcd7c5e3dee63b81a501dd4dc070db08b",
+      "bytes": 10499
+    },
+    "05004ce-rerun-sustained-profile-engine.log.txt": {
+      "sha256": "ea3c2f4dfda2090da2c4e1569f14e620fc1b8940e70c3cbe3e2451a2634af832",
+      "bytes": 10238
+    },
+    "WINDOWS_05004CE_RERUN_SUSTAINED.md": {
+      "sha256": "0ef8e5534a9e589dd3efec96b9e4a3e1c5ea0e5c581af56490c83739ac2dbf63",
+      "bytes": 19789
+    },
+    "05004ce-rerun-sustained-validation.json": {
+      "sha256": "4b8333fe58fccb0e30bfdc5e5ccdbe07299dcb385ad0a7ce13cc518c52cacdcb",
+      "bytes": 1896
+    },
+    "05004ce-rerun-sustained-python.log.txt": {
+      "sha256": "5da4ab7f361bb7a50ae840378a2460e0958c07cf0cb92003aac7b17915575efe",
+      "bytes": 18278
+    }
+  }
+}
