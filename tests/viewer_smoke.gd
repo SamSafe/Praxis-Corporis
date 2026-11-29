@@ -39,6 +39,26 @@ func run() -> void:
 		var original: AABB = model.bounds_for("anatomy.heart")
 		check(original.size.length() > 0.05 and original.size.length() < 0.5, "Heart bounds must be meaningful in the unchanged source frame")
 		model.select("anatomy.heart")
+		if body.id == "female":
+			# The breasts lie over the chest wall like the skin: an organ beneath them shows through.
+			var breast_meshes: Array = []
+			for id in model.structures:
+				if str(model.structures[id].source_name) == "VH_F_mammary_glands":
+					breast_meshes = model.structures[id].mesh_nodes
+			check(breast_meshes.size() == 16, "The female body supplies both mammary glands")
+			var faded_breast := breast_meshes.size() > 0
+			for index in breast_meshes:
+				faded_breast = faded_breast and model.effective_visibility(int(index)) == "faded" and model.states[int(index)].visibility == "visible"
+			check(faded_breast, "Selecting the heart fades the breasts for display only")
+			for id in model.structures:
+				if str(model.structures[id].source_name) == "VH_F_nipple_L":
+					model.select(id)
+			var fat_kept := true
+			for id in model.structures:
+				if str(model.structures[id].source_name) == "VH_F_fat_L":
+					fat_kept = model.effective_visibility(int(model.structures[id].mesh_nodes[0])) == "visible"
+			check(fat_kept, "Selecting part of a breast keeps the rest of it in view")
+			model.select("anatomy.heart")
 		var selected_mesh_index := int(model.structures["anatomy.heart"].mesh_nodes[0])
 		check(model.materials[selected_mesh_index][0].emission_enabled, "Selected group meshes must visibly highlight despite JSON numeric types")
 		model.checkpoint()

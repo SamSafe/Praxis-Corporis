@@ -51,8 +51,13 @@ passes [native headless QA](windows-qa-853a6bb/report.json).
   9% before. Its averages differ by less than the repeat-to-repeat spread.
 
 The complete male body (3476 BodyParts3D structures) is still the slowest reference.
-The data does not establish whether geometry, overdraw, labels or fading costs the
-most. All samples and outliers remain in the raw report.
+These measurements alone do not establish whether geometry, overdraw, labels or fading
+costs the most. All samples and outliers remain in the raw report.
+
+A later [diagnostic](FADED_LAYER_COST.md) found that the chest orbit's frame time goes
+mostly to the 758 see-through layers the heart selection fades. Faded parts are now lit
+per vertex, which saves 14–26% of GPU time in the chest scene in development runs. No
+sustained profile of an exported build with that change exists yet.
 
 The host reports Windows 11 Home build 26300, Ryzen 5 PRO 6650U, AMD Radeon Graphics
 (driver 32.0.21037.3009) and 15,859,003,392 bytes of physical RAM, with the Balanced

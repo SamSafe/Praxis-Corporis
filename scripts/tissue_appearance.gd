@@ -21,6 +21,9 @@ const RULES := [
 	["sclera", ["sclera", "eyeball", "conjunctiva"]],
 	["brain", ["allen_", "brain", "cerebr", "cerebell", "thalam", "gyrus", "pons", "medulla_oblongata", "midbrain", "hippocamp", "amygdal", "nucleus", "callosum", "pineal", "olfactory", "fornix", "putamen", "caudate", "pallidus", "insula", "lobule", "lobe_of_brain"]],
 	["lung", ["bronchopulmonary"]],
+	# The breast lies over the chest wall like the skin. Before ligament and gland, so its
+	# fat, lobes, ducts and suspensory ligaments stay one class that fades as a whole.
+	["breast", ["mammary", "breast", "nipple", "areol", "lactiferous"]],
 	["cartilage", ["cartilage", "trachea", "bronch", "carina", "larynx", "epiglott", "cricoid", "arytenoid_cart", "corniculate", "cuneiform", "menisc",
 		# Before bone: "intervertebral" contains "vertebra".
 		"intervertebral"]],
@@ -73,6 +76,7 @@ const PALETTE := {
 	"urinary": [Color("d6b59c"), 0.42, 0.18],
 	"gut": [Color("d49a89"), 0.42, 0.2],
 	"gland": [Color("c9a38f"), 0.48, 0.15],
+	"breast": [Color("c9a38f"), 0.48, 0.15],
 	"ovary": [Color("e0c3b1"), 0.45, 0.15],
 	"reproductive": [Color("cf9387"), 0.42, 0.2],
 	"skin": [Color("c8a48c"), 0.62, 0.12],

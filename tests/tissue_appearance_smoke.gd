@@ -59,6 +59,12 @@ func _initialize() -> void:
 		"VH_F_intervertebral_disc_L6_S1": "cartilage",
 		"Intervertebral discs": "cartilage",
 		"VH_M_vertebrae": "bone",
+		"VH_F_fat_L Interlobar adipose tissue of left mammary gland": "breast",
+		"VH_F_mammary_lobes_R Mammary lobe": "breast",
+		"VH_F_nipple_L Left nipple": "breast",
+		"VH_F_areolar_tubercles_R Areolar tubercle": "breast",
+		"VH_F_main_lactiferous_ducts_L Main lactiferous duct": "breast",
+		"VH_F_suspensory_ligaments_L Suspensory ligament of left breast": "breast",
 	}
 	for name in expected:
 		check(TissueAppearance.classify(name) == expected[name], "%s -> %s (got %s)" % [name, expected[name], TissueAppearance.classify(name)])

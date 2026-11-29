@@ -478,9 +478,9 @@ func effective_visibility(index: int) -> String:
 	if not isolated_id.is_empty():
 		return "visible" if isolated_meshes.has(index) else "hidden"
 	# While a part is selected, the layers in front of it are drawn faded (and so
-	# become click-through) so it can be seen: the skin for any internal part, and
-	# also muscle, bone, ligament and cartilage when the selection is an organ, vessel
-	# or nerve.
+	# become click-through) so it can be seen: the skin and breasts for any internal
+	# part, and also muscle, bone, ligament and cartilage when the selection is an organ,
+	# vessel or nerve.
 	# Display only: stored states, saved views and undo history are unchanged.
 	if reveal_selection and states[index].visibility == "visible" and (revealed_layers().has(index)
 			or (view_reveal_id == selected_id and view_reveal.has(index))):
@@ -489,6 +489,8 @@ func effective_visibility(index: int) -> String:
 
 
 const OUTER_LAYERS := ["skin", "muscle", "bone", "ligament", "cartilage"]
+# Covering layers that fade for any selection beneath them, structural or not.
+const SURFACE_LAYERS := ["skin", "breast"]
 
 
 ## Meshes drawn faded to reveal the current selection, cached per selection.
@@ -505,13 +507,17 @@ func revealed_layers() -> Dictionary:
 		selected[int(index)] = true
 		if tissues.get(int(index), "") in OUTER_LAYERS:
 			structural = true
-	if tissues.get(int(structures[selected_id].mesh_nodes[0]) if not structures[selected_id].mesh_nodes.is_empty() else -1, "") == "skin":
+	var selected_tissue: String = tissues.get(int(structures[selected_id].mesh_nodes[0]) if not structures[selected_id].mesh_nodes.is_empty() else -1, "")
+	if selected_tissue == "skin":
 		return reveal_cache
 	for index in tissues:
 		var tissue: String = tissues[index]
 		if selected.has(index) or not meshes.has(index):
 			continue
-		if tissue == "skin" or (not structural and tissue in OUTER_LAYERS):
+		# A part of the breast keeps the rest of the breast around it; only the skin fades.
+		if tissue == "breast" and selected_tissue == "breast":
+			continue
+		if tissue in SURFACE_LAYERS or (not structural and tissue in OUTER_LAYERS):
 			reveal_cache[index] = true
 	return reveal_cache
 
@@ -538,6 +544,10 @@ func refresh_appearance() -> void:
 			TissueAppearance.apply_finish(material, tissue)
 			material.transparency = BaseMaterial3D.TRANSPARENCY_ALPHA if visibility == "faded" else BaseMaterial3D.TRANSPARENCY_DISABLED
 			material.albedo_color.a = 0.14 if visibility == "faded" else 1.0
+			# Faded layers stack many times over (hundreds of see-through muscles and bones in
+			# front of a selected organ), so per-pixel lighting on them dominated the frame.
+			# At 14% opacity, lighting at the vertices looks the same and costs far less.
+			material.shading_mode = BaseMaterial3D.SHADING_MODE_PER_VERTEX if visibility == "faded" else BaseMaterial3D.SHADING_MODE_PER_PIXEL
 			material.emission_enabled = is_highlighted
 			if is_highlighted:
 				# Tint rather than repaint, so the selected part keeps its shading and tissue cue.
