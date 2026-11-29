@@ -61,7 +61,9 @@ area-weighted normals from their triangles (all 126 female and 119 male such par
 indexed with outward winding) and appends them as a NORMAL attribute. Positions are
 unchanged.
 
-After building, `tools/skin_conform.py` pulls every part that pokes through the skin
+After building, `tools/muscle_over_bone.py` lifts the traced chest- and abdominal-wall
+muscles just clear of the ribs showing through them
+([audit](MUSCLE_OVER_BONE.md)). Then `tools/skin_conform.py` pulls every part that pokes through the skin
 back just under it, in each supplemented body and the complete body. It moves vertex
 positions only, so node indices and catalogue IDs stay the same; see
 [the skin correction audit](SKIN_CONFORM.md).

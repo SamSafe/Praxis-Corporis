@@ -1,0 +1,49 @@
+{
+ "body": "male-supplemented.glb",
+ "sha256": "7728fa7815c70006f1e1a12d847cb709c7e6d0cb3d910cc3e6afa81a48384fc4",
+ "bytes": 104472828,
+ "skin": "VH_M_skin",
+ "margin_mm": 1.0,
+ "reach_mm": 40.0,
+ "side_radius_mm": 15.0,
+ "side_growth": 3.0,
+ "muscles": "^(left|right) (pectoralis major|external oblique|internal oblique|rectus abdominis)$",
+ "bones": 26,
+ "muscles_checked": 8,
+ "parts_moved": 3,
+ "parts": [
+  {
+   "node": 1220,
+   "name": "VH_M_internal_oblique_R",
+   "label": "Right internal oblique",
+   "bone_vertices_in_front_before": 1,
+   "bone_in_front_before_mm": 1.15,
+   "max_shift_mm": 2.13,
+   "rounds": 2,
+   "vertices_moved": 241,
+   "vertices": 3994
+  },
+  {
+   "node": 1216,
+   "name": "VH_M_rectus_abdominis_R",
+   "label": "Right rectus abdominis",
+   "bone_vertices_in_front_before": 4,
+   "bone_in_front_before_mm": 0.47,
+   "max_shift_mm": 1.41,
+   "rounds": 2,
+   "vertices_moved": 256,
+   "vertices": 4002
+  },
+  {
+   "node": 1218,
+   "name": "VH_M_external_oblique_R",
+   "label": "Right external oblique",
+   "bone_vertices_in_front_before": 6,
+   "bone_in_front_before_mm": 0.12,
+   "max_shift_mm": 1.12,
+   "rounds": 2,
+   "vertices_moved": 317,
+   "vertices": 3999
+  }
+ ]
+}

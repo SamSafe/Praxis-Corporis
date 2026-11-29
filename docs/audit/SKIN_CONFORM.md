@@ -194,6 +194,12 @@ The female and male bodies:
 
 ```
 python tools/build_hra_supplements.py
+```
+
+Then lift the chest-wall muscles over the ribs on each body, as in
+[the muscle audit](MUSCLE_OVER_BONE.md), before the skin correction:
+
+```
 build\parotid-work\venv\Scripts\python.exe -I tools\skin_conform.py assets\hra\female-supplemented.glb --skin VH_F_skin --report docs\audit\skin-conform-female.json
 build\parotid-work\venv\Scripts\python.exe -I tools\skin_conform.py assets\hra\male-supplemented.glb --skin VH_M_skin --report docs\audit\skin-conform-male.json
 ```

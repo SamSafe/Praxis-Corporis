@@ -1,7 +1,7 @@
 {
  "body": "female-supplemented.glb",
- "sha256": "82673883ede81f654c219000bbc26ddb7091495664855aa7f0b3d91c4289063b",
- "bytes": 143539604,
+ "sha256": "c3daf1d2248cdff5820d359b93676628f41a28a2ce204121a1d54e168416b0d4",
+ "bytes": 143539928,
  "skin": "VH_F_skin",
  "skin_surface": "closed",
  "margin_mm": 1.0,
@@ -334,7 +334,7 @@
    "label": "Left pectoralis major",
    "outside_before_mm": 0.0,
    "max_shift_mm": 4.77,
-   "vertices_moved": 180,
+   "vertices_moved": 181,
    "vertices": 4008
   },
   {
