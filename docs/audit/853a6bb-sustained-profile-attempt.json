@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "started_at_utc": "2026-11-29T08:30:14.300386+00:00",
+  "source_revision": "853a6bba704905a1495186bbb97d9e23cf53c442",
+  "artifact": {
+    "file": "PraxisCorporis-Windows-x64-private.zip",
+    "bytes": 670412447,
+    "sha256": "5975d20ae8ac767fff591ad4873213776884ccddc71194b6a22bb5abc26e4f0b",
+    "architectures": [
+      "x86_64"
+    ]
+  },
+  "host": {
+    "os_caption": "Microsoft Windows 11 Home",
+    "cpus": [
+      {
+        "Name": "AMD Ryzen 5 PRO 6650U with Radeon Graphics     ",
+        "NumberOfLogicalProcessors": 12
+      }
+    ],
+    "total_physical_ram_bytes": 15859003392,
+    "active_power_scheme": "Power Scheme GUID: 381b4222-f694-41f0-9685-ff5bb260df2e  (Balanced)",
+    "os_build": "26300",
+    "reported_graphics_adapters": [
+      {
+        "Name": "AMD Radeon(TM) Graphics",
+        "DriverVersion": "32.0.21037.3009"
+      }
+    ],
+    "os_version": "10.0.26300"
+  },
+  "configuration": {
+    "seconds": 60.0,
+    "warmup_seconds": 2.0,
+    "repetitions": 3,
+    "window_pixels": [
+      1920,
+      1080
+    ],
+    "scene_view": "expanded",
+    "render_fraction": 1.0
+  },
+  "profiler_sha256": "0542a41c02e9d139311b24c24174fd2470bb700c1c1960a58cfacbabcd9e4abf",
+  "verifier_sha256": "fe6599f6d9b7d76af7a37e599fe0c241cb6675a553c2377cc6fd280d8b0d4080",
+  "validator_sha256": "bf85f5992659d0238370a5df4004961e6876db65bcd74a07744adfaef690165d",
+  "context": "Mains power (Windows reported the battery on AC). Started unattended from Claude Code at 02:30 local after the PC had no keyboard or mouse input for 21 minutes and total CPU below 12% for 3 minutes; a stuck javac.exe that had held one core through the previous attempt had been ended. Foreground use and background work during the run were not observed."
+}

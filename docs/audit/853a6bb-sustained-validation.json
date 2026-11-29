@@ -1,0 +1,58 @@
+{
+  "result": "complete raw measurement validation; every sample retained focus; host conditions uncontrolled",
+  "source_revision": "853a6bba704905a1495186bbb97d9e23cf53c442",
+  "artifact": {
+    "file": "PraxisCorporis-Windows-x64-private.zip",
+    "bytes": 670412447,
+    "sha256": "5975d20ae8ac767fff591ad4873213776884ccddc71194b6a22bb5abc26e4f0b",
+    "architectures": [
+      "x86_64"
+    ]
+  },
+  "samples": 57,
+  "loads": 24,
+  "distinct_workloads": 19,
+  "focus": {
+    "focused_throughout": {
+      "samples": 57,
+      "minimum_fps": 39.30821996673359,
+      "maximum_fps": 59.91054181227539
+    },
+    "focus_interrupted": {
+      "samples": 0
+    }
+  },
+  "measured_seconds": 3420.528315,
+  "frames": 199503,
+  "intervals_over_33_33_ms": 1109,
+  "intervals_over_100_ms": 1,
+  "maximum_interval_ms": 255.68,
+  "all_scene_buffers_native_1920x1080": true,
+  "process_memory_observations": {
+    "peak_working_set_bytes_observed": 2661281792,
+    "maximum_private_bytes_sampled": 2876612608,
+    "sampling_interval_ms": 500,
+    "scope": "Entire native process; not per-scene or GPU memory."
+  },
+  "session_cleanup": {
+    "status": "removed",
+    "path": "C:\\Users\\king-\\AppData\\Local\\Temp\\PraxisCorporis-QA-5ed6f5c8015149d2beae2c0a3c29afbf"
+  },
+  "discarded_attempt": {
+    "output": "dist/profile-853a6bb (not retained in the repository)",
+    "render_profile_sha256": "bfe18c521ea28c37f8c29d8f167f267b3339de5bd25a89100299eaa3e1da2546",
+    "started_at_utc": "2026-11-29T02:00:20Z",
+    "cadence_fps_range": [
+      7.4,
+      59.9
+    ],
+    "reason": "A stuck javac.exe started by another application held about one CPU core throughout; draw calls and visible meshes matched this run, and an unchanged reference (bodyparts-male-bones-study) also slowed, so the attempt measured the host rather than the build."
+  },
+  "limitations": [
+    "Focus flags record whether focus held throughout; foreground use, background work and thermal state were not observed.",
+    "The complete male body is the slowest reference: whole-body orbit 50.2-52.8 FPS, chest orbit 39.3-41.5 FPS.",
+    "In repetition 1 the female and male whole-body and chest orbits averaged 56.8-59.3 FPS, against 59.7-59.9 FPS in repetitions 2 and 3; the data does not establish why.",
+    "One 255.68 ms interval occurred in the female vertebrae study isolated orbit (repetition 2).",
+    "No Mac, representative-device, additional-workload or minimum-hardware acceptance is established."
+  ]
+}

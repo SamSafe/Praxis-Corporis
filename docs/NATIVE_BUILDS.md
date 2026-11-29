@@ -407,9 +407,9 @@ frame cadence of 59.5–60.1 FPS. That short observation does not establish sust
 performance for the current build. [Raw evidence identities](audit/current-diagnostic-evidence.json).
 The subsequent `c86cfba` [48 one-minute measurements](audit/WINDOWS_CURRENT_SUSTAINED.md)
 held focus in only 18/48 samples. The [current 57 one-minute measurements](audit/CURRENT_PERFORMANCE_VERIFICATION.md)
-of build `22e9943` cover all nineteen workloads, the complete male body included,
-with focus held in every sample; controlled foreground and representative-device
-acceptance remain open. The profiler's planned count and time limit now follow the
+of build `853a6bb` cover all nineteen workloads, the complete male body included,
+with focus held in every sample; the earlier `22e9943` measurements are kept as
+history. Controlled foreground and representative-device acceptance remain open. The profiler's planned count and time limit now follow the
 recorded workload plan.
 Every repetition reloads each reference and reconstructs the ordinary scene before
 profiling. The 3D viewport dimensions are recorded separately from the entire window.

@@ -1,0 +1,139 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+OpenGL API 3.3.0 Core Profile Context 25.10.37.03.260407 - Compatibility - Using Device: ATI Technologies Inc. - AMD Radeon(TM) Graphics
+
+PASS private export resource boundary
+Loading female reference
+Prepared 999 meshes in 4.77s; 133 frames while loading
+PROFILE LOAD 1 / female: 4.87 s · largest process gap 316.78 ms
+PROFILE 1 / female / whole-body orbit: 56.8 frame-cadence FPS · p95 21.32 ms
+PROFILE 1 / female / chest orbit with faded lungs and local labels: 57.6 frame-cadence FPS · p95 25.00 ms
+PROFILE 1 / female / isolated supplied-part orbit: 59.9 frame-cadence FPS · p95 17.27 ms
+Loading male reference
+Prepared 963 meshes in 3.69s; 110 frames while loading
+PROFILE LOAD 1 / male: 3.80 s · largest process gap 259.29 ms
+PROFILE 1 / male / whole-body orbit: 59.3 frame-cadence FPS · p95 19.50 ms
+PROFILE 1 / male / chest orbit with faded lungs and local labels: 58.8 frame-cadence FPS · p95 23.00 ms
+PROFILE 1 / male / isolated supplied-part orbit: 59.9 frame-cadence FPS · p95 17.35 ms
+Loading bodyparts-male-complete reference
+Prepared 2228 meshes in 5.82s; 202 frames while loading
+PROFILE LOAD 1 / bodyparts-male-complete: 5.99 s · largest process gap 398.84 ms
+PROFILE 1 / bodyparts-male-complete / whole-body orbit: 50.2 frame-cadence FPS · p95 23.76 ms
+PROFILE 1 / bodyparts-male-complete / chest orbit with faded lungs and local labels: 39.3 frame-cadence FPS · p95 42.63 ms
+PROFILE 1 / bodyparts-male-complete / isolated supplied-part orbit: 59.9 frame-cadence FPS · p95 17.22 ms
+Loading bodyparts-male-bones-study reference
+Prepared 203 meshes in 0.64s; 18 frames while loading
+PROFILE LOAD 1 / bodyparts-male-bones-study: 0.69 s · largest process gap 239.45 ms
+PROFILE 1 / bodyparts-male-bones-study / whole-body orbit: 59.9 frame-cadence FPS · p95 17.27 ms
+PROFILE 1 / bodyparts-male-bones-study / isolated supplied-part orbit: 59.9 frame-cadence FPS · p95 17.61 ms
+Loading hra-v1-2-female-cord-study reference
+Prepared 29 meshes in 0.27s; 8 frames while loading
+PROFILE LOAD 1 / hra-v1-2-female-cord-study: 0.28 s · largest process gap 56.87 ms
+PROFILE 1 / hra-v1-2-female-cord-study / whole-body orbit: 59.9 frame-cadence FPS · p95 17.92 ms
+PROFILE 1 / hra-v1-2-female-cord-study / isolated supplied-part orbit: 59.9 frame-cadence FPS · p95 18.03 ms
+Loading hra-v1-2-female-vertebrae-study reference
+Prepared 25 meshes in 0.38s; 10 frames while loading
+PROFILE LOAD 1 / hra-v1-2-female-vertebrae-study: 0.39 s · largest process gap 57.93 ms
+PROFILE 1 / hra-v1-2-female-vertebrae-study / whole-body orbit: 59.9 frame-cadence FPS · p95 17.96 ms
+PROFILE 1 / hra-v1-2-female-vertebrae-study / isolated supplied-part orbit: 59.9 frame-cadence FPS · p95 17.90 ms
+Loading hra-v1-2-male-cord-study reference
+Prepared 30 meshes in 0.09s; 4 frames while loading
+PROFILE LOAD 1 / hra-v1-2-male-cord-study: 0.11 s · largest process gap 23.54 ms
+PROFILE 1 / hra-v1-2-male-cord-study / whole-body orbit: 59.9 frame-cadence FPS · p95 17.89 ms
+PROFILE 1 / hra-v1-2-male-cord-study / isolated supplied-part orbit: 59.9 frame-cadence FPS · p95 17.97 ms
+Loading hra-v1-2-male-vertebrae-study reference
+Prepared 24 meshes in 0.30s; 10 frames while loading
+PROFILE LOAD 1 / hra-v1-2-male-vertebrae-study: 0.32 s · largest process gap 54.07 ms
+PROFILE 1 / hra-v1-2-male-vertebrae-study / whole-body orbit: 59.9 frame-cadence FPS · p95 17.94 ms
+PROFILE 1 / hra-v1-2-male-vertebrae-study / isolated supplied-part orbit: 59.9 frame-cadence FPS · p95 18.07 ms
+Loading female reference
+Prepared 999 meshes in 4.52s; 132 frames while loading
+PROFILE LOAD 2 / female: 4.59 s · largest process gap 316.65 ms
+PROFILE 2 / female / whole-body orbit: 59.9 frame-cadence FPS · p95 17.23 ms
+PROFILE 2 / female / chest orbit with faded lungs and local labels: 59.8 frame-cadence FPS · p95 23.41 ms
+PROFILE 2 / female / isolated supplied-part orbit: 59.9 frame-cadence FPS · p95 17.82 ms
+Loading male reference
+Prepared 963 meshes in 3.61s; 112 frames while loading
+PROFILE LOAD 2 / male: 3.72 s · largest process gap 234.43 ms
+PROFILE 2 / male / whole-body orbit: 59.9 frame-cadence FPS · p95 17.33 ms
+PROFILE 2 / male / chest orbit with faded lungs and local labels: 59.9 frame-cadence FPS · p95 21.56 ms
+PROFILE 2 / male / isolated supplied-part orbit: 59.9 frame-cadence FPS · p95 17.94 ms
+Loading bodyparts-male-complete reference
+Prepared 2228 meshes in 5.77s; 206 frames while loading
+PROFILE LOAD 2 / bodyparts-male-complete: 5.94 s · largest process gap 347.82 ms
+PROFILE 2 / bodyparts-male-complete / whole-body orbit: 52.0 frame-cadence FPS · p95 20.76 ms
+PROFILE 2 / bodyparts-male-complete / chest orbit with faded lungs and local labels: 41.3 frame-cadence FPS · p95 40.54 ms
+PROFILE 2 / bodyparts-male-complete / isolated supplied-part orbit: 59.9 frame-cadence FPS · p95 17.88 ms
+Loading bodyparts-male-bones-study reference
+Prepared 203 meshes in 0.61s; 18 frames while loading
+PROFILE LOAD 2 / bodyparts-male-bones-study: 0.66 s · largest process gap 211.94 ms
+PROFILE 2 / bodyparts-male-bones-study / whole-body orbit: 59.9 frame-cadence FPS · p95 17.84 ms
+PROFILE 2 / bodyparts-male-bones-study / isolated supplied-part orbit: 59.9 frame-cadence FPS · p95 17.94 ms
+Loading hra-v1-2-female-cord-study reference
+Prepared 29 meshes in 0.27s; 8 frames while loading
+PROFILE LOAD 2 / hra-v1-2-female-cord-study: 0.29 s · largest process gap 59.35 ms
+PROFILE 2 / hra-v1-2-female-cord-study / whole-body orbit: 59.9 frame-cadence FPS · p95 18.00 ms
+PROFILE 2 / hra-v1-2-female-cord-study / isolated supplied-part orbit: 59.9 frame-cadence FPS · p95 18.03 ms
+Loading hra-v1-2-female-vertebrae-study reference
+Prepared 25 meshes in 0.38s; 10 frames while loading
+PROFILE LOAD 2 / hra-v1-2-female-vertebrae-study: 0.40 s · largest process gap 58.07 ms
+PROFILE 2 / hra-v1-2-female-vertebrae-study / whole-body orbit: 59.9 frame-cadence FPS · p95 17.97 ms
+PROFILE 2 / hra-v1-2-female-vertebrae-study / isolated supplied-part orbit: 59.7 frame-cadence FPS · p95 17.89 ms
+Loading hra-v1-2-male-cord-study reference
+Prepared 30 meshes in 0.09s; 4 frames while loading
+PROFILE LOAD 2 / hra-v1-2-male-cord-study: 0.11 s · largest process gap 23.21 ms
+PROFILE 2 / hra-v1-2-male-cord-study / whole-body orbit: 59.9 frame-cadence FPS · p95 18.00 ms
+PROFILE 2 / hra-v1-2-male-cord-study / isolated supplied-part orbit: 59.9 frame-cadence FPS · p95 17.90 ms
+Loading hra-v1-2-male-vertebrae-study reference
+Prepared 24 meshes in 0.30s; 10 frames while loading
+PROFILE LOAD 2 / hra-v1-2-male-vertebrae-study: 0.32 s · largest process gap 52.98 ms
+PROFILE 2 / hra-v1-2-male-vertebrae-study / whole-body orbit: 59.9 frame-cadence FPS · p95 17.82 ms
+PROFILE 2 / hra-v1-2-male-vertebrae-study / isolated supplied-part orbit: 59.9 frame-cadence FPS · p95 17.99 ms
+Loading female reference
+Prepared 999 meshes in 4.49s; 131 frames while loading
+PROFILE LOAD 3 / female: 4.56 s · largest process gap 299.54 ms
+PROFILE 3 / female / whole-body orbit: 59.9 frame-cadence FPS · p95 17.30 ms
+PROFILE 3 / female / chest orbit with faded lungs and local labels: 59.7 frame-cadence FPS · p95 23.89 ms
+PROFILE 3 / female / isolated supplied-part orbit: 59.9 frame-cadence FPS · p95 17.86 ms
+Loading male reference
+Prepared 963 meshes in 3.52s; 111 frames while loading
+PROFILE LOAD 3 / male: 3.63 s · largest process gap 222.87 ms
+PROFILE 3 / male / whole-body orbit: 59.9 frame-cadence FPS · p95 17.30 ms
+PROFILE 3 / male / chest orbit with faded lungs and local labels: 59.9 frame-cadence FPS · p95 21.70 ms
+PROFILE 3 / male / isolated supplied-part orbit: 59.9 frame-cadence FPS · p95 17.99 ms
+Loading bodyparts-male-complete reference
+Prepared 2228 meshes in 5.70s; 206 frames while loading
+PROFILE LOAD 3 / bodyparts-male-complete: 5.86 s · largest process gap 357.88 ms
+PROFILE 3 / bodyparts-male-complete / whole-body orbit: 52.8 frame-cadence FPS · p95 20.32 ms
+PROFILE 3 / bodyparts-male-complete / chest orbit with faded lungs and local labels: 41.5 frame-cadence FPS · p95 40.12 ms
+PROFILE 3 / bodyparts-male-complete / isolated supplied-part orbit: 59.9 frame-cadence FPS · p95 17.76 ms
+Loading bodyparts-male-bones-study reference
+Prepared 203 meshes in 0.61s; 18 frames while loading
+PROFILE LOAD 3 / bodyparts-male-bones-study: 0.66 s · largest process gap 226.83 ms
+PROFILE 3 / bodyparts-male-bones-study / whole-body orbit: 59.9 frame-cadence FPS · p95 17.90 ms
+PROFILE 3 / bodyparts-male-bones-study / isolated supplied-part orbit: 59.9 frame-cadence FPS · p95 18.02 ms
+Loading hra-v1-2-female-cord-study reference
+Prepared 29 meshes in 0.27s; 8 frames while loading
+PROFILE LOAD 3 / hra-v1-2-female-cord-study: 0.29 s · largest process gap 55.66 ms
+PROFILE 3 / hra-v1-2-female-cord-study / whole-body orbit: 59.9 frame-cadence FPS · p95 17.98 ms
+PROFILE 3 / hra-v1-2-female-cord-study / isolated supplied-part orbit: 59.9 frame-cadence FPS · p95 18.08 ms
+Loading hra-v1-2-female-vertebrae-study reference
+Prepared 25 meshes in 0.36s; 10 frames while loading
+PROFILE LOAD 3 / hra-v1-2-female-vertebrae-study: 0.38 s · largest process gap 59.10 ms
+PROFILE 3 / hra-v1-2-female-vertebrae-study / whole-body orbit: 59.9 frame-cadence FPS · p95 17.95 ms
+PROFILE 3 / hra-v1-2-female-vertebrae-study / isolated supplied-part orbit: 59.9 frame-cadence FPS · p95 17.79 ms
+Loading hra-v1-2-male-cord-study reference
+Prepared 30 meshes in 0.09s; 4 frames while loading
+PROFILE LOAD 3 / hra-v1-2-male-cord-study: 0.11 s · largest process gap 22.82 ms
+PROFILE 3 / hra-v1-2-male-cord-study / whole-body orbit: 59.9 frame-cadence FPS · p95 18.03 ms
+PROFILE 3 / hra-v1-2-male-cord-study / isolated supplied-part orbit: 59.9 frame-cadence FPS · p95 17.95 ms
+Loading hra-v1-2-male-vertebrae-study reference
+Prepared 24 meshes in 0.30s; 10 frames while loading
+PROFILE LOAD 3 / hra-v1-2-male-vertebrae-study: 0.32 s · largest process gap 54.39 ms
+PROFILE 3 / hra-v1-2-male-vertebrae-study / whole-body orbit: 59.9 frame-cadence FPS · p95 18.04 ms
+PROFILE 3 / hra-v1-2-male-vertebrae-study / isolated supplied-part orbit: 59.9 frame-cadence FPS · p95 17.42 ms
+PASS rendering profile recorded: user://render-profile.json
+
+
+QA observed peak working set bytes: 2661281792
+QA sampled maximum private bytes: 2876612608
+Windows native exit code: 0

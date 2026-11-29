@@ -1,0 +1,41 @@
+{
+  "scope": "Exact private Windows archive of 853a6bb, 57 one-minute measurements across 19 workloads; every sample retained focus.",
+  "profiler_sha256": "0542a41c02e9d139311b24c24174fd2470bb700c1c1960a58cfacbabcd9e4abf",
+  "verifier_sha256": "fe6599f6d9b7d76af7a37e599fe0c241cb6675a553c2377cc6fd280d8b0d4080",
+  "validator_sha256": "bf85f5992659d0238370a5df4004961e6876db65bcd74a07744adfaef690165d",
+  "formatter_sha256": "e46f730bdd77362806e8ca65f0b552195f9c994c1d65b911d9330dce5ad21bbc",
+  "files": {
+    "853a6bb-sustained-profile.json": {
+      "sha256": "b2dc2169772b31c4ac8f29cf0c87e8c40dd9c5282996fadd687f173bc45c7b7f",
+      "bytes": 2520788
+    },
+    "853a6bb-sustained-profile-qa.json": {
+      "sha256": "45031df562fff9811c17d05bc8f555a76ef1761fd75feb23a874ab902904a69b",
+      "bytes": 28086
+    },
+    "853a6bb-sustained-profile-attempt.json": {
+      "sha256": "e08ff9017640df3e208dbea789c06afe754d25a459f03a4e0589ac3a835ec866",
+      "bytes": 1815
+    },
+    "853a6bb-sustained-profile-runtime.log.txt": {
+      "sha256": "bf5d477d1c846b9b60686692e2c8c994a2ffccf081487543572880fd746f2117",
+      "bytes": 10499
+    },
+    "853a6bb-sustained-profile-engine.log.txt": {
+      "sha256": "1d8b572722a83fd29a7bd29daf3536a731845c16fe767e0f978a3d78a75a389b",
+      "bytes": 10238
+    },
+    "WINDOWS_853A6BB_SUSTAINED.md": {
+      "sha256": "803633beace74fbccd59fc6b6c2f55255425e65f0f8eae70d1c6432c79229de5",
+      "bytes": 19819
+    },
+    "853a6bb-sustained-validation.json": {
+      "sha256": "87ec3fd93bb4a34e1e76300235ccb5b4c2fab45694aa86bb4a784538707a802e",
+      "bytes": 2482
+    },
+    "853a6bb-sustained-python.log.txt": {
+      "sha256": "a7b729e2c9cec35da2a9438edc14ba03610b226acdcc8180570b2619fd56c995",
+      "bytes": 18278
+    }
+  }
+}

@@ -33,11 +33,13 @@ the current sixteen-workload plan requires 48 one-minute samples for three repea
 The `c86cfba` [48-sample observation](audit/WINDOWS_CURRENT_SUSTAINED.md) completed
 that plan with 18 of 48 samples focused throughout; it is retained as history.
 The [current 57-sample observation](audit/CURRENT_PERFORMANCE_VERIFICATION.md) of
-build `22e9943` covers nineteen workloads across eight references, the complete male
+build `853a6bb` covers nineteen workloads across eight references, the complete male
 body included, with focus held in every sample. Seventeen workloads average
-59.6–59.9 FPS; the complete male body's whole-body and chest orbits average
-52.9–54.0 and 41.3–41.6 FPS. Background work and thermal state were uncontrolled, so
-controlled/device acceptance remains open.
+56.8–59.9 FPS (59.7–59.9 in repetitions 2 and 3); the complete male body's whole-body
+and chest orbits average 50.2–52.8 and 39.3–41.5 FPS. The run started on an idle PC,
+but background work and thermal state were uncontrolled, so controlled/device
+acceptance remains open. A first attempt, disturbed by a stuck background process,
+was discarded. The `22e9943` measurements are kept as history.
 
 ## Identify the test
 
