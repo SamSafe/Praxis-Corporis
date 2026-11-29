@@ -1,8 +1,8 @@
 # Current private candidate: content-review packet
 
-Prepared 2026-11-27. Review is pending. This packet identifies the exact draft
+Prepared 2026-11-29. Review is pending. This packet identifies the exact draft
 study material in one private build and supplies a
-[results template](reviews/09970EE_TEMPLATE.md) for a human source checker or
+[results template](reviews/853A6BB_TEMPLATE.md) for a human source checker or
 qualified medical reviewer. A completed review applies only to its recorded items,
 reference mappings and exact versions. The broader release scope in
 [SCOPE.md](SCOPE.md) still includes unresolved content and capabilities.
@@ -12,17 +12,17 @@ The previous packet, for build `c86cfba` and its 15 chest cards, is kept at
 
 ## Exact material
 
-- Application source: `09970ee9f85d7f24dd72acf4828cad9a1d55c8ae`.
-- Private build ID: `eadd09d8c1e540209bff322b15b8560b`.
+- Application source: `853a6bba704905a1495186bbb97d9e23cf53c442`.
+- Private build ID: `c5b062013574490fa28c8220b5f9c612`.
 - Application version: `0.1.0`.
-- Source snapshot SHA-256: `07c1d14ede6ce7ef70c2b74cf0f099f97c73bcad4578371b606553350f577de1`.
+- Source snapshot SHA-256: `418aa9658a6d8f0a4f78e54bb70e620f2bca5d66639e86d083871683e42abb68`.
 - Engine: `4.7.2.stable.official.ed1daf0bf`.
 - Study-content revision: `body-study-17-draft`.
 - Frozen study JSON SHA-256: `52142c9242d7fac33ec63057deb2649686432bfe1c88ffaa6f30d93f9a715bb3`.
 
 | Artifact | SHA-256 |
 | --- | --- |
-| PraxisCorporis-Windows-x64-private.zip | `83ceabdfc25cb13fe90125b2a286cbab18a1fad516be4c21e1263e88df4ad807` |
+| PraxisCorporis-Windows-x64-private.zip | `5975d20ae8ac767fff591ad4873213776884ccddc71194b6a22bb5abc26e4f0b` |
 
 The app's Sources dialog and START_HERE file show the build ID; check that it
 matches before reviewing. Use [native setup](NATIVE_BUILDS.md) and the
@@ -30,12 +30,12 @@ matches before reviewing. Use [native setup](NATIVE_BUILDS.md) and the
 
 ## What to review
 
-- **[Reviewer text](reviews/09970ee-reviewer-text.md):** every item in readable
+- **[Reviewer text](reviews/853a6bb-reviewer-text.md):** every item in readable
   form, grouped by body system, with the 3D part names shown in each body and
   every source link. Start here.
-- **[Frozen JSON](reviews/09970ee-study-content.json):** the authoritative copy of
+- **[Frozen JSON](reviews/853a6bb-study-content.json):** the authoritative copy of
   the same material.
-- **[Results template](reviews/09970EE_TEMPLATE.md):** one row per item.
+- **[Results template](reviews/853A6BB_TEMPLATE.md):** one row per item.
 
 The build contains **247 cards, 173 condition summaries and
 1 route**, all marked draft with human source review
@@ -61,12 +61,12 @@ geometry or placement are anatomically correct. Record the exact reference and
 catalogue IDs inspected, any omitted regions and unresolved source metadata.
 Counts include grouping records and do not establish completeness.
 
-| Reference ID | Catalogue records | Geometry source SHA-256 |
+| Reference ID | Catalogue records | Shipped geometry SHA-256 |
 | --- | ---: | --- |
-| `female` | 1197 | `149c9dade4a914c02f73eed96cef68079fc98e70019fcf69185cae24050dcfe5` |
-| `male` | 1158 | `f8dce99e28b64109b4419b579f8c53bb3af5b6d7739eb1f0406c34289b4f5863` |
+| `female` | 1197 | `c3daf1d2248cdff5820d359b93676628f41a28a2ce204121a1d54e168416b0d4` |
+| `male` | 1158 | `ecc4ab44d2d65fc0f30d5b43e0720a1109f395174b454522a305cc0fe77794ac` |
 | `bodyparts-male-bones-study` | 205 | `30f8982452c0b4091652d14b523d7063a59aa0443e5ae766e79eb95112514c27` |
-| `bodyparts-male-complete` | 3476 | `9e3b751a4f34cc018cc01c127a7e6187d29bf29c5b9ef9b222eb22353c6eac9c` |
+| `bodyparts-male-complete` | 3476 | `fb93490f234d330d594caa14b004992402cdd828d12564e49c0dad218c60e194` |
 | `hra-v1-2-female-cord-study` | 30 | `d9bfc840783a415068e34b8a1a9343fff40ad03d0025fafabf74f9d8664887f8` |
 | `hra-v1-2-female-vertebrae-study` | 26 | `bdbea49a40e9e64cac1c8f0d67b6483686a3cc9617f7cae645e58159e4b02984` |
 | `hra-v1-2-male-cord-study` | 31 | `a7858d88c2237aa7d559c4c1d638923d213d2a9f46c575dea03d6ba67a9975c0` |
@@ -78,7 +78,7 @@ coordinates and pending registration/metadata questions. Catalogue paths are
 `content/spinal_studies.json`. Obtain the exact file with, for example:
 
 ```sh
-git show 09970ee9f85d7f24dd72acf4828cad9a1d55c8ae:content/sample_pack.json
+git show 853a6bba704905a1495186bbb97d9e23cf53c442:content/sample_pack.json
 ```
 
 ## Record findings and review boundaries

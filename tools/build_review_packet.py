@@ -28,8 +28,9 @@ def mapping_list(value):
 
 def references():
     pack = json.loads((ROOT / "content/sample_pack.json").read_text(encoding="utf-8"))
-    manifest = {f.get("body_id"): f["sha256"] for f in json.loads((ROOT / "content/source_manifest.json").read_text(encoding="utf-8"))["files"]}
-    rows = [(b["id"], len(b["structures"]), manifest[b["id"]]) for b in pack["bodies"]]
+    # The shipped file each reference renders: for the HRA bodies that is the supplemented
+    # body (traced parts and display corrections), not the original HRA download.
+    rows = [(b["id"], len(b["structures"]), b["sha256"]) for b in pack["bodies"]]
     bone = json.loads((ROOT / "content/bodyparts3d_bone_study.json").read_text(encoding="utf-8"))
     rows.append((bone["id"], len(bone["structures"]), bone["sha256"]))
     complete = json.loads((ROOT / "content/bodyparts3d_complete_body.json").read_text(encoding="utf-8"))
@@ -288,7 +289,7 @@ geometry or placement are anatomically correct. Record the exact reference and
 catalogue IDs inspected, any omitted regions and unresolved source metadata.
 Counts include grouping records and do not establish completeness.
 
-| Reference ID | Catalogue records | Geometry source SHA-256 |
+| Reference ID | Catalogue records | Shipped geometry SHA-256 |
 | --- | ---: | --- |
 {ref_rows}
 
