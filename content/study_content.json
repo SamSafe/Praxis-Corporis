@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "revision": "body-study-17-draft",
+  "revision": "body-study-18-draft",
   "review_status": "draft",
   "expert_review": "pending",
   "scope": "Private draft explanations covering the chest, abdomen, pelvis, brain, eyes, knees and skin, including selected vessels, kidney interior, intestines, airways, bone tissue, the lymphatic system, deep brain nuclei and the vertebral regions. General anatomy is separate from completeness and accuracy of the supplied source meshes. No source illustrations or video are reused.",
@@ -1372,6 +1372,334 @@
     "mlp-intestinal-obstruction": {
       "title": "MedlinePlus Medical Encyclopedia: Intestinal obstruction and ileus",
       "url": "https://medlineplus.gov/ency/article/000260.htm"
+    },
+    "mlp-rib-fracture": {
+      "title": "MedlinePlus Medical Encyclopedia: Rib fracture - aftercare",
+      "url": "https://medlineplus.gov/ency/patientinstructions/000539.htm"
+    },
+    "mlp-broken-collarbone": {
+      "title": "MedlinePlus Medical Encyclopedia: Broken collarbone - aftercare",
+      "url": "https://medlineplus.gov/ency/patientinstructions/000529.htm"
+    },
+    "mlp-colles-fracture": {
+      "title": "MedlinePlus Medical Encyclopedia: Colles wrist fracture - aftercare",
+      "url": "https://medlineplus.gov/ency/patientinstructions/000896.htm"
+    },
+    "mlp-tennis-elbow": {
+      "title": "MedlinePlus Medical Encyclopedia: Tennis elbow",
+      "url": "https://medlineplus.gov/ency/article/000449.htm"
+    },
+    "mlp-frozen-shoulder": {
+      "title": "MedlinePlus Medical Encyclopedia: Frozen shoulder",
+      "url": "https://medlineplus.gov/ency/article/000455.htm"
+    },
+    "mlp-skull-fracture": {
+      "title": "MedlinePlus Medical Encyclopedia: Skull fracture",
+      "url": "https://medlineplus.gov/ency/article/000060.htm"
+    },
+    "mlp-craniosynostosis": {
+      "title": "MedlinePlus Medical Encyclopedia: Craniosynostosis",
+      "url": "https://medlineplus.gov/ency/article/001590.htm"
+    },
+    "mlp-tailbone-trauma": {
+      "title": "MedlinePlus Medical Encyclopedia: Tailbone trauma",
+      "url": "https://medlineplus.gov/ency/article/000008.htm"
+    },
+    "mlp-shin-splints": {
+      "title": "MedlinePlus Medical Encyclopedia: Shin splints",
+      "url": "https://medlineplus.gov/ency/imagepages/19482.htm"
+    },
+    "mlp-ankle-sprain": {
+      "title": "MedlinePlus Medical Encyclopedia: Ankle sprain - aftercare",
+      "url": "https://medlineplus.gov/ency/patientinstructions/000574.htm"
+    },
+    "mlp-nose-fracture": {
+      "title": "MedlinePlus Medical Encyclopedia: Nose fracture",
+      "url": "https://medlineplus.gov/ency/article/000061.htm"
+    },
+    "mlp-osteomyelitis": {
+      "title": "MedlinePlus Medical Encyclopedia: Osteomyelitis",
+      "url": "https://medlineplus.gov/ency/article/000437.htm"
+    },
+    "niams-paget": {
+      "title": "NIAMS: Paget's disease of bone",
+      "url": "https://www.niams.nih.gov/health-topics/pagets-disease-bone"
+    },
+    "niams-oi": {
+      "title": "NIAMS: Osteogenesis imperfecta",
+      "url": "https://www.niams.nih.gov/health-topics/osteogenesis-imperfecta"
+    },
+    "nci-bone-cancer": {
+      "title": "NCI: Primary bone cancer",
+      "url": "https://www.cancer.gov/types/bone/bone-fact-sheet"
+    },
+    "mlp-cervical-spondylosis": {
+      "title": "MedlinePlus Medical Encyclopedia: Cervical spondylosis",
+      "url": "https://medlineplus.gov/ency/article/000436.htm"
+    },
+    "mlp-kyphosis": {
+      "title": "MedlinePlus Medical Encyclopedia: Kyphosis",
+      "url": "https://medlineplus.gov/ency/article/001240.htm"
+    },
+    "mlp-spondylolisthesis": {
+      "title": "MedlinePlus Medical Encyclopedia: Spondylolisthesis",
+      "url": "https://medlineplus.gov/ency/article/001260.htm"
+    },
+    "mlp-syringomyelia": {
+      "title": "MedlinePlus Medical Encyclopedia: Syringomyelia",
+      "url": "https://medlineplus.gov/ency/article/001398.htm"
+    },
+    "mlp-pcl-injury": {
+      "title": "MedlinePlus Medical Encyclopedia: Posterior cruciate ligament (PCL) injury - aftercare",
+      "url": "https://medlineplus.gov/ency/patientinstructions/000680.htm"
+    },
+    "mlp-anterior-knee-pain": {
+      "title": "MedlinePlus Medical Encyclopedia: Anterior knee pain",
+      "url": "https://medlineplus.gov/ency/article/000452.htm"
+    },
+    "mlp-achilles-tendinitis": {
+      "title": "MedlinePlus Medical Encyclopedia: Achilles tendinitis",
+      "url": "https://medlineplus.gov/ency/article/001072.htm"
+    },
+    "mlp-muscle-cramps": {
+      "title": "MedlinePlus Medical Encyclopedia: Muscle cramps",
+      "url": "https://medlineplus.gov/ency/article/003193.htm"
+    },
+    "mlp-torticollis": {
+      "title": "MedlinePlus Medical Encyclopedia: Torticollis",
+      "url": "https://medlineplus.gov/ency/article/000749.htm"
+    },
+    "mlp-thoracic-outlet": {
+      "title": "MedlinePlus Medical Encyclopedia: Thoracic outlet syndrome",
+      "url": "https://medlineplus.gov/ency/article/001434.htm"
+    },
+    "mlp-bruxism": {
+      "title": "MedlinePlus Medical Encyclopedia: Bruxism",
+      "url": "https://medlineplus.gov/ency/article/001413.htm"
+    },
+    "mlp-umbilical-hernia": {
+      "title": "MedlinePlus Medical Encyclopedia: Umbilical hernia",
+      "url": "https://medlineplus.gov/ency/article/000987.htm"
+    },
+    "mlp-diastasis-recti": {
+      "title": "MedlinePlus Medical Encyclopedia: Diastasis recti",
+      "url": "https://medlineplus.gov/ency/article/001602.htm"
+    },
+    "mlp-muscular-dystrophy": {
+      "title": "MedlinePlus: Muscular dystrophy",
+      "url": "https://medlineplus.gov/musculardystrophy.html"
+    },
+    "mlp-myositis": {
+      "title": "MedlinePlus: Myositis",
+      "url": "https://medlineplus.gov/myositis.html"
+    },
+    "mlp-subdural-hematoma": {
+      "title": "MedlinePlus Medical Encyclopedia: Subdural hematoma",
+      "url": "https://medlineplus.gov/ency/article/000713.htm"
+    },
+    "mlp-hypothalamic-dysfunction": {
+      "title": "MedlinePlus Medical Encyclopedia: Hypothalamic dysfunction",
+      "url": "https://medlineplus.gov/ency/article/001202.htm"
+    },
+    "mlp-myasthenia-gravis": {
+      "title": "MedlinePlus: Myasthenia gravis",
+      "url": "https://medlineplus.gov/myastheniagravis.html"
+    },
+    "nci-thymoma": {
+      "title": "NCI: Thymoma and thymic carcinoma treatment (PDQ), patient version",
+      "url": "https://www.cancer.gov/types/thymoma/patient/thymoma-treatment-pdq"
+    },
+    "mlp-shingles": {
+      "title": "MedlinePlus Medical Encyclopedia: Shingles",
+      "url": "https://medlineplus.gov/ency/article/000858.htm"
+    },
+    "niddk-acromegaly": {
+      "title": "NIDDK: Acromegaly",
+      "url": "https://www.niddk.nih.gov/health-information/endocrine-diseases/acromegaly"
+    },
+    "mlp-cerebral-palsy": {
+      "title": "MedlinePlus: Cerebral palsy",
+      "url": "https://medlineplus.gov/cerebralpalsy.html"
+    },
+    "mlp-brain-aneurysm": {
+      "title": "MedlinePlus: Brain aneurysm",
+      "url": "https://medlineplus.gov/brainaneurysm.html"
+    },
+    "mlp-encephalitis": {
+      "title": "MedlinePlus: Encephalitis",
+      "url": "https://medlineplus.gov/encephalitis.html"
+    },
+    "mlp-narcolepsy": {
+      "title": "MedlinePlus Medical Encyclopedia: Narcolepsy",
+      "url": "https://medlineplus.gov/ency/article/000802.htm"
+    },
+    "nei-dry-eye": {
+      "title": "NEI: Dry eye",
+      "url": "https://www.nei.nih.gov/learn-about-eye-health/eye-conditions-and-diseases/dry-eye"
+    },
+    "nei-retinitis-pigmentosa": {
+      "title": "NEI: Retinitis pigmentosa",
+      "url": "https://www.nei.nih.gov/learn-about-eye-health/eye-conditions-and-diseases/retinitis-pigmentosa"
+    },
+    "nei-color-blindness": {
+      "title": "NEI: Color blindness",
+      "url": "https://www.nei.nih.gov/learn-about-eye-health/eye-conditions-and-diseases/color-blindness"
+    },
+    "nei-macular-hole": {
+      "title": "NEI: Macular hole",
+      "url": "https://www.nei.nih.gov/learn-about-eye-health/eye-conditions-and-diseases/macular-hole"
+    },
+    "mlp-optic-neuritis": {
+      "title": "MedlinePlus Medical Encyclopedia: Optic neuritis",
+      "url": "https://medlineplus.gov/ency/article/000741.htm"
+    },
+    "mlp-scleritis": {
+      "title": "MedlinePlus Medical Encyclopedia: Scleritis",
+      "url": "https://medlineplus.gov/ency/article/001003.htm"
+    },
+    "mlp-pterygium": {
+      "title": "MedlinePlus Medical Encyclopedia: Pterygium",
+      "url": "https://medlineplus.gov/ency/article/001011.htm"
+    },
+    "mlp-subconjunctival-hemorrhage": {
+      "title": "MedlinePlus Medical Encyclopedia: Subconjunctival hemorrhage",
+      "url": "https://medlineplus.gov/ency/article/001616.htm"
+    },
+    "mlp-corneal-ulcer": {
+      "title": "MedlinePlus Medical Encyclopedia: Corneal ulcers and infections",
+      "url": "https://medlineplus.gov/ency/article/001032.htm"
+    },
+    "mlp-endocarditis": {
+      "title": "MedlinePlus: Endocarditis",
+      "url": "https://medlineplus.gov/endocarditis.html"
+    },
+    "mlp-tricuspid-regurgitation": {
+      "title": "MedlinePlus Medical Encyclopedia: Tricuspid regurgitation",
+      "url": "https://medlineplus.gov/ency/article/000169.htm"
+    },
+    "mlp-pulmonic-stenosis": {
+      "title": "MedlinePlus Medical Encyclopedia: Pulmonic valve stenosis",
+      "url": "https://medlineplus.gov/ency/article/001096.htm"
+    },
+    "mlp-coarctation": {
+      "title": "MedlinePlus Medical Encyclopedia: Coarctation of the aorta",
+      "url": "https://medlineplus.gov/ency/article/000191.htm"
+    },
+    "mlp-myocarditis": {
+      "title": "MedlinePlus Medical Encyclopedia: Myocarditis",
+      "url": "https://medlineplus.gov/ency/article/000149.htm"
+    },
+    "mlp-renovascular-hypertension": {
+      "title": "MedlinePlus Medical Encyclopedia: Renovascular hypertension",
+      "url": "https://medlineplus.gov/ency/article/000204.htm"
+    },
+    "mlp-budd-chiari": {
+      "title": "MedlinePlus Medical Encyclopedia: Hepatic vein obstruction (Budd-Chiari)",
+      "url": "https://medlineplus.gov/ency/article/000239.htm"
+    },
+    "mlp-mesenteric-ischemia": {
+      "title": "MedlinePlus Medical Encyclopedia: Mesenteric artery ischemia",
+      "url": "https://medlineplus.gov/ency/article/001156.htm"
+    },
+    "mlp-svc-obstruction": {
+      "title": "MedlinePlus Medical Encyclopedia: SVC obstruction",
+      "url": "https://medlineplus.gov/ency/article/001097.htm"
+    },
+    "nhlbi-bronchiectasis": {
+      "title": "NHLBI: What is bronchiectasis?",
+      "url": "https://www.nhlbi.nih.gov/health/bronchiectasis"
+    },
+    "nhlbi-bronchiectasis-symptoms": {
+      "title": "NHLBI: Bronchiectasis symptoms",
+      "url": "https://www.nhlbi.nih.gov/health/bronchiectasis/symptoms"
+    },
+    "mlp-acute-bronchitis": {
+      "title": "MedlinePlus: Acute bronchitis",
+      "url": "https://medlineplus.gov/acutebronchitis.html"
+    },
+    "mlp-croup": {
+      "title": "MedlinePlus: Croup",
+      "url": "https://medlineplus.gov/croup.html"
+    },
+    "mlp-epiglottitis": {
+      "title": "MedlinePlus Medical Encyclopedia: Epiglottitis",
+      "url": "https://medlineplus.gov/ency/article/000605.htm"
+    },
+    "nhlbi-sarcoidosis": {
+      "title": "NHLBI: What is sarcoidosis?",
+      "url": "https://www.nhlbi.nih.gov/health/sarcoidosis"
+    },
+    "nhlbi-sarcoidosis-symptoms": {
+      "title": "NHLBI: Sarcoidosis symptoms",
+      "url": "https://www.nhlbi.nih.gov/health/sarcoidosis/symptoms"
+    },
+    "niddk-biliary-atresia": {
+      "title": "NIDDK: Biliary atresia",
+      "url": "https://www.niddk.nih.gov/health-information/liver-disease/biliary-atresia"
+    },
+    "niddk-pbc": {
+      "title": "NIDDK: Primary biliary cholangitis (primary biliary cirrhosis)",
+      "url": "https://www.niddk.nih.gov/health-information/liver-disease/primary-biliary-cholangitis"
+    },
+    "niddk-hemochromatosis": {
+      "title": "NIDDK: Hemochromatosis",
+      "url": "https://www.niddk.nih.gov/health-information/liver-disease/hemochromatosis"
+    },
+    "niddk-gastroparesis": {
+      "title": "NIDDK: Gastroparesis",
+      "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/gastroparesis"
+    },
+    "niddk-vur": {
+      "title": "NIDDK: Vesicoureteral reflux (VUR)",
+      "url": "https://www.niddk.nih.gov/health-information/urologic-diseases/hydronephrosis-newborns/vesicoureteral-reflux"
+    },
+    "mlp-vaginitis": {
+      "title": "MedlinePlus: Vaginitis",
+      "url": "https://medlineplus.gov/vaginitis.html"
+    },
+    "mlp-epididymitis": {
+      "title": "MedlinePlus Medical Encyclopedia: Epididymitis",
+      "url": "https://medlineplus.gov/ency/article/001279.htm"
+    },
+    "mlp-undescended-testicle": {
+      "title": "MedlinePlus Medical Encyclopedia: Undescended testicle",
+      "url": "https://medlineplus.gov/ency/article/000973.htm"
+    },
+    "mlp-breast-infection": {
+      "title": "MedlinePlus Medical Encyclopedia: Breast infection",
+      "url": "https://medlineplus.gov/ency/article/001490.htm"
+    },
+    "mlp-simple-goiter": {
+      "title": "MedlinePlus Medical Encyclopedia: Simple goiter",
+      "url": "https://medlineplus.gov/ency/article/001178.htm"
+    },
+    "mlp-pheochromocytoma": {
+      "title": "MedlinePlus: Pheochromocytoma",
+      "url": "https://medlineplus.gov/pheochromocytoma.html"
+    },
+    "mlp-peritonsillar-abscess": {
+      "title": "MedlinePlus Medical Encyclopedia: Peritonsillar abscess",
+      "url": "https://medlineplus.gov/ency/article/000986.htm"
+    },
+    "mlp-cleft-lip-palate": {
+      "title": "MedlinePlus: Cleft lip and palate",
+      "url": "https://medlineplus.gov/cleftlipandpalate.html"
+    },
+    "mlp-pharyngitis": {
+      "title": "MedlinePlus Medical Encyclopedia: Pharyngitis - sore throat",
+      "url": "https://medlineplus.gov/ency/article/000655.htm"
+    },
+    "mlp-cellulitis": {
+      "title": "MedlinePlus: Cellulitis",
+      "url": "https://medlineplus.gov/cellulitis.html"
+    },
+    "niams-alopecia-areata": {
+      "title": "NIAMS: Alopecia areata",
+      "url": "https://www.niams.nih.gov/health-topics/alopecia-areata"
+    },
+    "nci-oropharyngeal": {
+      "title": "NCI: Oropharyngeal cancer treatment (PDQ), patient version",
+      "url": "https://www.cancer.gov/types/head-and-neck/patient/adult/oropharyngeal-treatment-pdq"
     }
   },
   "cards": {
@@ -19150,12 +19478,1720 @@
       "expert_review": "pending",
       "human_source_review": "pending",
       "not_depicted": "The plantar fascia and its inflammation are not depicted."
+    },
+    "condition.rib-fracture": {
+      "title": "Rib fracture",
+      "summary": "A crack or break in one or more ribs, usually from an injury. It can be very painful because the ribs move with breathing, coughing and upper-body movement, and the risk after an injury rises with age.",
+      "location": "The ribs wrap around the upper body and connect the breastbone to the spine; those in the middle of the chest break most often.",
+      "focus_id": "anatomy.ribs",
+      "related_anatomy": [
+        "anatomy.ribs"
+      ],
+      "display_on": [
+        "anatomy.ribs"
+      ],
+      "geometry_mode": "reference_location_only",
+      "source_ids": [
+        "mlp-rib-fracture",
+        "seer-axial"
+      ],
+      "review_status": "draft",
+      "expert_review": "pending",
+      "human_source_review": "pending",
+      "not_depicted": "The break and any related chest injury are not depicted."
+    },
+    "condition.broken-collarbone": {
+      "title": "Broken collarbone",
+      "summary": "A break in the clavicle, often from landing on the shoulder or stopping a fall with an outstretched arm. It is common in children and teenagers and causes pain, trouble moving the shoulder or arm, and sometimes a sagging shoulder or swelling over the bone.",
+      "location": "Each collarbone is a long, thin bone between the breastbone and the shoulder, at the base of the front of the neck.",
+      "focus_id": "anatomy.clavicles",
+      "related_anatomy": [
+        "anatomy.clavicles"
+      ],
+      "display_on": [
+        "anatomy.clavicles"
+      ],
+      "geometry_mode": "reference_location_only",
+      "source_ids": [
+        "mlp-broken-collarbone",
+        "nci-def-clavicle"
+      ],
+      "review_status": "draft",
+      "expert_review": "pending",
+      "human_source_review": "pending",
+      "not_depicted": "The break is not depicted."
+    },
+    "condition.colles-fracture": {
+      "title": "Colles wrist fracture",
+      "summary": "A break in the radius close to the wrist, most often from falling on an outstretched arm. Osteoporosis is a major risk factor, and it is the most common broken bone in women up to age 75.",
+      "location": "The radius is the larger of the two forearm bones between the elbow and the wrist, on the outer (lateral) side.",
+      "focus_id": "anatomy.forearm-bones",
+      "related_anatomy": [
+        "anatomy.forearm-bones"
+      ],
+      "display_on": [
+        "anatomy.forearm-bones"
+      ],
+      "geometry_mode": "reference_location_only",
+      "source_ids": [
+        "mlp-colles-fracture",
+        "tm-radius"
+      ],
+      "review_status": "draft",
+      "expert_review": "pending",
+      "human_source_review": "pending",
+      "not_depicted": "The break is not depicted."
+    },
+    "condition.tennis-elbow": {
+      "title": "Tennis elbow (lateral epicondylitis)",
+      "summary": "Pain on the outside of the elbow where forearm muscle tendons attach to the upper arm bone. Repeated forceful arm use causes small tears that fail to heal; the pain can spread to the forearm and back of the hand, and grip can weaken.",
+      "location": "The humerus is the upper arm bone; the forearm muscles' tendons attach to it on the outside of the elbow.",
+      "focus_id": "anatomy.humerus",
+      "related_anatomy": [
+        "anatomy.humerus"
+      ],
+      "display_on": [
+        "anatomy.humerus"
+      ],
+      "geometry_mode": "reference_location_only",
+      "source_ids": [
+        "mlp-tennis-elbow",
+        "seer-appendicular"
+      ],
+      "review_status": "draft",
+      "expert_review": "pending",
+      "human_source_review": "pending",
+      "not_depicted": "The tendon and its tears are not depicted."
+    },
+    "condition.frozen-shoulder": {
+      "title": "Frozen shoulder (adhesive capsulitis)",
+      "summary": "Inflammation of the shoulder joint's capsule, whose ligaments hold the shoulder bones together, so the joint becomes painful and stiff and loses motion. Most cases have no known cause; diabetes, thyroid problems and shoulder injury or surgery are risk factors.",
+      "location": "The shoulder blades are triangular bones at the back of the shoulder; the shoulder joint's capsule holds the shoulder bones together.",
+      "focus_id": "anatomy.scapulae",
+      "related_anatomy": [
+        "anatomy.scapulae"
+      ],
+      "display_on": [
+        "anatomy.scapulae"
+      ],
+      "geometry_mode": "reference_location_only",
+      "source_ids": [
+        "mlp-frozen-shoulder",
+        "nci-def-scapula"
+      ],
+      "review_status": "draft",
+      "expert_review": "pending",
+      "human_source_review": "pending",
+      "not_depicted": "The joint capsule and its inflammation are not depicted."
+    },
+    "condition.skull-fracture": {
+      "title": "Skull fracture",
+      "summary": "A break in the cranial bones, from head trauma such as falls, accidents, assault or sports. It may come with a concussion or other brain injury, and signs include bleeding or clear fluid from the ears or nose, bruising behind the ears or under the eyes, headache and confusion.",
+      "location": "The cranial bones of the skull surround and protect the brain.",
+      "focus_id": "anatomy.skull",
+      "related_anatomy": [
+        "anatomy.skull"
+      ],
+      "display_on": [
+        "anatomy.skull"
+      ],
+      "geometry_mode": "reference_location_only",
+      "source_ids": [
+        "mlp-skull-fracture",
+        "nci-def-skull"
+      ],
+      "review_status": "draft",
+      "expert_review": "pending",
+      "human_source_review": "pending",
+      "not_depicted": "The fracture and any brain injury are not depicted."
+    },
+    "condition.craniosynostosis": {
+      "title": "Craniosynostosis",
+      "summary": "A birth defect in which one or more sutures on a baby's head close earlier than usual, giving an unusual head shape, a hard ridge along the suture and slow head growth. The cause is not known; genes may play a role.",
+      "location": "The skull is made of bony plates; the borders where they meet are called sutures and normally fuse by about age 2 or 3.",
+      "focus_id": "anatomy.skull",
+      "related_anatomy": [
+        "anatomy.skull"
+      ],
+      "display_on": [
+        "anatomy.skull"
+      ],
+      "geometry_mode": "reference_location_only",
+      "source_ids": [
+        "mlp-craniosynostosis",
+        "nci-def-skull"
+      ],
+      "review_status": "draft",
+      "expert_review": "pending",
+      "human_source_review": "pending",
+      "not_depicted": "The sutures and an infant skull are not depicted."
+    },
+    "condition.tailbone-trauma": {
+      "title": "Tailbone trauma",
+      "summary": "An injury to the tailbone, most often from falling backward onto a hard surface. Actual fractures are uncommon; usually the bone is bruised or ligaments are pulled, causing pain when sitting.",
+      "location": "The tailbone (coccyx) is the small bone at the lower tip of the spine, below the sacrum.",
+      "focus_id": "anatomy.coccyx",
+      "related_anatomy": [
+        "anatomy.coccyx"
+      ],
+      "display_on": [
+        "anatomy.coccyx"
+      ],
+      "geometry_mode": "reference_location_only",
+      "source_ids": [
+        "mlp-tailbone-trauma",
+        "nci-def-coccyx"
+      ],
+      "review_status": "draft",
+      "expert_review": "pending",
+      "human_source_review": "pending",
+      "not_depicted": "The bruising or ligament injury is not depicted."
+    },
+    "condition.shin-splints": {
+      "title": "Shin splints (medial tibial stress syndrome)",
+      "summary": "Pain along the shin bone at the front of the lower leg, from small tears where the lower leg muscles attach to the tibia. It typically follows intense athletic activity and can resolve with rest, stretching and a changed exercise routine.",
+      "location": "The tibia is the shin bone of the lower leg.",
+      "focus_id": "anatomy.tibia",
+      "related_anatomy": [
+        "anatomy.tibia"
+      ],
+      "display_on": [
+        "anatomy.tibia"
+      ],
+      "geometry_mode": "reference_location_only",
+      "source_ids": [
+        "mlp-shin-splints",
+        "mlp-acl"
+      ],
+      "review_status": "draft",
+      "expert_review": "pending",
+      "human_source_review": "pending",
+      "not_depicted": "The muscle attachments and their tears are not depicted."
+    },
+    "condition.ankle-sprain": {
+      "title": "Ankle sprain",
+      "summary": "The ligaments of the ankle, which attach bones to one another, are stretched or torn. Severe sprains cause strong pain, a lot of swelling and difficulty walking, and bruising may appear after several days.",
+      "location": "The fibula is the thinner bone on the outer side of the lower leg; its lower end forms the bony bump on the outside of the ankle.",
+      "focus_id": "anatomy.fibula",
+      "related_anatomy": [
+        "anatomy.fibula"
+      ],
+      "display_on": [
+        "anatomy.fibula"
+      ],
+      "geometry_mode": "reference_location_only",
+      "source_ids": [
+        "mlp-ankle-sprain",
+        "tm-fibula"
+      ],
+      "review_status": "draft",
+      "expert_review": "pending",
+      "human_source_review": "pending",
+      "not_depicted": "The ankle ligaments are not depicted."
+    },
+    "condition.nose-fracture": {
+      "title": "Nose fracture",
+      "summary": "A break in the bone or cartilage of the nose, the most common fracture of the face, usually after an injury. It causes nosebleeds, pain, swelling, bruising around the eyes and difficulty breathing through the nose.",
+      "location": "The two nasal bones form the bony bridge of the nose with extensions of the maxillae.",
+      "focus_id": "anatomy.nasal-bones",
+      "related_anatomy": [
+        "anatomy.nasal-bones"
+      ],
+      "display_on": [
+        "anatomy.nasal-bones"
+      ],
+      "geometry_mode": "reference_location_only",
+      "source_ids": [
+        "mlp-nose-fracture",
+        "seer-nose"
+      ],
+      "review_status": "draft",
+      "expert_review": "pending",
+      "human_source_review": "pending",
+      "not_depicted": "The break, nasal cartilage and septum are not depicted."
+    },
+    "condition.osteomyelitis": {
+      "title": "Osteomyelitis (bone infection)",
+      "summary": "An infection of bone, most often by bacteria, that spreads from nearby skin or muscle, through the blood or after bone surgery. In adults the feet, vertebrae and hips (pelvis) are most often affected; in children, the long bones of the arms and legs.",
+      "location": "The pelvis is the set of bones between the lower abdomen and upper thighs that connects the spine to the legs.",
+      "focus_id": "anatomy.pelvis",
+      "related_anatomy": [
+        "anatomy.pelvis"
+      ],
+      "display_on": [
+        "anatomy.pelvis"
+      ],
+      "geometry_mode": "reference_location_only",
+      "source_ids": [
+        "mlp-osteomyelitis",
+        "nci-def-pelvis"
+      ],
+      "review_status": "draft",
+      "expert_review": "pending",
+      "human_source_review": "pending",
+      "not_depicted": "The infection is not depicted."
+    },
+    "condition.paget-disease": {
+      "title": "Paget's disease of bone",
+      "summary": "A chronic disorder that makes bones grow larger and weaker than normal, usually in one or a few bones; the pelvis, skull, spine, femur and tibia are most often affected. Bone pain is the most common symptom, and misshapen bones and fractures can occur.",
+      "location": "The pelvis connects the spine to the legs, between the lower abdomen and upper thighs.",
+      "focus_id": "anatomy.pelvis",
+      "related_anatomy": [
+        "anatomy.pelvis"
+      ],
+      "display_on": [
+        "anatomy.pelvis"
+      ],
+      "geometry_mode": "reference_location_only",
+      "source_ids": [
+        "niams-paget",
+        "nci-def-pelvis"
+      ],
+      "review_status": "draft",
+      "expert_review": "pending",
+      "human_source_review": "pending",
+      "not_depicted": "Enlarged or misshapen bone is not depicted."
+    },
+    "condition.osteogenesis-imperfecta": {
+      "title": "Osteogenesis imperfecta (brittle bone disease)",
+      "summary": "An inherited disease in which bones fracture easily, often with little or no injury, usually because of a defect in the genes for type I collagen. Other signs can include bowed long bones, short stature, a curved spine, brittle teeth, hearing loss and blue or gray whites of the eyes.",
+      "location": "Compact bone is the dense outer bone tissue, supplied here for the pubis, ilium and ischium of the pelvis.",
+      "focus_id": "anatomy.compact-bone",
+      "related_anatomy": [
+        "anatomy.compact-bone"
+      ],
+      "display_on": [
+        "anatomy.compact-bone"
+      ],
+      "geometry_mode": "reference_location_only",
+      "source_ids": [
+        "niams-oi",
+        "seer-bone-tissue"
+      ],
+      "review_status": "draft",
+      "expert_review": "pending",
+      "human_source_review": "pending",
+      "not_depicted": "Fragile bone and fractures are not depicted."
+    },
+    "condition.bone-cancer": {
+      "title": "Primary bone cancer",
+      "summary": "Rare cancers that form from bone tissue, among them osteosarcoma, chondrosarcoma, Ewing sarcoma and chordoma. The pelvis is a common site for chondrosarcoma and Ewing sarcoma; pain is the most common symptom, and a lump or a bone that breaks for no known reason can occur.",
+      "location": "The pelvis connects the spine to the legs, between the lower abdomen and upper thighs.",
+      "focus_id": "anatomy.pelvis",
+      "related_anatomy": [
+        "anatomy.pelvis"
+      ],
+      "display_on": [
+        "anatomy.pelvis"
+      ],
+      "geometry_mode": "reference_location_only",
+      "source_ids": [
+        "nci-bone-cancer",
+        "nci-def-pelvis"
+      ],
+      "review_status": "draft",
+      "expert_review": "pending",
+      "human_source_review": "pending",
+      "not_depicted": "Tumors are not depicted."
+    },
+    "condition.cervical-spondylosis": {
+      "title": "Cervical spondylosis",
+      "summary": "Age-related wear of the disks, bones and joints of the neck, a common cause of chronic neck pain. Worn tissue can press on nerve roots or, in advanced cases, the spinal cord, causing pain or numbness in the shoulders and arms and weak or clumsy hands.",
+      "location": "The seven cervical vertebrae, C1 to C7, form the spine of the neck.",
+      "focus_id": "anatomy.cervical-vertebrae",
+      "related_anatomy": [
+        "anatomy.cervical-vertebrae"
+      ],
+      "display_on": [
+        "anatomy.cervical-vertebrae"
+      ],
+      "geometry_mode": "reference_location_only",
+      "source_ids": [
+        "mlp-cervical-spondylosis",
+        "tm-vertebral-column"
+      ],
+      "review_status": "draft",
+      "expert_review": "pending",
+      "human_source_review": "pending",
+      "not_depicted": "Worn disks, bone spurs and nerve compression are not depicted."
+    },
+    "condition.kyphosis": {
+      "title": "Kyphosis",
+      "summary": "A curving of the spine that causes a rounded back or hunched posture. Causes include wedging of several vertebrae in young teens (Scheuermann disease), degenerative disease and osteoporosis fractures in adults; back pain is the most common symptom.",
+      "location": "The vertebral column is the spine's column of bones, reaching from the base of the skull to the tailbone.",
+      "focus_id": "anatomy.vertebral-column",
+      "related_anatomy": [
+        "anatomy.vertebral-column"
+      ],
+      "display_on": [
+        "anatomy.vertebral-column"
+      ],
+      "geometry_mode": "reference_location_only",
+      "source_ids": [
+        "mlp-kyphosis",
+        "seer-axial"
+      ],
+      "review_status": "draft",
+      "expert_review": "pending",
+      "human_source_review": "pending",
+      "not_depicted": "An abnormal spinal curve is not depicted."
+    },
+    "condition.spondylolisthesis": {
+      "title": "Spondylolisthesis",
+      "summary": "A vertebra slips forward out of position on the bone below it. In children it usually occurs between the fifth lumbar vertebra and the sacrum; in adults wear of cartilage and bone is the most common cause. It may cause lower back pain, tight hamstrings and pain in the thighs and buttocks.",
+      "location": "The lumbar vertebrae are the large vertebrae of the lower back, above the sacrum.",
+      "focus_id": "anatomy.lumbar-vertebrae",
+      "related_anatomy": [
+        "anatomy.lumbar-vertebrae"
+      ],
+      "display_on": [
+        "anatomy.lumbar-vertebrae"
+      ],
+      "geometry_mode": "reference_location_only",
+      "source_ids": [
+        "mlp-spondylolisthesis",
+        "tm-vertebral-column"
+      ],
+      "review_status": "draft",
+      "expert_review": "pending",
+      "human_source_review": "pending",
+      "not_depicted": "The slipped vertebra is not depicted."
+    },
+    "condition.syringomyelia": {
+      "title": "Syringomyelia",
+      "summary": "A fluid-filled, cyst-like cavity (syrinx) forms in the spinal cord, usually starting near the neck, and slowly damages it. Causes include Chiari malformation, spinal cord injury and tumors; symptoms include arm and neck pain, hand muscle wasting and numbness over the shoulders and upper trunk.",
+      "location": "The spinal cord runs from the base of the skull down the back inside the vertebral column.",
+      "focus_id": "anatomy.spinal-cord",
+      "related_anatomy": [
+        "anatomy.spinal-cord"
+      ],
+      "display_on": [
+        "anatomy.spinal-cord"
+      ],
+      "geometry_mode": "reference_location_only",
+      "source_ids": [
+        "mlp-syringomyelia",
+        "nci-def-spinal-cord"
+      ],
+      "review_status": "draft",
+      "expert_review": "pending",
+      "human_source_review": "pending",
+      "not_depicted": "The syrinx is not depicted."
+    },
+    "condition.pcl-injury": {
+      "title": "Posterior cruciate ligament (PCL) injury",
+      "summary": "A stretch or tear of the PCL, the strongest knee ligament, often from a hard blow to the front of the knee or a fall on a bent knee. It can cause swelling, stiffness, pain and a feeling that the knee gives way, and often occurs with other ligament or meniscus damage.",
+      "location": "The PCL is inside the knee joint and connects the bones of the upper and lower leg; it works opposite to the ACL.",
+      "focus_id": "anatomy.pcl",
+      "related_anatomy": [
+        "anatomy.pcl"
+      ],
+      "display_on": [
+        "anatomy.pcl"
+      ],
+      "geometry_mode": "reference_location_only",
+      "source_ids": [
+        "mlp-pcl-injury",
+        "mlp-acl"
+      ],
+      "review_status": "draft",
+      "expert_review": "pending",
+      "human_source_review": "pending",
+      "not_depicted": "The tear is not depicted."
+    },
+    "condition.anterior-knee-pain": {
+      "title": "Anterior knee pain (runner's or jumper's knee)",
+      "summary": "Dull, aching pain behind, below or on the sides of the kneecap, often from overuse in running, jumping, skiing or soccer, alignment problems or weak thigh muscles. It is often worse with deep knee bends, stairs and running downhill.",
+      "location": "The patellar tendon attaches the kneecap to the shin bone, below the quadriceps tendon.",
+      "focus_id": "anatomy.patellar-ligament",
+      "related_anatomy": [
+        "anatomy.patellar-ligament"
+      ],
+      "display_on": [
+        "anatomy.patellar-ligament"
+      ],
+      "geometry_mode": "reference_location_only",
+      "source_ids": [
+        "mlp-anterior-knee-pain",
+        "tm-knee"
+      ],
+      "review_status": "draft",
+      "expert_review": "pending",
+      "human_source_review": "pending",
+      "not_depicted": "Inflammation and pain sources around the kneecap are not depicted."
+    },
+    "condition.achilles-tendinitis": {
+      "title": "Achilles tendinitis",
+      "summary": "The Achilles tendon, which connects the calf muscles to the heel, becomes swollen and painful, mostly from overuse. It causes heel pain and pain along the tendon with walking or running, and morning stiffness.",
+      "location": "The gastrocnemius and soleus calf muscles of each lower leg join the Achilles tendon, which attaches to the heel.",
+      "focus_id": "anatomy.calf-muscles",
+      "related_anatomy": [
+        "anatomy.calf-muscles"
+      ],
+      "display_on": [
+        "anatomy.calf-muscles"
+      ],
+      "geometry_mode": "reference_location_only",
+      "source_ids": [
+        "mlp-achilles-tendinitis",
+        "seer-lower-muscles"
+      ],
+      "review_status": "draft",
+      "expert_review": "pending",
+      "human_source_review": "pending",
+      "not_depicted": "The Achilles tendon and heel are not depicted."
+    },
+    "condition.muscle-cramps": {
+      "title": "Muscle cramps",
+      "summary": "A muscle tightens on its own and does not relax, and may feel hard or bulging. The calf, hamstrings and quadriceps are the most common sites; causes include overuse, dehydration and low sodium, potassium or calcium.",
+      "location": "The quadriceps femoris group forms the front of each thigh.",
+      "focus_id": "anatomy.quadriceps",
+      "related_anatomy": [
+        "anatomy.quadriceps"
+      ],
+      "display_on": [
+        "anatomy.quadriceps"
+      ],
+      "geometry_mode": "reference_location_only",
+      "source_ids": [
+        "mlp-muscle-cramps",
+        "seer-lower-muscles"
+      ],
+      "review_status": "draft",
+      "expert_review": "pending",
+      "human_source_review": "pending",
+      "not_depicted": "Muscle contraction is not depicted."
+    },
+    "condition.torticollis": {
+      "title": "Torticollis (wry neck)",
+      "summary": "The neck muscles cause the head to tilt, turn or rotate to one side, with limited head movement, neck pain and stiff or swollen neck muscles. Causes include genetic changes and problems of the nervous system, upper spine or muscles; some cases are present from birth.",
+      "location": "The neck's muscles attach to the cervical vertebrae, the upper spine.",
+      "focus_id": "anatomy.cervical-vertebrae",
+      "related_anatomy": [
+        "anatomy.cervical-vertebrae"
+      ],
+      "display_on": [
+        "anatomy.cervical-vertebrae"
+      ],
+      "geometry_mode": "reference_location_only",
+      "source_ids": [
+        "mlp-torticollis",
+        "tm-vertebral-column"
+      ],
+      "review_status": "draft",
+      "expert_review": "pending",
+      "human_source_review": "pending",
+      "not_depicted": "The affected neck muscles and head position are not depicted."
+    },
+    "condition.thoracic-outlet-syndrome": {
+      "title": "Thoracic outlet syndrome",
+      "summary": "A rare condition in which nerves and major blood vessels are compressed in the thoracic outlet, the narrow space between the ribcage and the collarbone. Causes include an extra rib and past injury; symptoms include neck and shoulder pain, tingling in the ring and little fingers, and a cold or bluish arm.",
+      "location": "The collarbones lie at the base of the front of the neck, above the first ribs; the thoracic outlet is the space between them and the ribcage.",
+      "focus_id": "anatomy.clavicles",
+      "related_anatomy": [
+        "anatomy.clavicles",
+        "anatomy.ribs"
+      ],
+      "display_on": [
+        "anatomy.clavicles",
+        "anatomy.ribs"
+      ],
+      "geometry_mode": "reference_location_only",
+      "source_ids": [
+        "mlp-thoracic-outlet",
+        "nci-def-clavicle",
+        "seer-axial"
+      ],
+      "review_status": "draft",
+      "expert_review": "pending",
+      "human_source_review": "pending",
+      "not_depicted": "The nerves, vessels and their compression are not depicted."
+    },
+    "condition.bruxism": {
+      "title": "Bruxism (teeth grinding)",
+      "summary": "Grinding the teeth back and forth, during the day or at night. It puts pressure on the jaw muscles and joint and can cause a sore jaw, headache, tooth wear and jaw joint problems; daily stress may be a trigger.",
+      "location": "The chewing muscles (masseter, temporalis and pterygoids) all connect to the mandible.",
+      "focus_id": "anatomy.muscles-of-mastication",
+      "related_anatomy": [
+        "anatomy.muscles-of-mastication"
+      ],
+      "display_on": [
+        "anatomy.muscles-of-mastication"
+      ],
+      "geometry_mode": "reference_location_only",
+      "source_ids": [
+        "mlp-bruxism",
+        "seer-muscles-head-neck"
+      ],
+      "review_status": "draft",
+      "expert_review": "pending",
+      "human_source_review": "pending",
+      "not_depicted": "Tooth wear and the jaw joint are not depicted."
+    },
+    "condition.umbilical-hernia": {
+      "title": "Umbilical hernia",
+      "summary": "Internal organs or the abdominal lining push through a weak spot in the muscles around the belly button, where the umbilical cord opening did not fully close. It is common in infants and shows as a soft, usually painless swelling that bulges when straining.",
+      "location": "The rectus abdominis runs down each side of the front of the abdominal wall, either side of the midline.",
+      "focus_id": "anatomy.rectus-abdominis",
+      "related_anatomy": [
+        "anatomy.rectus-abdominis"
+      ],
+      "display_on": [
+        "anatomy.rectus-abdominis"
+      ],
+      "geometry_mode": "reference_location_only",
+      "source_ids": [
+        "mlp-umbilical-hernia",
+        "tma-abdominal-wall"
+      ],
+      "review_status": "draft",
+      "expert_review": "pending",
+      "human_source_review": "pending",
+      "not_depicted": "The hernia and the belly button are not depicted."
+    },
+    "condition.diastasis-recti": {
+      "title": "Diastasis recti",
+      "summary": "The left and right rectus abdominis muscles separate as the midline connective tissue (linea alba) thins and widens. It occurs in premature infants, in pregnancy and with obesity, and shows as a ridge down the middle of the belly that grows with straining.",
+      "location": "The rectus abdominis runs on each side of the front abdominal wall from the pubis to the sternum and lower ribs.",
+      "focus_id": "anatomy.rectus-abdominis",
+      "related_anatomy": [
+        "anatomy.rectus-abdominis"
+      ],
+      "display_on": [
+        "anatomy.rectus-abdominis"
+      ],
+      "geometry_mode": "reference_location_only",
+      "source_ids": [
+        "mlp-diastasis-recti",
+        "tma-abdominal-wall"
+      ],
+      "review_status": "draft",
+      "expert_review": "pending",
+      "human_source_review": "pending",
+      "not_depicted": "The linea alba and muscle separation are not depicted."
+    },
+    "condition.muscular-dystrophy": {
+      "title": "Muscular dystrophy",
+      "summary": "A group of more than 30 inherited diseases in which skeletal muscle weakness worsens over time, caused by gene changes in proteins that protect muscle. Types include Duchenne, the most common in childhood, Becker and facioscapulohumeral; some also affect the heart.",
+      "location": "Skeletal muscles such as the quadriceps of the thigh move the body.",
+      "focus_id": "anatomy.quadriceps",
+      "related_anatomy": [
+        "anatomy.quadriceps"
+      ],
+      "display_on": [
+        "anatomy.quadriceps"
+      ],
+      "geometry_mode": "reference_location_only",
+      "source_ids": [
+        "mlp-muscular-dystrophy",
+        "seer-lower-muscles"
+      ],
+      "review_status": "draft",
+      "expert_review": "pending",
+      "human_source_review": "pending",
+      "not_depicted": "Muscle weakness and wasting are not depicted."
+    },
+    "condition.myositis": {
+      "title": "Myositis",
+      "summary": "Inflammation of the muscles used to move the body, from injury, infection or autoimmune disease. In polymyositis the weakness is mainly in muscles closest to the trunk; dermatomyositis adds a skin rash. Symptoms include tiring after walking or standing and tripping or falling.",
+      "location": "Muscles close to the trunk include the quadriceps of each thigh.",
+      "focus_id": "anatomy.quadriceps",
+      "related_anatomy": [
+        "anatomy.quadriceps"
+      ],
+      "display_on": [
+        "anatomy.quadriceps"
+      ],
+      "geometry_mode": "reference_location_only",
+      "source_ids": [
+        "mlp-myositis",
+        "seer-lower-muscles"
+      ],
+      "review_status": "draft",
+      "expert_review": "pending",
+      "human_source_review": "pending",
+      "not_depicted": "Muscle inflammation is not depicted."
+    },
+    "condition.subdural-hematoma": {
+      "title": "Subdural hematoma",
+      "summary": "Blood collects between the surface of the brain and its outer covering, the dura, when tiny veins there stretch and tear, most often after a severe head injury. Blood thinners and older age raise the risk; symptoms include headache, confusion, drowsiness and weakness.",
+      "location": "The dura mater is the tough outer layer of the meninges that covers the brain and spinal cord; in these models it is supplied only with the nerves of each eye.",
+      "focus_id": "anatomy.brain",
+      "related_anatomy": [
+        "anatomy.brain",
+        "anatomy.dura-mater"
+      ],
+      "display_on": [
+        "anatomy.brain",
+        "anatomy.dura-mater"
+      ],
+      "geometry_mode": "reference_location_only",
+      "source_ids": [
+        "mlp-subdural-hematoma",
+        "nci-def-dura-mater"
+      ],
+      "review_status": "draft",
+      "expert_review": "pending",
+      "human_source_review": "pending",
+      "not_depicted": "The collected blood and the dura over the brain are not depicted."
+    },
+    "condition.hypothalamic-dysfunction": {
+      "title": "Hypothalamic dysfunction",
+      "summary": "A problem with the hypothalamus, which controls the pituitary gland and regulates appetite, body temperature, growth, sleep and salt and water balance. Common causes are surgery, brain injury, tumors and radiation; signs include growth problems and early or late puberty.",
+      "location": "The hypothalamus is a small region of the brain below the thalamus; the pituitary gland lies just below it.",
+      "focus_id": "anatomy.hypothalamus",
+      "related_anatomy": [
+        "anatomy.hypothalamus"
+      ],
+      "display_on": [
+        "anatomy.hypothalamus",
+        "anatomy.pituitary"
+      ],
+      "geometry_mode": "reference_location_only",
+      "source_ids": [
+        "mlp-hypothalamic-dysfunction",
+        "seer-cns"
+      ],
+      "review_status": "draft",
+      "expert_review": "pending",
+      "human_source_review": "pending",
+      "not_depicted": "Hormone changes are not depicted."
+    },
+    "condition.myasthenia-gravis": {
+      "title": "Myasthenia gravis",
+      "summary": "A chronic autoimmune disease in which antibodies block signals from nerves to muscles, causing voluntary muscle weakness that worsens with activity, such as drooping eyelids, double vision and trouble swallowing. The thymus may play a role: it often stays large in adults with the disease, and removing it can reduce symptoms.",
+      "location": "The thymus is a lymphatic organ behind the sternum, large in children and smaller after puberty.",
+      "focus_id": "anatomy.thymus",
+      "related_anatomy": [
+        "anatomy.thymus"
+      ],
+      "display_on": [
+        "anatomy.thymus"
+      ],
+      "geometry_mode": "reference_location_only",
+      "source_ids": [
+        "mlp-myasthenia-gravis",
+        "seer-thymus"
+      ],
+      "review_status": "draft",
+      "expert_review": "pending",
+      "human_source_review": "pending",
+      "not_depicted": "Nerve-muscle signaling and muscle weakness are not depicted."
+    },
+    "condition.thymoma": {
+      "title": "Thymoma and thymic carcinoma",
+      "summary": "Two rare cancers that form in the cells covering the outside of the thymus, usually between the lungs in the front of the chest. Most people have no symptoms at diagnosis; possible symptoms include a lasting cough, chest pain and shortness of breath. Myasthenia gravis is often linked with thymoma.",
+      "location": "The thymus is in the upper chest, above the heart and under the breastbone.",
+      "focus_id": "anatomy.thymus",
+      "related_anatomy": [
+        "anatomy.thymus"
+      ],
+      "display_on": [
+        "anatomy.thymus"
+      ],
+      "geometry_mode": "reference_location_only",
+      "source_ids": [
+        "nci-thymoma",
+        "seer-thymus"
+      ],
+      "review_status": "draft",
+      "expert_review": "pending",
+      "human_source_review": "pending",
+      "not_depicted": "Tumors are not depicted."
+    },
+    "condition.shingles": {
+      "title": "Shingles",
+      "summary": "A painful, blistering rash caused by the chickenpox virus (varicella-zoster), which stays dormant in nerves and reactivates. The rash usually covers a narrow band from the spine around to the chest or abdomen on one side, and pain or tingling often comes first; age over 60 raises the risk.",
+      "location": "The skin covers the entire outside of the body and contains nerve endings.",
+      "focus_id": "anatomy.skin",
+      "related_anatomy": [
+        "anatomy.skin"
+      ],
+      "display_on": [
+        "anatomy.skin"
+      ],
+      "geometry_mode": "reference_location_only",
+      "source_ids": [
+        "mlp-shingles",
+        "seer-skin"
+      ],
+      "review_status": "draft",
+      "expert_review": "pending",
+      "human_source_review": "pending",
+      "not_depicted": "The rash and the affected nerve are not depicted."
+    },
+    "condition.acromegaly": {
+      "title": "Acromegaly",
+      "summary": "The body makes too much growth hormone, in more than 9 of 10 cases because of a benign pituitary tumor (adenoma). In adults it enlarges the hands, feet, lips, nose and tongue and makes the brow and jaw jut out; headaches and vision problems can occur.",
+      "location": "The pituitary gland is a pea-sized gland at the base of the brain, attached to the hypothalamus.",
+      "focus_id": "anatomy.pituitary",
+      "related_anatomy": [
+        "anatomy.pituitary"
+      ],
+      "display_on": [
+        "anatomy.pituitary"
+      ],
+      "geometry_mode": "reference_location_only",
+      "source_ids": [
+        "niddk-acromegaly",
+        "seer-pituitary"
+      ],
+      "review_status": "draft",
+      "expert_review": "pending",
+      "human_source_review": "pending",
+      "not_depicted": "The tumor and tissue growth are not depicted."
+    },
+    "condition.cerebral-palsy": {
+      "title": "Cerebral palsy",
+      "summary": "A group of disorders of movement, balance and posture caused by abnormal development of, or damage to, the developing brain; the brain damage is permanent. Causes include brain malformations, infections during pregnancy and, after birth, meningitis, stroke and head injury.",
+      "location": "The brain is divided into the cerebrum, diencephalon, brain stem and cerebellum.",
+      "focus_id": "anatomy.brain",
+      "related_anatomy": [
+        "anatomy.brain"
+      ],
+      "display_on": [
+        "anatomy.brain"
+      ],
+      "geometry_mode": "reference_location_only",
+      "source_ids": [
+        "mlp-cerebral-palsy",
+        "seer-cns"
+      ],
+      "review_status": "draft",
+      "expert_review": "pending",
+      "human_source_review": "pending",
+      "not_depicted": "The brain damage is not depicted."
+    },
+    "condition.brain-aneurysm": {
+      "title": "Brain aneurysm",
+      "summary": "An abnormal bulge or ballooning in the wall of an artery in the brain. Most cause no symptoms until they grow, leak or burst; a burst aneurysm can cause a sudden severe headache, stiff neck, vomiting and signs of stroke.",
+      "location": "The brain is divided into the cerebrum, diencephalon, brain stem and cerebellum.",
+      "focus_id": "anatomy.brain",
+      "related_anatomy": [
+        "anatomy.brain"
+      ],
+      "display_on": [
+        "anatomy.brain"
+      ],
+      "geometry_mode": "reference_location_only",
+      "source_ids": [
+        "mlp-brain-aneurysm",
+        "seer-cns"
+      ],
+      "review_status": "draft",
+      "expert_review": "pending",
+      "human_source_review": "pending",
+      "not_depicted": "Brain arteries and the aneurysm are not depicted."
+    },
+    "condition.encephalitis": {
+      "title": "Encephalitis",
+      "summary": "Inflammation of the brain, usually from a virus such as a herpes virus or a mosquito- or tick-borne virus, or from the immune system attacking brain cells. Symptoms include fever, headache, stiff neck, seizures, behavior changes and drowsiness.",
+      "location": "The brain is divided into the cerebrum, diencephalon, brain stem and cerebellum.",
+      "focus_id": "anatomy.brain",
+      "related_anatomy": [
+        "anatomy.brain"
+      ],
+      "display_on": [
+        "anatomy.brain"
+      ],
+      "geometry_mode": "reference_location_only",
+      "source_ids": [
+        "mlp-encephalitis",
+        "seer-cns"
+      ],
+      "review_status": "draft",
+      "expert_review": "pending",
+      "human_source_review": "pending",
+      "not_depicted": "Inflammation is not depicted."
+    },
+    "condition.narcolepsy": {
+      "title": "Narcolepsy",
+      "summary": "A nervous system problem that causes extreme daytime sleepiness and sudden attacks of sleep, sometimes with sudden muscle weakness triggered by strong emotion (cataplexy). Many people have low levels of hypocretin (orexin), a brain chemical that helps keep you awake.",
+      "location": "The brain is divided into the cerebrum, diencephalon, brain stem and cerebellum.",
+      "focus_id": "anatomy.brain",
+      "related_anatomy": [
+        "anatomy.brain"
+      ],
+      "display_on": [
+        "anatomy.brain"
+      ],
+      "geometry_mode": "reference_location_only",
+      "source_ids": [
+        "mlp-narcolepsy",
+        "seer-cns"
+      ],
+      "review_status": "draft",
+      "expert_review": "pending",
+      "human_source_review": "pending",
+      "not_depicted": "Brain chemistry and sleep are not depicted."
+    },
+    "condition.dry-eye": {
+      "title": "Dry eye",
+      "summary": "The eyes do not make enough tears, or the tears do not work properly, causing a scratchy, stinging or burning feeling, red eyes, light sensitivity and blurry vision. Risk factors include age 50 or older, being female and contact lens use; severe dry eye can damage the cornea.",
+      "location": "Light enters through the cornea at the front of the eye; tears from glands above the eyes keep its surface moist.",
+      "focus_id": "anatomy.eyes",
+      "related_anatomy": [
+        "anatomy.eyes",
+        "anatomy.cornea"
+      ],
+      "display_on": [
+        "anatomy.eyes",
+        "anatomy.cornea"
+      ],
+      "geometry_mode": "reference_location_only",
+      "source_ids": [
+        "nei-dry-eye",
+        "nei-how-eyes-work"
+      ],
+      "review_status": "draft",
+      "expert_review": "pending",
+      "human_source_review": "pending",
+      "not_depicted": "Tears and the tear glands are not depicted."
+    },
+    "condition.retinitis-pigmentosa": {
+      "title": "Retinitis pigmentosa",
+      "summary": "A group of rare inherited diseases in which cells in the retina slowly break down. Night vision is usually lost first, then side vision, narrowing the view to tunnel vision; most people later lose central vision too.",
+      "location": "The retina is the light-sensitive layer of tissue at the back of the eye.",
+      "focus_id": "anatomy.retina",
+      "related_anatomy": [
+        "anatomy.retina"
+      ],
+      "display_on": [
+        "anatomy.retina"
+      ],
+      "geometry_mode": "reference_location_only",
+      "source_ids": [
+        "nei-retinitis-pigmentosa",
+        "nei-how-eyes-work"
+      ],
+      "review_status": "draft",
+      "expert_review": "pending",
+      "human_source_review": "pending",
+      "not_depicted": "Retinal cell loss is not depicted."
+    },
+    "condition.color-blindness": {
+      "title": "Color blindness",
+      "summary": "Seeing colors differently than most people, most often trouble telling red from green. Most cases are inherited and much more common in males; injury to the retina or optic nerve, some medicines and cataracts can also cause it.",
+      "location": "The retina is the light-sensitive layer of tissue at the back of the eye.",
+      "focus_id": "anatomy.retina",
+      "related_anatomy": [
+        "anatomy.retina"
+      ],
+      "display_on": [
+        "anatomy.retina"
+      ],
+      "geometry_mode": "reference_location_only",
+      "source_ids": [
+        "nei-color-blindness",
+        "nei-how-eyes-work"
+      ],
+      "review_status": "draft",
+      "expert_review": "pending",
+      "human_source_review": "pending",
+      "not_depicted": "Color vision is not depicted."
+    },
+    "condition.macular-hole": {
+      "title": "Macular hole",
+      "summary": "A rare opening in the macula, the small area at the center of the retina, that blurs the central vision needed for reading and driving. It is usually linked to the vitreous gel shrinking and pulling on the macula with age; straight lines can look bent.",
+      "location": "The macula is a small area in the center of the retina at the back of the eye.",
+      "focus_id": "anatomy.macula",
+      "related_anatomy": [
+        "anatomy.macula"
+      ],
+      "display_on": [
+        "anatomy.macula"
+      ],
+      "geometry_mode": "reference_location_only",
+      "source_ids": [
+        "nei-macular-hole",
+        "nei-amd"
+      ],
+      "review_status": "draft",
+      "expert_review": "pending",
+      "human_source_review": "pending",
+      "not_depicted": "The hole is not depicted."
+    },
+    "condition.optic-neuritis": {
+      "title": "Optic neuritis",
+      "summary": "Swelling or inflammation of the optic nerve, which carries visual information from the eye to the brain. It can cause sudden vision loss in one eye over hours, loss of color vision and pain when moving the eye; it is linked with multiple sclerosis, autoimmune diseases and infections.",
+      "location": "Each optic nerve leaves the back of an eye.",
+      "focus_id": "anatomy.optic-nerves",
+      "related_anatomy": [
+        "anatomy.optic-nerves"
+      ],
+      "display_on": [
+        "anatomy.optic-nerves"
+      ],
+      "geometry_mode": "reference_location_only",
+      "source_ids": [
+        "mlp-optic-neuritis",
+        "nei-how-eyes-work"
+      ],
+      "review_status": "draft",
+      "expert_review": "pending",
+      "human_source_review": "pending",
+      "not_depicted": "Nerve inflammation is not depicted."
+    },
+    "condition.scleritis": {
+      "title": "Scleritis",
+      "summary": "Swelling or inflammation of the sclera, the white outer wall of the eye, often linked to autoimmune diseases such as rheumatoid arthritis and lupus. It causes severe eye pain and tenderness, red patches on the white of the eye, blurred vision and light sensitivity.",
+      "location": "The sclera is the white outer layer of the eye.",
+      "focus_id": "anatomy.sclera",
+      "related_anatomy": [
+        "anatomy.sclera"
+      ],
+      "display_on": [
+        "anatomy.sclera"
+      ],
+      "geometry_mode": "reference_location_only",
+      "source_ids": [
+        "mlp-scleritis",
+        "nci-def-sclera"
+      ],
+      "review_status": "draft",
+      "expert_review": "pending",
+      "human_source_review": "pending",
+      "not_depicted": "Inflammation is not depicted."
+    },
+    "condition.pterygium": {
+      "title": "Pterygium",
+      "summary": "A noncancerous, slightly raised growth with visible blood vessels that starts in the conjunctiva and grows over the white of the eye, sometimes onto the cornea. It is more common with heavy sun and wind exposure and may cause irritation or affect vision.",
+      "location": "The conjunctiva covers the front part of the eye and lines the eyelids.",
+      "focus_id": "anatomy.conjunctiva",
+      "related_anatomy": [
+        "anatomy.conjunctiva"
+      ],
+      "display_on": [
+        "anatomy.conjunctiva"
+      ],
+      "geometry_mode": "reference_location_only",
+      "source_ids": [
+        "mlp-pterygium",
+        "nci-def-conjunctiva"
+      ],
+      "review_status": "draft",
+      "expert_review": "pending",
+      "human_source_review": "pending",
+      "not_depicted": "The growth is not depicted."
+    },
+    "condition.subconjunctival-hemorrhage": {
+      "title": "Subconjunctival hemorrhage",
+      "summary": "A bright red patch on the white of the eye where a small blood vessel breaks and bleeds within the conjunctiva, for example after violent sneezing or coughing. It is painless, does not change vision and usually clears on its own in 2 to 3 weeks.",
+      "location": "The conjunctiva is the clear membrane that covers the white of the eye and lines the eyelids.",
+      "focus_id": "anatomy.conjunctiva",
+      "related_anatomy": [
+        "anatomy.conjunctiva"
+      ],
+      "display_on": [
+        "anatomy.conjunctiva"
+      ],
+      "geometry_mode": "reference_location_only",
+      "source_ids": [
+        "mlp-subconjunctival-hemorrhage",
+        "nci-def-conjunctiva"
+      ],
+      "review_status": "draft",
+      "expert_review": "pending",
+      "human_source_review": "pending",
+      "not_depicted": "The bleeding is not depicted."
+    },
+    "condition.corneal-ulcer": {
+      "title": "Corneal ulcers and infections (keratitis)",
+      "summary": "An open sore in the outer layer of the cornea, most often caused by bacteria, viruses, fungi or a parasite. Contact lens wear, especially overnight, is a risk factor; it causes a painful, watery, red eye, light sensitivity, blurred vision and sometimes a white patch on the cornea.",
+      "location": "The cornea is the clear, dome-shaped front layer of the eye.",
+      "focus_id": "anatomy.cornea",
+      "related_anatomy": [
+        "anatomy.cornea"
+      ],
+      "display_on": [
+        "anatomy.cornea"
+      ],
+      "geometry_mode": "reference_location_only",
+      "source_ids": [
+        "mlp-corneal-ulcer",
+        "nei-how-eyes-work"
+      ],
+      "review_status": "draft",
+      "expert_review": "pending",
+      "human_source_review": "pending",
+      "not_depicted": "The ulcer is not depicted."
+    },
+    "condition.endocarditis": {
+      "title": "Endocarditis",
+      "summary": "Inflammation of the lining of the heart's chambers and valves (endocardium), most often from bacteria or fungi that attach to it or get trapped in the valves. Heart valve disease, valve replacement and injected drug use are risk factors; symptoms include fever, chills and a new or worse heart murmur.",
+      "location": "Four valves control forward flow through the heart's chambers.",
+      "focus_id": "anatomy.heart.valves",
+      "related_anatomy": [
+        "anatomy.heart.valves"
+      ],
+      "display_on": [
+        "anatomy.heart.valves"
+      ],
+      "geometry_mode": "reference_location_only",
+      "source_ids": [
+        "mlp-endocarditis",
+        "heart-flow"
+      ],
+      "review_status": "draft",
+      "expert_review": "pending",
+      "human_source_review": "pending",
+      "not_depicted": "Infection of the heart lining and valves is not depicted."
+    },
+    "condition.tricuspid-regurgitation": {
+      "title": "Tricuspid regurgitation",
+      "summary": "The tricuspid valve does not close tightly, so blood flows back into the right atrium when the right ventricle contracts. The most common cause is an enlarged right ventricle, often from pulmonary hypertension; severe cases cause heart-failure symptoms such as swelling and fatigue.",
+      "location": "The tricuspid valve lies between the right atrium and right ventricle.",
+      "focus_id": "anatomy.heart.valve.tricuspid",
+      "related_anatomy": [
+        "anatomy.heart.valve.tricuspid"
+      ],
+      "display_on": [
+        "anatomy.heart.valve.tricuspid"
+      ],
+      "geometry_mode": "reference_location_only",
+      "source_ids": [
+        "mlp-tricuspid-regurgitation",
+        "heart-flow"
+      ],
+      "review_status": "draft",
+      "expert_review": "pending",
+      "human_source_review": "pending",
+      "not_depicted": "Valve leakage and blood flow are not depicted."
+    },
+    "condition.pulmonic-stenosis": {
+      "title": "Pulmonary valve stenosis",
+      "summary": "The pulmonary valve is narrowed, so blood flows less easily from the heart to the lungs. It is most often present at birth; mild cases may only cause a heart murmur, while severe cases can cause fainting, chest pain and shortness of breath.",
+      "location": "The pulmonary valve lies between the right ventricle and the pulmonary artery.",
+      "focus_id": "anatomy.heart.valve.pulmonary",
+      "related_anatomy": [
+        "anatomy.heart.valve.pulmonary"
+      ],
+      "display_on": [
+        "anatomy.heart.valve.pulmonary"
+      ],
+      "geometry_mode": "reference_location_only",
+      "source_ids": [
+        "mlp-pulmonic-stenosis",
+        "heart-flow"
+      ],
+      "review_status": "draft",
+      "expert_review": "pending",
+      "human_source_review": "pending",
+      "not_depicted": "Valve narrowing and blood flow are not depicted."
+    },
+    "condition.coarctation-of-aorta": {
+      "title": "Coarctation of the aorta",
+      "summary": "A birth defect in which part of the aorta, the main artery from the heart, is narrowed. It is more common with Turner syndrome; it may cause heart failure in newborns, and high blood pressure, leg cramps with exercise or cold feet later in life.",
+      "location": "The aorta is the main artery carrying blood away from the heart.",
+      "focus_id": "anatomy.aorta",
+      "related_anatomy": [
+        "anatomy.aorta"
+      ],
+      "display_on": [
+        "anatomy.aorta"
+      ],
+      "geometry_mode": "reference_location_only",
+      "source_ids": [
+        "mlp-coarctation",
+        "heart-flow"
+      ],
+      "review_status": "draft",
+      "expert_review": "pending",
+      "human_source_review": "pending",
+      "not_depicted": "The narrowing is not depicted."
+    },
+    "condition.myocarditis": {
+      "title": "Myocarditis",
+      "summary": "Inflammation of the heart muscle, most often from a viral infection, and sometimes from bacteria, certain medicines, toxins, radiation or autoimmune disease. Symptoms can mimic the flu and include chest pain, fatigue, shortness of breath and a fast heart rate; some people have none.",
+      "location": "The heart's four chambers are surrounded by muscle and other heart tissue, in the center of the chest.",
+      "focus_id": "anatomy.heart",
+      "related_anatomy": [
+        "anatomy.heart"
+      ],
+      "display_on": [
+        "anatomy.heart"
+      ],
+      "geometry_mode": "reference_location_only",
+      "source_ids": [
+        "mlp-myocarditis",
+        "heart-anatomy"
+      ],
+      "review_status": "draft",
+      "expert_review": "pending",
+      "human_source_review": "pending",
+      "not_depicted": "Heart muscle inflammation is not depicted."
+    },
+    "condition.renal-artery-stenosis": {
+      "title": "Renal artery stenosis (renovascular hypertension)",
+      "summary": "Narrowing or blockage of the arteries that supply the kidneys, most often from atherosclerosis and sometimes from fibromuscular dysplasia. It can cause high blood pressure that starts young or is hard to control, and kidney problems.",
+      "location": "The renal arteries branch from the abdominal aorta, and each enters a kidney at its hilum.",
+      "focus_id": "anatomy.renal-arteries",
+      "related_anatomy": [
+        "anatomy.renal-arteries"
+      ],
+      "display_on": [
+        "anatomy.renal-arteries"
+      ],
+      "geometry_mode": "reference_location_only",
+      "source_ids": [
+        "mlp-renovascular-hypertension",
+        "seer-pathways"
+      ],
+      "review_status": "draft",
+      "expert_review": "pending",
+      "human_source_review": "pending",
+      "not_depicted": "Artery narrowing is not depicted."
+    },
+    "condition.budd-chiari": {
+      "title": "Hepatic vein obstruction (Budd-Chiari syndrome)",
+      "summary": "A blockage of the hepatic veins, which carry blood away from the liver, for example from a clot or a tumor pressing on them. It can cause abdominal swelling from fluid, right upper abdominal pain and jaundice, and can lead to cirrhosis and liver failure.",
+      "location": "The left, middle and right hepatic veins carry blood out of the liver.",
+      "focus_id": "anatomy.hepatic-veins",
+      "related_anatomy": [
+        "anatomy.hepatic-veins"
+      ],
+      "display_on": [
+        "anatomy.hepatic-veins",
+        "anatomy.liver"
+      ],
+      "geometry_mode": "reference_location_only",
+      "source_ids": [
+        "mlp-budd-chiari",
+        "tm-liver"
+      ],
+      "review_status": "draft",
+      "expert_review": "pending",
+      "human_source_review": "pending",
+      "not_depicted": "The blockage and blood flow are not depicted."
+    },
+    "condition.mesenteric-ischemia": {
+      "title": "Mesenteric artery ischemia",
+      "summary": "Narrowing or blockage of one or more of the major mesenteric arteries that supply the small and large intestines, gradually from atherosclerosis or suddenly from a blood clot. It causes abdominal pain after eating, or sudden severe abdominal pain with vomiting and diarrhea.",
+      "location": "The superior and inferior mesenteric arteries branch from the abdominal aorta.",
+      "focus_id": "anatomy.mesenteric-artery.superior",
+      "related_anatomy": [
+        "anatomy.mesenteric-artery.superior",
+        "anatomy.mesenteric-artery.inferior"
+      ],
+      "display_on": [
+        "anatomy.mesenteric-artery.superior",
+        "anatomy.mesenteric-artery.inferior"
+      ],
+      "geometry_mode": "reference_location_only",
+      "source_ids": [
+        "mlp-mesenteric-ischemia",
+        "seer-pathways"
+      ],
+      "review_status": "draft",
+      "expert_review": "pending",
+      "human_source_review": "pending",
+      "not_depicted": "The blockage and blood flow are not depicted."
+    },
+    "condition.svc-obstruction": {
+      "title": "Superior vena cava obstruction",
+      "summary": "Narrowing or blockage of the superior vena cava, which carries blood from the upper body to the heart, most often from a cancer in the middle of the chest such as lung cancer or lymphoma. It causes swelling of the face, neck and arms, swollen neck veins and shortness of breath.",
+      "location": "The superior vena cava is one of the two large veins that return blood to the heart.",
+      "focus_id": "anatomy.vena-cava.superior",
+      "related_anatomy": [
+        "anatomy.vena-cava.superior"
+      ],
+      "display_on": [
+        "anatomy.vena-cava.superior"
+      ],
+      "geometry_mode": "reference_location_only",
+      "source_ids": [
+        "mlp-svc-obstruction",
+        "heart-flow"
+      ],
+      "review_status": "draft",
+      "expert_review": "pending",
+      "human_source_review": "pending",
+      "not_depicted": "The blockage and blood flow are not depicted."
+    },
+    "condition.bronchiectasis": {
+      "title": "Bronchiectasis",
+      "summary": "The airways of the lungs become damaged, widened and scarred, usually after an infection, so mucus builds up and repeated lung infections follow. It can affect one section of a lung or many sections of both lungs; symptoms include a daily cough with large amounts of sputum and shortness of breath.",
+      "location": "The primary bronchi branch from the trachea into smaller and smaller airways inside the lungs.",
+      "focus_id": "anatomy.bronchi",
+      "related_anatomy": [
+        "anatomy.bronchi"
+      ],
+      "display_on": [
+        "anatomy.bronchi"
+      ],
+      "geometry_mode": "reference_location_only",
+      "source_ids": [
+        "nhlbi-bronchiectasis",
+        "nhlbi-bronchiectasis-symptoms",
+        "seer-bronchi"
+      ],
+      "review_status": "draft",
+      "expert_review": "pending",
+      "human_source_review": "pending",
+      "not_depicted": "Widened airways and mucus are not depicted."
+    },
+    "condition.acute-bronchitis": {
+      "title": "Acute bronchitis (chest cold)",
+      "summary": "Inflammation of the bronchial tubes, usually from the viruses that cause colds and flu, and also from smoke, pollution or fumes. It causes a cough that often brings up mucus, wheezing and chest tightness; most cases improve in days, though the cough can last weeks.",
+      "location": "The bronchi carry air from the trachea into the lungs.",
+      "focus_id": "anatomy.bronchi",
+      "related_anatomy": [
+        "anatomy.bronchi"
+      ],
+      "display_on": [
+        "anatomy.bronchi"
+      ],
+      "geometry_mode": "reference_location_only",
+      "source_ids": [
+        "mlp-acute-bronchitis",
+        "seer-bronchi"
+      ],
+      "review_status": "draft",
+      "expert_review": "pending",
+      "human_source_review": "pending",
+      "not_depicted": "Airway inflammation is not depicted."
+    },
+    "condition.croup": {
+      "title": "Croup",
+      "summary": "Inflammation of the larynx (vocal cords) and trachea (windpipe), usually from a virus, that causes a barking cough, hoarseness and high-pitched noisy breathing, often worse at night. Children aged 6 months to 3 years are most at risk.",
+      "location": "The trachea leads from the larynx (voice box) down to the bronchi.",
+      "focus_id": "anatomy.trachea",
+      "related_anatomy": [
+        "anatomy.trachea",
+        "anatomy.larynx"
+      ],
+      "display_on": [
+        "anatomy.trachea",
+        "anatomy.larynx"
+      ],
+      "geometry_mode": "reference_location_only",
+      "source_ids": [
+        "mlp-croup",
+        "nci-def-trachea",
+        "seer-larynx"
+      ],
+      "review_status": "draft",
+      "expert_review": "pending",
+      "human_source_review": "pending",
+      "not_depicted": "Airway swelling is not depicted."
+    },
+    "condition.epiglottitis": {
+      "title": "Epiglottitis",
+      "summary": "Inflammation of the epiglottis, the cartilage that covers the windpipe when swallowing, which can block the airway and be life-threatening. It is now uncommon in children because of the Hib vaccine; symptoms include high fever, sore throat, drooling and difficulty breathing.",
+      "location": "The epiglottis is one of the cartilages of the larynx.",
+      "focus_id": "anatomy.epiglottis",
+      "related_anatomy": [
+        "anatomy.epiglottis"
+      ],
+      "display_on": [
+        "anatomy.epiglottis"
+      ],
+      "geometry_mode": "reference_location_only",
+      "source_ids": [
+        "mlp-epiglottitis",
+        "seer-larynx"
+      ],
+      "review_status": "draft",
+      "expert_review": "pending",
+      "human_source_review": "pending",
+      "not_depicted": "Swelling of the epiglottis is not depicted."
+    },
+    "condition.sarcoidosis": {
+      "title": "Sarcoidosis",
+      "summary": "Groups of immune cells form inflamed lumps (granulomas) in organs, most often the lungs and the lymph nodes of the chest, and sometimes leave scarring. Some people have no symptoms; lung involvement can cause cough, wheezing, shortness of breath and chest pain.",
+      "location": "The lungs lie on each side of the heart inside the chest cavity.",
+      "focus_id": "anatomy.lungs",
+      "related_anatomy": [
+        "anatomy.lungs"
+      ],
+      "display_on": [
+        "anatomy.lungs"
+      ],
+      "geometry_mode": "reference_location_only",
+      "source_ids": [
+        "nhlbi-sarcoidosis",
+        "nhlbi-sarcoidosis-symptoms",
+        "lungs"
+      ],
+      "review_status": "draft",
+      "expert_review": "pending",
+      "human_source_review": "pending",
+      "not_depicted": "Granulomas and scarring are not depicted."
+    },
+    "condition.biliary-atresia": {
+      "title": "Biliary atresia",
+      "summary": "In infants, the bile ducts outside and inside the liver are scarred and blocked, so bile cannot reach the intestine and builds up in the liver. The cause is unknown; jaundice usually appears by 3 to 6 weeks of age.",
+      "location": "The bile ducts carry bile from the liver toward the small intestine.",
+      "focus_id": "anatomy.bile-duct.common",
+      "related_anatomy": [
+        "anatomy.bile-duct.common",
+        "anatomy.hepatic-ducts"
+      ],
+      "display_on": [
+        "anatomy.bile-duct.common",
+        "anatomy.hepatic-ducts"
+      ],
+      "geometry_mode": "reference_location_only",
+      "source_ids": [
+        "niddk-biliary-atresia",
+        "niddk-digestive",
+        "nci-def-bile-duct"
+      ],
+      "review_status": "draft",
+      "expert_review": "pending",
+      "human_source_review": "pending",
+      "not_depicted": "Scarred and blocked ducts are not depicted."
+    },
+    "condition.primary-biliary-cholangitis": {
+      "title": "Primary biliary cholangitis",
+      "summary": "A chronic disease in which the small bile ducts in the liver are injured, inflamed and eventually destroyed, so bile builds up and damages the liver. Its cause is not certain; early symptoms are tiredness and itchy skin, though many people have none at diagnosis.",
+      "location": "The liver is the largest gland in the body, mainly in the upper right abdomen beneath the diaphragm.",
+      "focus_id": "anatomy.liver",
+      "related_anatomy": [
+        "anatomy.liver"
+      ],
+      "display_on": [
+        "anatomy.liver"
+      ],
+      "geometry_mode": "reference_location_only",
+      "source_ids": [
+        "niddk-pbc",
+        "seer-accessory"
+      ],
+      "review_status": "draft",
+      "expert_review": "pending",
+      "human_source_review": "pending",
+      "not_depicted": "The small bile ducts and their damage are not depicted."
+    },
+    "condition.hemochromatosis": {
+      "title": "Hemochromatosis",
+      "summary": "Extra iron builds up to harmful levels in the body, in the liver, heart, pancreas, endocrine glands and joints. The most common type is caused by gene mutations; symptoms include tiredness, joint pain, pain over the liver and darkening skin.",
+      "location": "The liver lies mainly in the upper right abdomen, just beneath the diaphragm.",
+      "focus_id": "anatomy.liver",
+      "related_anatomy": [
+        "anatomy.liver",
+        "anatomy.heart",
+        "anatomy.pancreas"
+      ],
+      "display_on": [
+        "anatomy.liver",
+        "anatomy.heart",
+        "anatomy.pancreas"
+      ],
+      "geometry_mode": "reference_location_only",
+      "source_ids": [
+        "niddk-hemochromatosis",
+        "seer-accessory"
+      ],
+      "review_status": "draft",
+      "expert_review": "pending",
+      "human_source_review": "pending",
+      "not_depicted": "Iron deposits and organ damage are not depicted."
+    },
+    "condition.gastroparesis": {
+      "title": "Gastroparesis",
+      "summary": "Food moves slowly or stops moving from the stomach to the small intestine although nothing is blocking it (delayed gastric emptying). Diabetes is the most common known cause; symptoms include feeling full early or long after eating, nausea and vomiting.",
+      "location": "The stomach receives food from the esophagus, in the upper left abdomen.",
+      "focus_id": "anatomy.stomach",
+      "related_anatomy": [
+        "anatomy.stomach"
+      ],
+      "display_on": [
+        "anatomy.stomach"
+      ],
+      "geometry_mode": "reference_location_only",
+      "source_ids": [
+        "niddk-gastroparesis",
+        "seer-stomach"
+      ],
+      "review_status": "draft",
+      "expert_review": "pending",
+      "human_source_review": "pending",
+      "not_depicted": "Stomach emptying is not depicted."
+    },
+    "condition.vesicoureteral-reflux": {
+      "title": "Vesicoureteral reflux (VUR)",
+      "summary": "Urine flows backward from the bladder into one or both ureters and sometimes the kidneys, often because the valve between ureter and bladder does not close well. It often causes no symptoms; the most common sign is a urinary tract infection, and kidney scarring can result.",
+      "location": "Each ureter is a small tube that descends along the back wall of the abdomen from a kidney to the bladder.",
+      "focus_id": "anatomy.ureters",
+      "related_anatomy": [
+        "anatomy.ureters",
+        "anatomy.bladder"
+      ],
+      "display_on": [
+        "anatomy.ureters",
+        "anatomy.bladder"
+      ],
+      "geometry_mode": "reference_location_only",
+      "source_ids": [
+        "niddk-vur",
+        "seer-ureters"
+      ],
+      "review_status": "draft",
+      "expert_review": "pending",
+      "human_source_review": "pending",
+      "not_depicted": "Backward urine flow is not depicted."
+    },
+    "condition.vaginitis": {
+      "title": "Vaginitis",
+      "summary": "Inflammation or infection of the vagina, which can also affect the vulva, from bacterial vaginosis, yeast, trichomoniasis, product sensitivities or hormonal changes. Symptoms vary by cause and include itching, pain, discharge and odor.",
+      "location": "The vagina is a fibromuscular tube from the cervix of the uterus to the outside.",
+      "focus_id": "anatomy.vagina",
+      "related_anatomy": [
+        "anatomy.vagina"
+      ],
+      "display_on": [
+        "anatomy.vagina"
+      ],
+      "geometry_mode": "reference_location_only",
+      "source_ids": [
+        "mlp-vaginitis",
+        "seer-female-tract"
+      ],
+      "review_status": "draft",
+      "expert_review": "pending",
+      "human_source_review": "pending",
+      "not_depicted": "Inflammation and infection are not depicted."
+    },
+    "condition.epididymitis": {
+      "title": "Epididymitis",
+      "summary": "Inflammation of the epididymis, the tube that connects the testicle with the vas deferens, usually from bacteria; gonorrhea and chlamydia cause most cases in young men. It causes heaviness and tenderness in the testicle area, low fever and sometimes a lump near the testicle.",
+      "location": "The epididymis is a narrow, tightly coiled tube attached along the top and back of each testicle.",
+      "focus_id": "anatomy.epididymis",
+      "related_anatomy": [
+        "anatomy.epididymis"
+      ],
+      "display_on": [
+        "anatomy.epididymis"
+      ],
+      "geometry_mode": "reference_location_only",
+      "source_ids": [
+        "mlp-epididymitis",
+        "nci-def-epididymis"
+      ],
+      "review_status": "draft",
+      "expert_review": "pending",
+      "human_source_review": "pending",
+      "not_depicted": "Inflammation is not depicted."
+    },
+    "condition.undescended-testicle": {
+      "title": "Undescended testicle",
+      "summary": "One or both testicles fail to move into the scrotum before birth; it is common in babies born early, and most descend by about 6 months of age. It usually causes no symptoms other than an empty scrotum, but can lead to infertility and testicular cancer if untreated.",
+      "location": "The testes are two egg-shaped glands that normally sit inside the scrotum.",
+      "focus_id": "anatomy.testes",
+      "related_anatomy": [
+        "anatomy.testes"
+      ],
+      "display_on": [
+        "anatomy.testes"
+      ],
+      "geometry_mode": "reference_location_only",
+      "source_ids": [
+        "mlp-undescended-testicle",
+        "nci-def-testicle"
+      ],
+      "review_status": "draft",
+      "expert_review": "pending",
+      "human_source_review": "pending",
+      "not_depicted": "An undescended position and the scrotum are not depicted."
+    },
+    "condition.breast-infection": {
+      "title": "Breast infection (mastitis)",
+      "summary": "An infection of breast tissue, usually by Staphylococcus aureus entering through a crack in the skin of the nipple, most often during breastfeeding. It causes swelling, a painful lump, wedge-shaped redness, fever and flu-like symptoms on one side.",
+      "location": "The breasts are made of connective tissue, fat and breast tissue containing the glands that can make milk.",
+      "focus_id": "anatomy.breasts",
+      "related_anatomy": [
+        "anatomy.breasts"
+      ],
+      "display_on": [
+        "anatomy.breasts"
+      ],
+      "geometry_mode": "reference_location_only",
+      "source_ids": [
+        "mlp-breast-infection",
+        "nci-def-breast"
+      ],
+      "review_status": "draft",
+      "expert_review": "pending",
+      "human_source_review": "pending",
+      "not_depicted": "Infection and inflammation are not depicted."
+    },
+    "condition.goiter": {
+      "title": "Simple goiter",
+      "summary": "An enlarged thyroid gland that is usually not a tumor or cancer, most often caused by iodine deficiency and sometimes by autoimmune disease or certain medicines. Rarely, a large goiter presses on the windpipe and esophagus, causing breathing or swallowing difficulty.",
+      "location": "The thyroid is a gland in the front of the neck, with lobes on each side of the trachea.",
+      "focus_id": "anatomy.thyroid",
+      "related_anatomy": [
+        "anatomy.thyroid"
+      ],
+      "display_on": [
+        "anatomy.thyroid"
+      ],
+      "geometry_mode": "reference_location_only",
+      "source_ids": [
+        "mlp-simple-goiter",
+        "nci-def-thyroid"
+      ],
+      "review_status": "draft",
+      "expert_review": "pending",
+      "human_source_review": "pending",
+      "not_depicted": "Thyroid enlargement is not depicted."
+    },
+    "condition.pheochromocytoma": {
+      "title": "Pheochromocytoma",
+      "summary": "A rare, usually benign tumor that starts in the cells of an adrenal gland and often makes it produce too many hormones, causing high blood pressure. Symptoms include headaches, sweating, a pounding heart, shakiness and extreme paleness.",
+      "location": "The adrenal glands are small triangle-shaped glands, one on top of each kidney.",
+      "focus_id": "anatomy.adrenal-glands",
+      "related_anatomy": [
+        "anatomy.adrenal-glands"
+      ],
+      "display_on": [
+        "anatomy.adrenal-glands"
+      ],
+      "geometry_mode": "reference_location_only",
+      "source_ids": [
+        "mlp-pheochromocytoma",
+        "nci-def-adrenal-gland"
+      ],
+      "review_status": "draft",
+      "expert_review": "pending",
+      "human_source_review": "pending",
+      "not_depicted": "The tumor and hormone release are not depicted."
+    },
+    "condition.peritonsillar-abscess": {
+      "title": "Peritonsillar abscess",
+      "summary": "A collection of infected material around a tonsil, usually a complication of tonsillitis caused by strep bacteria. It causes severe one-sided throat pain, fever, pain opening the mouth, drooling and a muffled voice, and is most common in older children and young adults.",
+      "location": "The palatine tonsils are two small masses of lymphoid tissue on either side of the throat.",
+      "focus_id": "anatomy.tonsils",
+      "related_anatomy": [
+        "anatomy.tonsils"
+      ],
+      "display_on": [
+        "anatomy.tonsils"
+      ],
+      "geometry_mode": "reference_location_only",
+      "source_ids": [
+        "mlp-peritonsillar-abscess",
+        "nci-def-tonsil"
+      ],
+      "review_status": "draft",
+      "expert_review": "pending",
+      "human_source_review": "pending",
+      "not_depicted": "The abscess is not depicted."
+    },
+    "condition.cleft-lip-palate": {
+      "title": "Cleft lip and palate",
+      "summary": "Birth defects in which the upper lip or the roof of the mouth does not join properly early in pregnancy, leaving an opening. They can cause feeding and speech problems, ear infections and dental problems; surgery often closes them.",
+      "location": "The soft palate is the back, muscular part of the roof of the mouth.",
+      "focus_id": "anatomy.soft-palate",
+      "related_anatomy": [
+        "anatomy.soft-palate"
+      ],
+      "display_on": [
+        "anatomy.soft-palate"
+      ],
+      "geometry_mode": "reference_location_only",
+      "source_ids": [
+        "mlp-cleft-lip-palate",
+        "nci-def-soft-palate"
+      ],
+      "review_status": "draft",
+      "expert_review": "pending",
+      "human_source_review": "pending",
+      "not_depicted": "The cleft and the lip are not depicted."
+    },
+    "condition.pharyngitis": {
+      "title": "Pharyngitis (sore throat)",
+      "summary": "Pain or discomfort from swelling at the back of the throat (pharynx), between the tonsils and the voice box. Most cases are caused by colds, flu or other viruses, some by strep bacteria; swallowing is often painful and fever and swollen neck glands can occur.",
+      "location": "The pharynx is the hollow, muscular tube in the neck from behind the nose to the larynx and esophagus.",
+      "focus_id": "anatomy.pharynx-muscles",
+      "related_anatomy": [
+        "anatomy.pharynx-muscles"
+      ],
+      "display_on": [
+        "anatomy.pharynx-muscles"
+      ],
+      "geometry_mode": "reference_location_only",
+      "source_ids": [
+        "mlp-pharyngitis",
+        "nci-def-pharynx"
+      ],
+      "review_status": "draft",
+      "expert_review": "pending",
+      "human_source_review": "pending",
+      "not_depicted": "Throat inflammation is not depicted."
+    },
+    "condition.oropharyngeal-cancer": {
+      "title": "Oropharyngeal cancer",
+      "summary": "Cancer of the oropharynx, the middle part of the throat, which includes the soft palate, the tonsils, the side and back walls of the throat and the back third of the tongue. Smoking, heavy alcohol use and HPV infection raise the risk; symptoms include a lasting sore throat, trouble swallowing and a lump in the neck.",
+      "location": "The soft palate forms the back of the roof of the mouth; the pharynx runs behind it from the nose to the larynx.",
+      "focus_id": "anatomy.soft-palate",
+      "related_anatomy": [
+        "anatomy.soft-palate",
+        "anatomy.pharynx-muscles"
+      ],
+      "display_on": [
+        "anatomy.soft-palate",
+        "anatomy.pharynx-muscles"
+      ],
+      "geometry_mode": "reference_location_only",
+      "source_ids": [
+        "nci-oropharyngeal",
+        "nci-def-soft-palate",
+        "nci-def-pharynx"
+      ],
+      "review_status": "draft",
+      "expert_review": "pending",
+      "human_source_review": "pending",
+      "not_depicted": "Tumors are not depicted."
+    },
+    "condition.cellulitis": {
+      "title": "Cellulitis",
+      "summary": "An infection of the skin and the tissues under it, most often by strep bacteria that enter through a wound, burn or cut. The skin becomes red, swollen, painful and tender, and fever and chills can occur.",
+      "location": "The skin's outer layer, the epidermis, covers the dermis and the tissues beneath it.",
+      "focus_id": "anatomy.skin",
+      "related_anatomy": [
+        "anatomy.skin"
+      ],
+      "display_on": [
+        "anatomy.skin"
+      ],
+      "geometry_mode": "reference_location_only",
+      "source_ids": [
+        "mlp-cellulitis",
+        "seer-skin"
+      ],
+      "review_status": "draft",
+      "expert_review": "pending",
+      "human_source_review": "pending",
+      "not_depicted": "Infection is not depicted."
+    },
+    "condition.alopecia-areata": {
+      "title": "Alopecia areata",
+      "summary": "The immune system attacks hair follicles, usually on the head and face, causing sudden round or oval patches of hair loss without rash or scarring. It is linked to genetic and environmental factors and to other conditions such as thyroid disease and vitiligo.",
+      "location": "The dermis of the skin contains the hair follicles.",
+      "focus_id": "anatomy.skin",
+      "related_anatomy": [
+        "anatomy.skin"
+      ],
+      "display_on": [
+        "anatomy.skin"
+      ],
+      "geometry_mode": "reference_location_only",
+      "source_ids": [
+        "niams-alopecia-areata",
+        "seer-skin"
+      ],
+      "review_status": "draft",
+      "expert_review": "pending",
+      "human_source_review": "pending",
+      "not_depicted": "Hair follicles and hair loss are not depicted."
     }
   },
   "assistant_checks": {
     "actor": "assistant",
     "kind": "preliminary_source_cross_check",
-    "checked_on": "2026-11-26",
+    "checked_on": "2026-11-29",
     "scope": "Preliminary comparison of the short explanations, route order and condition associations with the linked sources. This is not human reviewer evidence and does not establish anatomical mesh accuracy.",
     "source_ids": [
       "cdc-mumps",
@@ -19499,7 +21535,89 @@
       "tma-superficial-back",
       "tma-suprahyoid",
       "tma-upper-limb-arteries",
-      "valve-disease-types"
+      "valve-disease-types",
+      "mlp-rib-fracture",
+      "mlp-broken-collarbone",
+      "mlp-colles-fracture",
+      "mlp-tennis-elbow",
+      "mlp-frozen-shoulder",
+      "mlp-skull-fracture",
+      "mlp-craniosynostosis",
+      "mlp-tailbone-trauma",
+      "mlp-shin-splints",
+      "mlp-ankle-sprain",
+      "mlp-nose-fracture",
+      "mlp-osteomyelitis",
+      "niams-paget",
+      "niams-oi",
+      "nci-bone-cancer",
+      "mlp-cervical-spondylosis",
+      "mlp-kyphosis",
+      "mlp-spondylolisthesis",
+      "mlp-syringomyelia",
+      "mlp-pcl-injury",
+      "mlp-anterior-knee-pain",
+      "mlp-achilles-tendinitis",
+      "mlp-muscle-cramps",
+      "mlp-torticollis",
+      "mlp-thoracic-outlet",
+      "mlp-bruxism",
+      "mlp-umbilical-hernia",
+      "mlp-diastasis-recti",
+      "mlp-muscular-dystrophy",
+      "mlp-myositis",
+      "mlp-subdural-hematoma",
+      "mlp-hypothalamic-dysfunction",
+      "mlp-myasthenia-gravis",
+      "nci-thymoma",
+      "mlp-shingles",
+      "niddk-acromegaly",
+      "mlp-cerebral-palsy",
+      "mlp-brain-aneurysm",
+      "mlp-encephalitis",
+      "mlp-narcolepsy",
+      "nei-dry-eye",
+      "nei-retinitis-pigmentosa",
+      "nei-color-blindness",
+      "nei-macular-hole",
+      "mlp-optic-neuritis",
+      "mlp-scleritis",
+      "mlp-pterygium",
+      "mlp-subconjunctival-hemorrhage",
+      "mlp-corneal-ulcer",
+      "mlp-endocarditis",
+      "mlp-tricuspid-regurgitation",
+      "mlp-pulmonic-stenosis",
+      "mlp-coarctation",
+      "mlp-myocarditis",
+      "mlp-renovascular-hypertension",
+      "mlp-budd-chiari",
+      "mlp-mesenteric-ischemia",
+      "mlp-svc-obstruction",
+      "nhlbi-bronchiectasis",
+      "nhlbi-bronchiectasis-symptoms",
+      "mlp-acute-bronchitis",
+      "mlp-croup",
+      "mlp-epiglottitis",
+      "nhlbi-sarcoidosis",
+      "nhlbi-sarcoidosis-symptoms",
+      "niddk-biliary-atresia",
+      "niddk-pbc",
+      "niddk-hemochromatosis",
+      "niddk-gastroparesis",
+      "niddk-vur",
+      "mlp-vaginitis",
+      "mlp-epididymitis",
+      "mlp-undescended-testicle",
+      "mlp-breast-infection",
+      "mlp-simple-goiter",
+      "mlp-pheochromocytoma",
+      "mlp-peritonsillar-abscess",
+      "mlp-cleft-lip-palate",
+      "mlp-pharyngitis",
+      "mlp-cellulitis",
+      "niams-alopecia-areata",
+      "nci-oropharyngeal"
     ]
   },
   "human_source_review": "pending"

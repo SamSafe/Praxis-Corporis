@@ -61,7 +61,7 @@ class StudyContentTests(unittest.TestCase):
     def test_conditions_are_sourced_reference_locations_with_explicit_associations(self):
         content = json.loads((ROOT / "content/study_content.json").read_text())
         catalogue = json.loads((ROOT / "content/sample_pack.json").read_text())
-        self.assertEqual(len(content["conditions"]), 173)
+        self.assertEqual(len(content["conditions"]), 253)
         for body in catalogue["bodies"]:
             available = {s["id"]: s for s in body["structures"]}
             offered = set()
@@ -92,9 +92,12 @@ class StudyContentTests(unittest.TestCase):
             # revision 15), and the 31 conditions of revision 16 (30 on the male body: pelvic
             # inflammatory disease needs the female organs; three are about the unmodelled ears
             # and sinuses), and 15 of the 16 conditions of revision 17 (plantar fasciitis needs
-            # the foot bones, which only the complete male body has); none is inferred from
-            # missing anatomy.
-            self.assertEqual(len(offered), 156 if body["id"] == "female" else 147)
+            # the foot bones, which only the complete male body has), and the 80 conditions of
+            # revision 18 that each body's supplied anatomy supports (72 female, 69 male: the
+            # forearm bones, skull, nasal bones, calf muscles, pituitary, epididymis and testes
+            # they need are only on the complete male body, and the tennis elbow, vaginitis and
+            # breast-infection anatomy only on the female); none is inferred from missing anatomy.
+            self.assertEqual(len(offered), 228 if body["id"] == "female" else 216)
             self.assertEqual("condition.bph" in offered, body["id"] == "male")
             self.assertEqual("condition.endometriosis" in offered, body["id"] == "female")
 

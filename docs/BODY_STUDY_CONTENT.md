@@ -9,8 +9,8 @@ the brain, eyes and knees, for 63 cards and 25 conditions.
 [Revisions 3 and 4](#revisions-3-and-4-vessels-organ-interiors-airways-skin-and-bone)
 bring the totals to 112 cards and 54 conditions. Later revisions, from
 [revision 5](#revision-5-dictionary-terms-brain-fluid-spaces-and-more-cancers)
-to [revision 17](#revision-17-outer-ears-and-16-conditions),
-bring them to 247 cards and 173 conditions.
+to [revision 18](#revision-18-80-conditions-for-parts-that-had-none),
+bring them to 247 cards and 253 conditions.
 
 **Everything here is a private draft.** Every record keeps `review_status: draft`
 with human source review and expert review pending, and the app labels it that
@@ -602,6 +602,62 @@ Added 2026-11-26 as `body-study-17-draft`.
   156 conditions and the male 147. No card text or catalogue ID changed otherwise. The
   review packet below covers this revision (build `853a6bb`).
 
+## Revision 18: 80 conditions for parts that had none
+
+Added 2026-11-29 as `body-study-18-draft`. Of the 247 cards, 160 had no condition
+focused on them, mostly bones, muscles, ligaments, vessels and brain regions. This
+revision adds conditions there, plus a few common ones missing from organs.
+
+- **Bones (15):** rib fracture, broken collarbone, Colles wrist fracture (forearm bones),
+  tennis elbow (humerus), frozen shoulder (shoulder blades), skull fracture and
+  craniosynostosis (skull), tailbone trauma, shin splints (tibia), ankle sprain
+  (fibula), nose fracture, osteomyelitis, Paget's disease of bone and primary bone
+  cancer (pelvis), and osteogenesis imperfecta (compact bone).
+- **Spine, joints and muscles (15):** cervical spondylosis, torticollis (cervical
+  vertebrae), kyphosis (vertebral column), spondylolisthesis (lumbar vertebrae),
+  syringomyelia (spinal cord), PCL injury, anterior knee pain (patellar ligament),
+  Achilles tendinitis (calf muscles), muscle cramps, muscular dystrophy and myositis
+  (quadriceps), thoracic outlet syndrome (collarbones and ribs), bruxism (chewing
+  muscles), and umbilical hernia and diastasis recti (rectus abdominis).
+- **Brain, nerves and glands (10):** subdural hematoma, cerebral palsy, brain aneurysm,
+  encephalitis and narcolepsy (brain), hypothalamic dysfunction, myasthenia gravis and
+  thymoma (thymus), shingles (skin) and acromegaly (pituitary).
+- **Eyes (9):** dry eye, retinitis pigmentosa, color blindness, macular hole, optic
+  neuritis, scleritis, pterygium, subconjunctival hemorrhage and corneal ulcers.
+- **Heart, vessels and airways (14):** endocarditis (heart valves), tricuspid
+  regurgitation and pulmonary valve stenosis (complete male body only), coarctation of
+  the aorta, myocarditis, renal artery stenosis, Budd-Chiari syndrome (hepatic veins),
+  mesenteric artery ischemia, superior vena cava obstruction, bronchiectasis, acute
+  bronchitis, croup (trachea and larynx), epiglottitis and sarcoidosis (lungs).
+- **Organs, glands and skin (17):** biliary atresia, primary biliary cholangitis,
+  hemochromatosis, gastroparesis, vesicoureteral reflux, vaginitis, epididymitis,
+  undescended testicle, breast infection, simple goiter, pheochromocytoma, peritonsillar
+  abscess, cleft lip and palate and oropharyngeal cancer (soft palate), pharyngitis,
+  cellulitis and alopecia areata.
+- **How each was checked.** An assistant read every cited page on 2026-11-29 and wrote
+  the summary from what that page says (preliminary assistant check, not human
+  review). Each condition's location line restates its card and cites one of the
+  card's existing sources. Where a page names no particular region, the condition
+  sits on the whole organ: the five brain conditions are on the brain, not on a
+  sub-region.
+- **Source limits.**
+  - NINDS pages refused automated reads that day, so the brain and nerve conditions
+    cite MedlinePlus instead.
+  - The rib, collarbone, Colles wrist, ankle and PCL conditions cite MedlinePlus
+    aftercare pages, and shin splints a MedlinePlus image page, because the search found
+    no fuller article.
+  - Anterior knee pain cites the MedlinePlus page of that name, which lists patellar
+    tendinitis and jumper's knee as alternative names.
+- **Left out for lack of a readable page:** amblyopia (NEI page not found), spina
+  bifida, ataxia and agenesis of the corpus callosum (NINDS refused, and MedlinePlus has
+  no general page), portal hypertension, vocal cord paralysis, arrhythmia, and MCL and
+  LCL injuries (MedlinePlus has only image captions for these). Dystonia, Tourette
+  syndrome, aphasia and loss of smell were left out because their pages name no part
+  of the body the models show.
+- **Totals:** 247 cards, 253 conditions, one route, 424 sources. The female body offers
+  228 conditions, the male 216 and the complete male body 190. No card text, existing
+  condition or catalogue ID changed. The review packet below still covers revision 17.
+
 ## Deliberate limits
 
 - **Sources (revision 1).** Claims come only from NIH pages: NHLBI, NIDDK, NICHD and NCI SEER
@@ -618,7 +674,7 @@ Added 2026-11-26 as `body-study-17-draft`.
 - **Review packet.** The [content-review packet](CONTENT_REVIEW_PACKET.md) now
   covers build `853a6bb` (revision `body-study-17-draft`, all 247 cards and 173
   conditions, with each card's parts listed for the female, male and complete
-  bodies).
+  bodies). Revision 18 (80 conditions) came after it.
   - The study text and frozen JSON are the same as in the earlier `09970ee` packet.
     The packet was regenerated because the geometry of all three full bodies changed
     in the skin, normals and chest-wall corrections.
@@ -629,6 +685,91 @@ Added 2026-11-26 as `body-study-17-draft`.
     content or geometry change.
 
 ## Sources
+
+Revision 18 adds:
+
+- `mlp-rib-fracture`: [MedlinePlus Medical Encyclopedia: Rib fracture - aftercare](https://medlineplus.gov/ency/patientinstructions/000539.htm)
+- `mlp-broken-collarbone`: [MedlinePlus Medical Encyclopedia: Broken collarbone - aftercare](https://medlineplus.gov/ency/patientinstructions/000529.htm)
+- `mlp-colles-fracture`: [MedlinePlus Medical Encyclopedia: Colles wrist fracture - aftercare](https://medlineplus.gov/ency/patientinstructions/000896.htm)
+- `mlp-tennis-elbow`: [MedlinePlus Medical Encyclopedia: Tennis elbow](https://medlineplus.gov/ency/article/000449.htm)
+- `mlp-frozen-shoulder`: [MedlinePlus Medical Encyclopedia: Frozen shoulder](https://medlineplus.gov/ency/article/000455.htm)
+- `mlp-skull-fracture`: [MedlinePlus Medical Encyclopedia: Skull fracture](https://medlineplus.gov/ency/article/000060.htm)
+- `mlp-craniosynostosis`: [MedlinePlus Medical Encyclopedia: Craniosynostosis](https://medlineplus.gov/ency/article/001590.htm)
+- `mlp-tailbone-trauma`: [MedlinePlus Medical Encyclopedia: Tailbone trauma](https://medlineplus.gov/ency/article/000008.htm)
+- `mlp-shin-splints`: [MedlinePlus Medical Encyclopedia: Shin splints](https://medlineplus.gov/ency/imagepages/19482.htm)
+- `mlp-ankle-sprain`: [MedlinePlus Medical Encyclopedia: Ankle sprain - aftercare](https://medlineplus.gov/ency/patientinstructions/000574.htm)
+- `mlp-nose-fracture`: [MedlinePlus Medical Encyclopedia: Nose fracture](https://medlineplus.gov/ency/article/000061.htm)
+- `mlp-osteomyelitis`: [MedlinePlus Medical Encyclopedia: Osteomyelitis](https://medlineplus.gov/ency/article/000437.htm)
+- `niams-paget`: [NIAMS: Paget's disease of bone](https://www.niams.nih.gov/health-topics/pagets-disease-bone)
+- `niams-oi`: [NIAMS: Osteogenesis imperfecta](https://www.niams.nih.gov/health-topics/osteogenesis-imperfecta)
+- `nci-bone-cancer`: [NCI: Primary bone cancer](https://www.cancer.gov/types/bone/bone-fact-sheet)
+- `mlp-cervical-spondylosis`: [MedlinePlus Medical Encyclopedia: Cervical spondylosis](https://medlineplus.gov/ency/article/000436.htm)
+- `mlp-kyphosis`: [MedlinePlus Medical Encyclopedia: Kyphosis](https://medlineplus.gov/ency/article/001240.htm)
+- `mlp-spondylolisthesis`: [MedlinePlus Medical Encyclopedia: Spondylolisthesis](https://medlineplus.gov/ency/article/001260.htm)
+- `mlp-syringomyelia`: [MedlinePlus Medical Encyclopedia: Syringomyelia](https://medlineplus.gov/ency/article/001398.htm)
+- `mlp-pcl-injury`: [MedlinePlus Medical Encyclopedia: Posterior cruciate ligament (PCL) injury - aftercare](https://medlineplus.gov/ency/patientinstructions/000680.htm)
+- `mlp-anterior-knee-pain`: [MedlinePlus Medical Encyclopedia: Anterior knee pain](https://medlineplus.gov/ency/article/000452.htm)
+- `mlp-achilles-tendinitis`: [MedlinePlus Medical Encyclopedia: Achilles tendinitis](https://medlineplus.gov/ency/article/001072.htm)
+- `mlp-muscle-cramps`: [MedlinePlus Medical Encyclopedia: Muscle cramps](https://medlineplus.gov/ency/article/003193.htm)
+- `mlp-torticollis`: [MedlinePlus Medical Encyclopedia: Torticollis](https://medlineplus.gov/ency/article/000749.htm)
+- `mlp-thoracic-outlet`: [MedlinePlus Medical Encyclopedia: Thoracic outlet syndrome](https://medlineplus.gov/ency/article/001434.htm)
+- `mlp-bruxism`: [MedlinePlus Medical Encyclopedia: Bruxism](https://medlineplus.gov/ency/article/001413.htm)
+- `mlp-umbilical-hernia`: [MedlinePlus Medical Encyclopedia: Umbilical hernia](https://medlineplus.gov/ency/article/000987.htm)
+- `mlp-diastasis-recti`: [MedlinePlus Medical Encyclopedia: Diastasis recti](https://medlineplus.gov/ency/article/001602.htm)
+- `mlp-muscular-dystrophy`: [MedlinePlus: Muscular dystrophy](https://medlineplus.gov/musculardystrophy.html)
+- `mlp-myositis`: [MedlinePlus: Myositis](https://medlineplus.gov/myositis.html)
+- `mlp-subdural-hematoma`: [MedlinePlus Medical Encyclopedia: Subdural hematoma](https://medlineplus.gov/ency/article/000713.htm)
+- `mlp-hypothalamic-dysfunction`: [MedlinePlus Medical Encyclopedia: Hypothalamic dysfunction](https://medlineplus.gov/ency/article/001202.htm)
+- `mlp-myasthenia-gravis`: [MedlinePlus: Myasthenia gravis](https://medlineplus.gov/myastheniagravis.html)
+- `nci-thymoma`: [NCI: Thymoma and thymic carcinoma treatment (PDQ), patient version](https://www.cancer.gov/types/thymoma/patient/thymoma-treatment-pdq)
+- `mlp-shingles`: [MedlinePlus Medical Encyclopedia: Shingles](https://medlineplus.gov/ency/article/000858.htm)
+- `niddk-acromegaly`: [NIDDK: Acromegaly](https://www.niddk.nih.gov/health-information/endocrine-diseases/acromegaly)
+- `mlp-cerebral-palsy`: [MedlinePlus: Cerebral palsy](https://medlineplus.gov/cerebralpalsy.html)
+- `mlp-brain-aneurysm`: [MedlinePlus: Brain aneurysm](https://medlineplus.gov/brainaneurysm.html)
+- `mlp-encephalitis`: [MedlinePlus: Encephalitis](https://medlineplus.gov/encephalitis.html)
+- `mlp-narcolepsy`: [MedlinePlus Medical Encyclopedia: Narcolepsy](https://medlineplus.gov/ency/article/000802.htm)
+- `nei-dry-eye`: [NEI: Dry eye](https://www.nei.nih.gov/learn-about-eye-health/eye-conditions-and-diseases/dry-eye)
+- `nei-retinitis-pigmentosa`: [NEI: Retinitis pigmentosa](https://www.nei.nih.gov/learn-about-eye-health/eye-conditions-and-diseases/retinitis-pigmentosa)
+- `nei-color-blindness`: [NEI: Color blindness](https://www.nei.nih.gov/learn-about-eye-health/eye-conditions-and-diseases/color-blindness)
+- `nei-macular-hole`: [NEI: Macular hole](https://www.nei.nih.gov/learn-about-eye-health/eye-conditions-and-diseases/macular-hole)
+- `mlp-optic-neuritis`: [MedlinePlus Medical Encyclopedia: Optic neuritis](https://medlineplus.gov/ency/article/000741.htm)
+- `mlp-scleritis`: [MedlinePlus Medical Encyclopedia: Scleritis](https://medlineplus.gov/ency/article/001003.htm)
+- `mlp-pterygium`: [MedlinePlus Medical Encyclopedia: Pterygium](https://medlineplus.gov/ency/article/001011.htm)
+- `mlp-subconjunctival-hemorrhage`: [MedlinePlus Medical Encyclopedia: Subconjunctival hemorrhage](https://medlineplus.gov/ency/article/001616.htm)
+- `mlp-corneal-ulcer`: [MedlinePlus Medical Encyclopedia: Corneal ulcers and infections](https://medlineplus.gov/ency/article/001032.htm)
+- `mlp-endocarditis`: [MedlinePlus: Endocarditis](https://medlineplus.gov/endocarditis.html)
+- `mlp-tricuspid-regurgitation`: [MedlinePlus Medical Encyclopedia: Tricuspid regurgitation](https://medlineplus.gov/ency/article/000169.htm)
+- `mlp-pulmonic-stenosis`: [MedlinePlus Medical Encyclopedia: Pulmonic valve stenosis](https://medlineplus.gov/ency/article/001096.htm)
+- `mlp-coarctation`: [MedlinePlus Medical Encyclopedia: Coarctation of the aorta](https://medlineplus.gov/ency/article/000191.htm)
+- `mlp-myocarditis`: [MedlinePlus Medical Encyclopedia: Myocarditis](https://medlineplus.gov/ency/article/000149.htm)
+- `mlp-renovascular-hypertension`: [MedlinePlus Medical Encyclopedia: Renovascular hypertension](https://medlineplus.gov/ency/article/000204.htm)
+- `mlp-budd-chiari`: [MedlinePlus Medical Encyclopedia: Hepatic vein obstruction (Budd-Chiari)](https://medlineplus.gov/ency/article/000239.htm)
+- `mlp-mesenteric-ischemia`: [MedlinePlus Medical Encyclopedia: Mesenteric artery ischemia](https://medlineplus.gov/ency/article/001156.htm)
+- `mlp-svc-obstruction`: [MedlinePlus Medical Encyclopedia: SVC obstruction](https://medlineplus.gov/ency/article/001097.htm)
+- `nhlbi-bronchiectasis`: [NHLBI: What is bronchiectasis?](https://www.nhlbi.nih.gov/health/bronchiectasis)
+- `nhlbi-bronchiectasis-symptoms`: [NHLBI: Bronchiectasis symptoms](https://www.nhlbi.nih.gov/health/bronchiectasis/symptoms)
+- `mlp-acute-bronchitis`: [MedlinePlus: Acute bronchitis](https://medlineplus.gov/acutebronchitis.html)
+- `mlp-croup`: [MedlinePlus: Croup](https://medlineplus.gov/croup.html)
+- `mlp-epiglottitis`: [MedlinePlus Medical Encyclopedia: Epiglottitis](https://medlineplus.gov/ency/article/000605.htm)
+- `nhlbi-sarcoidosis`: [NHLBI: What is sarcoidosis?](https://www.nhlbi.nih.gov/health/sarcoidosis)
+- `nhlbi-sarcoidosis-symptoms`: [NHLBI: Sarcoidosis symptoms](https://www.nhlbi.nih.gov/health/sarcoidosis/symptoms)
+- `niddk-biliary-atresia`: [NIDDK: Biliary atresia](https://www.niddk.nih.gov/health-information/liver-disease/biliary-atresia)
+- `niddk-pbc`: [NIDDK: Primary biliary cholangitis (primary biliary cirrhosis)](https://www.niddk.nih.gov/health-information/liver-disease/primary-biliary-cholangitis)
+- `niddk-hemochromatosis`: [NIDDK: Hemochromatosis](https://www.niddk.nih.gov/health-information/liver-disease/hemochromatosis)
+- `niddk-gastroparesis`: [NIDDK: Gastroparesis](https://www.niddk.nih.gov/health-information/digestive-diseases/gastroparesis)
+- `niddk-vur`: [NIDDK: Vesicoureteral reflux (VUR)](https://www.niddk.nih.gov/health-information/urologic-diseases/hydronephrosis-newborns/vesicoureteral-reflux)
+- `mlp-vaginitis`: [MedlinePlus: Vaginitis](https://medlineplus.gov/vaginitis.html)
+- `mlp-epididymitis`: [MedlinePlus Medical Encyclopedia: Epididymitis](https://medlineplus.gov/ency/article/001279.htm)
+- `mlp-undescended-testicle`: [MedlinePlus Medical Encyclopedia: Undescended testicle](https://medlineplus.gov/ency/article/000973.htm)
+- `mlp-breast-infection`: [MedlinePlus Medical Encyclopedia: Breast infection](https://medlineplus.gov/ency/article/001490.htm)
+- `mlp-simple-goiter`: [MedlinePlus Medical Encyclopedia: Simple goiter](https://medlineplus.gov/ency/article/001178.htm)
+- `mlp-pheochromocytoma`: [MedlinePlus: Pheochromocytoma](https://medlineplus.gov/pheochromocytoma.html)
+- `mlp-peritonsillar-abscess`: [MedlinePlus Medical Encyclopedia: Peritonsillar abscess](https://medlineplus.gov/ency/article/000986.htm)
+- `mlp-cleft-lip-palate`: [MedlinePlus: Cleft lip and palate](https://medlineplus.gov/cleftlipandpalate.html)
+- `mlp-pharyngitis`: [MedlinePlus Medical Encyclopedia: Pharyngitis - sore throat](https://medlineplus.gov/ency/article/000655.htm)
+- `mlp-cellulitis`: [MedlinePlus: Cellulitis](https://medlineplus.gov/cellulitis.html)
+- `niams-alopecia-areata`: [NIAMS: Alopecia areata](https://www.niams.nih.gov/health-topics/alopecia-areata)
+- `nci-oropharyngeal`: [NCI: Oropharyngeal cancer treatment (PDQ), patient version](https://www.cancer.gov/types/head-and-neck/patient/adult/oropharyngeal-treatment-pdq)
 
 Revision 17 adds:
 
