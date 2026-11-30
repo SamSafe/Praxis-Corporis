@@ -683,7 +683,7 @@ Added 2026-11-29 as `body-study-19-draft`.
   reads), subclavian steal syndrome and biceps tendon injuries (no dedicated page).
 - **Totals:** 247 cards, 271 conditions, one route, 442 sources. The female body offers
   246 conditions, the male 232 and the complete male body 202. The review packet below
-  still covers revision 17.
+  covers this revision (build `57b1a1a`).
 
 ## Deliberate limits
 
@@ -699,15 +699,11 @@ Added 2026-11-29 as `body-study-19-draft`.
   samples, so they have no cards. (An earlier version of this note also listed
   the brain; the samples do include it, and revision 2 adds brain cards.)
 - **Review packet.** The [content-review packet](CONTENT_REVIEW_PACKET.md) now
-  covers build `853a6bb` (revision `body-study-17-draft`, all 247 cards and 173
+  covers build `57b1a1a` (revision `body-study-19-draft`, all 247 cards and 271
   conditions, with each card's parts listed for the female, male and complete
-  bodies). Revisions 18 and 19 (98 conditions) came after it.
-  - The study text and frozen JSON are the same as in the earlier `09970ee` packet.
-    The packet was regenerated because the geometry of all three full bodies changed
-    in the skin, normals and chest-wall corrections.
-  - Its table now lists, for the HRA bodies, the supplemented file the app renders.
-    Earlier packets listed the original HRA download, whose hash does not change
-    when the shipped geometry does.
+  bodies, and a 519-row results template).
+  - The earlier `853a6bb` packet (revision 17, 173 conditions) is kept in
+    `docs/reviews/`; its items are unchanged in this one.
   - Regenerate the packet with `tools/build_review_packet.py` after any later
     content or geometry change.
 
