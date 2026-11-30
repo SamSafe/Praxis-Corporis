@@ -1,12 +1,57 @@
 # Current native performance observations
 
-The exact `05004ce` private Windows archive was measured twice at actual 1920 × 1080,
-each time with 57 one-minute samples: nineteen workloads across eight references,
-repeated three times. Checked 2026-11-29. **In the second run, window focus held
-throughout every sample.** Power was on AC. That run started after the PC had no
-keyboard or mouse input for 200 minutes and total CPU stayed below 12% for 3 minutes.
-Background work and thermal state during the run were not observed or controlled, so
-this is a complete measurement, not a controlled foreground trial.
+The exact `188508d` private Windows archive completed all 57 one-minute samples at
+actual 1920 × 1080: nineteen workloads across eight references, repeated three times.
+Checked 2026-11-29. **Window focus held throughout every sample.** Power was on AC.
+The run started after the PC had no keyboard or mouse input for 372 minutes and total
+CPU stayed below 12% for 3 minutes. Background work and thermal state during the run
+were not observed or controlled, so this is a complete measurement, not a controlled
+foreground trial.
+
+Build `188508d` draws parts that look the same with one shared material, instead of a
+material per part. The [shared-material diagnostic](SHARED_MATERIALS.md) explains the
+change. Geometry, content and appearance are those of `05004ce`. The Windows ZIP is
+670,413,081 bytes, SHA-256 `66c7c5f37cd9a24a011f8b0373d55b8c3a665ae8c57cea0e373a20972359fb03`.
+The same archive passes [native headless QA](windows-qa-188508d/report.json).
+
+## Build 188508d
+
+| Measurement | Recorded result |
+| --- | --- |
+| Completed samples / reference loads | 57 / 24 |
+| Retained rendered intervals / measured duration | 203,196 / 3,420.46 seconds |
+| Fully focused samples | 57 of 57 |
+| Complete male body, whole-body orbit | 57.7–57.9 FPS; p95 19.1–19.2 ms |
+| Complete male body, chest orbit with faded lungs and labels | 52.1–53.5 FPS; p95 34.0–34.9 ms; 5.5–6.5% of intervals over 33.33 ms |
+| Every other workload | 59.7–59.9 FPS |
+| Intervals above 33.33 ms | 580: 569 in the complete body's chest orbit, 7 and 2 in the male and female chest orbits, 1 each in the complete body's whole-body and isolated orbits |
+| Intervals above 100 ms | 1: 267.99 ms in the complete body's isolated orbit, repetition 3, which still averaged 59.7 FPS; its cause was not observed |
+| Largest reference load (wall time) | 5.85 seconds (complete male body) |
+| Largest process gap while loading | 343.84 ms |
+| Observed peak process working set | 2,650,112,000 bytes |
+| Maximum sampled private memory | 2,869,141,504 bytes |
+
+**Compared with `05004ce` (second run, also all samples focused):**
+
+- The complete body's whole-body orbit rose from 51.2–53.2 to 57.7–57.9 FPS, with p95
+  frame time down from 20.6–23.2 ms to 19.1–19.2 ms.
+- The complete body's chest orbit is limited by the GPU, not by material changes, and
+  measured 52.1–53.5 FPS against 53.1–53.5 before.
+- Every other workload stayed at 59.7–59.9 FPS.
+
+Per-workload ranges, percentiles, loading stages and source geometry fingerprints are
+in the [generated observations](WINDOWS_188508D_SUSTAINED.md). Evidence:
+
+- [Raw measurements](188508d-sustained-profile.json).
+- [Exact-artifact native report](188508d-sustained-profile-qa.json) and
+  [attempt record](188508d-sustained-profile-attempt.json).
+- [Runtime](188508d-sustained-profile-runtime.log.txt) and
+  [engine](188508d-sustained-profile-engine.log.txt) logs.
+- [Derived scope checks](188508d-sustained-validation.json).
+- [Evidence hashes](188508d-sustained-evidence.json).
+- [All 102 Python checks](188508d-sustained-python.log.txt).
+
+## Build 05004ce: the previous build
 
 Build `05004ce` lights faded parts per vertex instead of per pixel, and fades the
 female body's breasts over a selection beneath them. The [faded-layer diagnostic](FADED_LAYER_COST.md)
@@ -14,7 +59,9 @@ explains both changes. Geometry and content are those of `853a6bb`. The Windows 
 670,412,054 bytes, SHA-256 `4aead181a2dbb5ee059e1a4cb8d844614e0666981cadaa4689ce5ace40fa6ec8`.
 The same archive passes [native headless QA](windows-qa-05004ce/report.json).
 
-## Build 05004ce, second run: every sample focused
+### Second run: every sample focused
+
+That run started after the PC had no keyboard or mouse input for 200 minutes.
 
 | Measurement | Recorded result |
 | --- | --- |
@@ -75,7 +122,7 @@ intervals over 100 ms came after focus was lost. The run is kept unchanged:
   [evidence hashes](05004ce-sustained-evidence.json) and
   [Python checks](05004ce-sustained-python.log.txt).
 
-## Build 853a6bb: the previous build
+## Build 853a6bb
 
 The `853a6bb` private Windows archive completed all 57 one-minute samples at
 actual 1920 × 1080: nineteen workloads across eight references, repeated three times.

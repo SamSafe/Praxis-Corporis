@@ -63,8 +63,10 @@ by the GPU and keep their frame time, with less CPU work.
 
 ## Limits
 
-- These are development-run diagnostics. An exported build must be profiled at 1080p
-  before the sustained figures change.
+- These are development-run diagnostics. The exported build `188508d` was then
+  profiled at 1080p ([current observations](CURRENT_PERFORMANCE_VERIFICATION.md)), with
+  every sample focused: the complete body's whole-body orbit averages 57.7–57.9 FPS,
+  against 51.2–53.2 FPS for `05004ce`.
 - Draw calls are unchanged: each part is still drawn separately, so it stays pickable,
   movable and fadeable on its own.
 - The visual comparison is numerical, not a review.

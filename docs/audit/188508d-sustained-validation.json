@@ -1,0 +1,48 @@
+{
+  "result": "complete raw measurement validation; all 57 samples retained focus; host conditions uncontrolled",
+  "source_revision": "188508d6cccd700743891fefc44aaf60a2ade3ed",
+  "artifact": {
+    "file": "PraxisCorporis-Windows-x64-private.zip",
+    "bytes": 670413081,
+    "sha256": "66c7c5f37cd9a24a011f8b0373d55b8c3a665ae8c57cea0e373a20972359fb03",
+    "architectures": [
+      "x86_64"
+    ]
+  },
+  "samples": 57,
+  "loads": 24,
+  "distinct_workloads": 19,
+  "focus": {
+    "focused_throughout": {
+      "samples": 57,
+      "minimum_fps": 52.072094439616784,
+      "maximum_fps": 59.91104501360956
+    },
+    "focus_interrupted": {
+      "samples": 0
+    }
+  },
+  "measured_seconds": 3420.458475,
+  "frames": 203196,
+  "intervals_over_33_33_ms": 580,
+  "intervals_over_100_ms": 1,
+  "maximum_interval_ms": 267.992,
+  "all_scene_buffers_native_1920x1080": true,
+  "process_memory_observations": {
+    "peak_working_set_bytes_observed": 2650112000,
+    "maximum_private_bytes_sampled": 2869141504,
+    "sampling_interval_ms": 500,
+    "scope": "Entire native process; not per-scene or GPU memory."
+  },
+  "session_cleanup": {
+    "status": "removed",
+    "path": "C:\\Users\\king-\\AppData\\Local\\Temp\\PraxisCorporis-QA-09491bd9c343466e8df7f665888af202"
+  },
+  "limitations": [
+    "Focus flags record whether focus held throughout; foreground use, background work and thermal state were not observed.",
+    "Window focus held throughout all 57 samples.",
+    "The complete male body is the slowest reference: whole-body orbit 57.7-57.9 FPS, chest orbit 52.1-53.5 FPS; every other workload averages 59.7-59.9 FPS.",
+    "One interval exceeded 100 ms: 267.99 ms in the complete body isolated orbit of repetition 3, whose average stayed 59.7 FPS. Its cause was not observed.",
+    "No Mac, representative-device, additional-workload or minimum-hardware acceptance is established."
+  ]
+}

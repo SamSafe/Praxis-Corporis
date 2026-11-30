@@ -33,12 +33,13 @@ the current sixteen-workload plan requires 48 one-minute samples for three repea
 The `c86cfba` [48-sample observation](audit/WINDOWS_CURRENT_SUSTAINED.md) completed
 that plan with 18 of 48 samples focused throughout; it is retained as history.
 The [current 57-sample observation](audit/CURRENT_PERFORMANCE_VERIFICATION.md) of
-build `05004ce` covers nineteen workloads across eight references, the complete male
-body included. Focus held in every sample of the second run. Seventeen workloads
-average 59.8–59.9 FPS, and the complete male body's whole-body and chest orbits average
-51.2–53.2 and 53.1–53.5 FPS. Faded parts are now lit per vertex, which raised that chest
-orbit from 39.3–41.5 FPS in the `853a6bb` run. The first `05004ce` run, which lost focus
-in 21 samples, is kept, along with `853a6bb` and `22e9943`. The runs started on
+build `188508d` covers nineteen workloads across eight references, the complete male
+body included. Focus held in every sample. Seventeen workloads average 59.7–59.9 FPS,
+and the complete male body's whole-body and chest orbits average 57.7–57.9 and
+52.1–53.5 FPS. Shared materials raised that whole-body orbit from 51.2–53.2 FPS in
+`05004ce`, and per-vertex lighting of faded parts raised the chest orbit from
+39.3–41.5 FPS in `853a6bb`. Both `05004ce` runs are kept, along with `853a6bb` and
+`22e9943`. The runs started on
 an idle PC, but background work and thermal state were uncontrolled, so
 controlled/device acceptance remains open.
 
