@@ -11,6 +11,8 @@ bring the totals to 112 cards and 54 conditions. Later revisions, from
 [revision 5](#revision-5-dictionary-terms-brain-fluid-spaces-and-more-cancers)
 to [revision 19](#revision-19-18-conditions-from-health-topic-and-nih-pages),
 bring them to 247 cards and 271 conditions.
+[Revision 20](#revision-20-encyclopedia-citations-replaced-where-possible) replaces 39
+encyclopedia citations with health-topic and NIH pages.
 
 **Everything here is a private draft.** Every record keeps `review_status: draft`
 with human source review and expert review pending, and the app labels it that
@@ -677,13 +679,62 @@ Added 2026-11-29 as `body-study-19-draft`.
   tracheomalacia, anisocoria, costochondritis, renal vein thrombosis, renal papillary
   necrosis, hydronephrosis, mesenteric venous thrombosis, transverse myelitis,
   adenomyosis, chronic thyroiditis, nystagmus, nasal polyps and tooth abscess.
-  Earlier revisions, revision 18 included, cite 72 encyclopedia pages; whether to keep,
-  replace or remove those citations is open.
+  Earlier revisions, revision 18 included, cite 72 encyclopedia pages;
+  [revision 20](#revision-20-encyclopedia-citations-replaced-where-possible) replaces
+  39 of them.
 - **Not found:** frontotemporal and Lewy body dementia (the NIA site refused automated
   reads), subclavian steal syndrome and biceps tendon injuries (no dedicated page).
 - **Totals:** 247 cards, 271 conditions, one route, 442 sources. The female body offers
   246 conditions, the male 232 and the complete male body 202. The review packet below
   covers this revision (build `57b1a1a`).
+
+## Revision 20: encyclopedia citations replaced where possible
+
+Added 2026-11-30 as `body-study-20-draft`. MedlinePlus Medical Encyclopedia pages
+(`medlineplus.gov/ency/`) are licensed from A.D.A.M. and carry a notice restricting
+automated extraction for AI use. Revisions up to 19 cited 72 of them. The user asked
+for them to be replaced where possible.
+
+- **Replaced (39 sources).** Each was replaced by a MedlinePlus health-topic page or an
+  NIH institute page (NIAMS, NHLBI, NIDDK, NINDS, NEI or NIDCR) that names the
+  condition. Every summary that cited one was rewritten from the new page, so it now
+  says only what that page says. Several are shorter or more general than before:
+  - spondylolisthesis now says only that a vertebra slips out of alignment and can
+    cause back pain;
+  - aortic dissection no longer names who it most often affects;
+  - esophageal varices no longer describe their symptoms.
+- **Renamed.** Two conditions were renamed to match their new pages: torticollis is
+  now "Cervical dystonia (spasmodic torticollis)" (NINDS), and corneal ulcers are now
+  "Keratitis (inflammation of the cornea)" (NEI). Their IDs are unchanged.
+- **Cards.** Eleven cards cited an encyclopedia page.
+  - The cerebellum card's function line now comes from the MedlinePlus cerebellar
+    disorders page and the SEER CNS page.
+  - The knee, femur, tibia and knee-ligament cards and the meniscus card now cite the
+    approved TeachMeAnatomy knee page with MedlinePlus or NIAMS. The meniscus function
+    line was rewritten from those pages.
+  - The extraocular muscles card adds the MedlinePlus eye movement disorders page.
+  - The vulva card drops its sentence about the Bartholin glands.
+- **Kept (33 sources, one condition each).** No health-topic or NIH page that could be
+  read named these conditions, or the page said too little to support a summary:
+  - **eyes:** retinal artery occlusion (also cited on the central retinal vessels card),
+    keratoconus, scleritis, pterygium and subconjunctival hemorrhage;
+  - **genital organs:** hydrocele, varicocele, testicular torsion, epididymitis,
+    undescended testicle and Bartholin cyst;
+  - **neck and throat:** thyroid nodules, simple goiter, epiglottitis and peritonsillar
+    abscess;
+  - **bones and joints:** Osgood-Schlatter disease, plantar fasciitis, rib fracture,
+    broken collarbone, Colles wrist fracture, frozen shoulder, craniosynostosis, nose
+    fracture, osteomyelitis, cervical spondylosis and kyphosis;
+  - **other conditions:** diastasis recti, hypothalamic dysfunction, Budd-Chiari
+    syndrome, mesenteric artery ischemia, superior vena cava obstruction, coarctation
+    of the aorta and breast infection.
+
+  CDC pages, which might cover epiglottitis, sore throat or mastitis, refused automated
+  reads that day. Whether to remove these conditions is the user's decision.
+- **Totals:** 247 cards, 271 conditions, one route, 442 sources, 33 of them
+  encyclopedia pages. Which conditions each body offers is unchanged: the female body
+  offers 246, the male 232 and the complete male body 202. The review packet below still
+  covers revision 19.
 
 ## Deliberate limits
 
@@ -701,13 +752,59 @@ Added 2026-11-29 as `body-study-19-draft`.
 - **Review packet.** The [content-review packet](CONTENT_REVIEW_PACKET.md) now
   covers build `57b1a1a` (revision `body-study-19-draft`, all 247 cards and 271
   conditions, with each card's parts listed for the female, male and complete
-  bodies, and a 519-row results template).
+  bodies, and a 519-row results template). Revision 20 came after it and changed
+  the text and citations of 39 conditions and 11 cards.
   - The earlier `853a6bb` packet (revision 17, 173 conditions) is kept in
     `docs/reviews/`; its items are unchanged in this one.
   - Regenerate the packet with `tools/build_review_packet.py` after any later
     content or geometry change.
 
 ## Sources
+
+Revision 20 adds:
+
+- `mlp-cerebellar-disorders`: [MedlinePlus: Cerebellar disorders](https://medlineplus.gov/cerebellardisorders.html)
+- `niams-sports-injuries`: [NIAMS: Sports injuries](https://www.niams.nih.gov/health-topics/sports-injuries)
+- `mlp-eye-movement-disorders`: [MedlinePlus: Eye movement disorders](https://medlineplus.gov/eyemovementdisorders.html)
+- `nei-amblyopia`: [NEI: Amblyopia (lazy eye)](https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/amblyopia-lazy-eye)
+- `mlp-throat-disorders`: [MedlinePlus: Throat disorders](https://medlineplus.gov/throatdisorders.html)
+- `mlp-hiccups-topic`: [MedlinePlus: Hiccups](https://medlineplus.gov/hiccups.html)
+- `mlp-collapsed-lung-topic`: [MedlinePlus: Collapsed lung](https://medlineplus.gov/collapsedlung.html)
+- `nhlbi-pleural-disorders`: [NHLBI: Pleurisy, pleural effusion and pneumothorax](https://www.nhlbi.nih.gov/health/pleural-disorders)
+- `nhlbi-pleural-causes`: [NHLBI: Pleural disorders - causes and risk factors](https://www.nhlbi.nih.gov/health/pleural-disorders/causes)
+- `mlp-sciatica-topic`: [MedlinePlus: Sciatica](https://medlineplus.gov/sciatica.html)
+- `mlp-dislocations`: [MedlinePlus: Dislocations](https://medlineplus.gov/dislocations.html)
+- `mlp-tendinitis`: [MedlinePlus: Tendinitis](https://medlineplus.gov/tendinitis.html)
+- `mlp-esophagus-disorders`: [MedlinePlus: Esophagus disorders](https://medlineplus.gov/esophagusdisorders.html)
+- `mlp-cirrhosis`: [MedlinePlus: Cirrhosis](https://medlineplus.gov/cirrhosis.html)
+- `niddk-cirrhosis-symptoms`: [NIDDK: Symptoms and causes of cirrhosis](https://www.niddk.nih.gov/health-information/liver-disease/cirrhosis/symptoms-causes)
+- `nhlbi-aortic-aneurysm-symptoms`: [NHLBI: Aortic aneurysm - symptoms](https://www.nhlbi.nih.gov/health/aortic-aneurysm/symptoms)
+- `mlp-intestinal-obstruction-topic`: [MedlinePlus: Intestinal obstruction](https://medlineplus.gov/intestinalobstruction.html)
+- `niddk-adhesions`: [NIDDK: Abdominal adhesions](https://www.niddk.nih.gov/health-information/digestive-diseases/abdominal-adhesions)
+- `ninds-tbi`: [NINDS: Traumatic brain injury (TBI)](https://www.ninds.nih.gov/health-information/disorders/traumatic-brain-injury-tbi)
+- `mlp-head-injuries`: [MedlinePlus: Head injuries](https://medlineplus.gov/headinjuries.html)
+- `mlp-tailbone-disorders`: [MedlinePlus: Tailbone disorders](https://medlineplus.gov/tailbonedisorders.html)
+- `mlp-syringomyelia-topic`: [MedlinePlus: Syringomyelia](https://medlineplus.gov/syringomyelia.html)
+- `ninds-syringomyelia`: [NINDS: Syringomyelia](https://www.ninds.nih.gov/health-information/disorders/syringomyelia)
+- `mlp-muscle-cramps-topic`: [MedlinePlus: Muscle cramps](https://medlineplus.gov/musclecramps.html)
+- `ninds-dystonia`: [NINDS: Dystonia](https://www.ninds.nih.gov/health-information/disorders/dystonia)
+- `mlp-dystonia`: [MedlinePlus: Dystonia](https://medlineplus.gov/dystonia.html)
+- `mlp-thoracic-outlet-topic`: [MedlinePlus: Thoracic outlet syndrome](https://medlineplus.gov/thoracicoutletsyndrome.html)
+- `nidcr-bruxism`: [NIDCR: Bruxism](https://www.nidcr.nih.gov/health-info/bruxism)
+- `mlp-hernia`: [MedlinePlus: Hernia](https://medlineplus.gov/hernia.html)
+- `mlp-shingles-topic`: [MedlinePlus: Shingles](https://medlineplus.gov/shingles.html)
+- `ninds-narcolepsy`: [NINDS: Narcolepsy](https://www.ninds.nih.gov/health-information/disorders/narcolepsy)
+- `mlp-optic-nerve-disorders`: [MedlinePlus: Optic nerve disorders](https://medlineplus.gov/opticnervedisorders.html)
+- `nei-corneal-conditions`: [NEI: Corneal conditions](https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/corneal-conditions)
+- `nhlbi-chd-types`: [NHLBI: Types of congenital heart defects](https://www.nhlbi.nih.gov/health/congenital-heart-defects/types)
+- `nhlbi-myocarditis`: [NHLBI: Myocarditis](https://www.nhlbi.nih.gov/health/heart-inflammation/myocarditis)
+- `nhlbi-heart-inflammation-causes`: [NHLBI: Heart inflammation - causes and risk factors](https://www.nhlbi.nih.gov/health/heart-inflammation/causes)
+- `nhlbi-heart-inflammation-symptoms`: [NHLBI: Heart inflammation - symptoms](https://www.nhlbi.nih.gov/health/heart-inflammation/symptoms)
+- `niddk-renal-artery-stenosis`: [NIDDK: Renal artery stenosis](https://www.niddk.nih.gov/health-information/kidney-disease/renal-artery-stenosis)
+- `mlp-sore-throat`: [MedlinePlus: Sore throat](https://medlineplus.gov/sorethroat.html)
+
+Revision 20 removes the 39 encyclopedia sources it replaced. Lists for earlier
+revisions below still name them as they were when added.
 
 Revision 19 adds:
 

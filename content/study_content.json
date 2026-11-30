@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "revision": "body-study-19-draft",
+  "revision": "body-study-20-draft",
   "review_status": "draft",
   "expert_review": "pending",
   "scope": "Private draft explanations covering the chest, abdomen, pelvis, brain, eyes, knees and skin, including selected vessels, kidney interior, intestines, airways, bone tissue, the lymphatic system, deep brain nuclei and the vertebral regions. General anatomy is separate from completeness and accuracy of the supplied source meshes. No source illustrations or video are reused.",
@@ -149,10 +149,6 @@
       "title": "MedlinePlus: Brain diseases",
       "url": "https://medlineplus.gov/braindiseases.html"
     },
-    "mlp-cerebellum": {
-      "title": "MedlinePlus: Cerebellum - function",
-      "url": "https://medlineplus.gov/ency/imagepages/18008.htm"
-    },
     "mlp-stroke": {
       "title": "MedlinePlus: Stroke",
       "url": "https://medlineplus.gov/stroke.html"
@@ -164,10 +160,6 @@
     "mlp-parkinsons": {
       "title": "MedlinePlus: Parkinson's disease",
       "url": "https://medlineplus.gov/parkinsonsdisease.html"
-    },
-    "mlp-parkinson-disease": {
-      "title": "MedlinePlus Medical Encyclopedia: Parkinson disease",
-      "url": "https://medlineplus.gov/ency/article/000755.htm"
     },
     "mlp-epilepsy": {
       "title": "MedlinePlus: Epilepsy",
@@ -196,14 +188,6 @@
     "mlp-knee": {
       "title": "MedlinePlus: Knee injuries and disorders",
       "url": "https://medlineplus.gov/kneeinjuriesanddisorders.html"
-    },
-    "mlp-acl": {
-      "title": "MedlinePlus Medical Encyclopedia: Anterior cruciate ligament (ACL) injury",
-      "url": "https://medlineplus.gov/ency/article/001074.htm"
-    },
-    "mlp-meniscus": {
-      "title": "MedlinePlus Medical Encyclopedia: Meniscus tears - aftercare",
-      "url": "https://medlineplus.gov/ency/patientinstructions/000684.htm"
     },
     "niams-osteoarthritis": {
       "title": "NIAMS: Osteoarthritis",
@@ -585,10 +569,6 @@
       "title": "TeachMeAnatomy: The tracheobronchial tree",
       "url": "https://teachmeanatomy.info/thorax/organs/tracheobronchial-tree/"
     },
-    "mlp-strabismus": {
-      "title": "MedlinePlus Medical Encyclopedia: Strabismus",
-      "url": "https://medlineplus.gov/ency/article/001004.htm"
-    },
     "mlp-retinal-artery-occlusion": {
       "title": "MedlinePlus Medical Encyclopedia: Retinal artery occlusion",
       "url": "https://medlineplus.gov/ency/article/001028.htm"
@@ -600,10 +580,6 @@
     "mlp-voice-disorders": {
       "title": "MedlinePlus: Voice disorders",
       "url": "https://medlineplus.gov/voicedisorders.html"
-    },
-    "mlp-laryngitis": {
-      "title": "MedlinePlus Medical Encyclopedia: Laryngitis",
-      "url": "https://medlineplus.gov/ency/article/001385.htm"
     },
     "mlp-dvt": {
       "title": "MedlinePlus: Deep vein thrombosis",
@@ -901,10 +877,6 @@
       "title": "MedlinePlus: Sprains and strains",
       "url": "https://medlineplus.gov/sprainsandstrains.html"
     },
-    "mlp-hiccups": {
-      "title": "MedlinePlus Medical Encyclopedia: Hiccups",
-      "url": "https://medlineplus.gov/ency/article/003068.htm"
-    },
     "nci-def-breast": {
       "title": "NCI Dictionary of Cancer Terms: breast",
       "url": "https://www.cancer.gov/publications/dictionaries/cancer-terms/def/breast"
@@ -1177,10 +1149,6 @@
       "title": "NHLBI: Idiopathic pulmonary fibrosis",
       "url": "https://www.nhlbi.nih.gov/health/idiopathic-pulmonary-fibrosis"
     },
-    "mlp-collapsed-lung": {
-      "title": "MedlinePlus: Collapsed lung (pneumothorax)",
-      "url": "https://medlineplus.gov/ency/article/000087.htm"
-    },
     "cdc-tb": {
       "title": "CDC: About tuberculosis",
       "url": "https://www.cdc.gov/tb/about/index.html"
@@ -1213,10 +1181,6 @@
       "title": "NIAMS: Ankylosing spondylitis",
       "url": "https://www.niams.nih.gov/health-topics/ankylosing-spondylitis"
     },
-    "mlp-sciatica": {
-      "title": "MedlinePlus: Sciatica",
-      "url": "https://medlineplus.gov/ency/article/000686.htm"
-    },
     "mlp-hip": {
       "title": "MedlinePlus: Hip injuries and disorders",
       "url": "https://medlineplus.gov/hipinjuriesanddisorders.html"
@@ -1224,10 +1188,6 @@
     "mlp-osgood-schlatter": {
       "title": "MedlinePlus: Osgood-Schlatter disease",
       "url": "https://medlineplus.gov/ency/article/001258.htm"
-    },
-    "mlp-kneecap-dislocation": {
-      "title": "MedlinePlus: Kneecap dislocation - aftercare",
-      "url": "https://medlineplus.gov/ency/patientinstructions/000585.htm"
     },
     "mlp-hearing": {
       "title": "MedlinePlus: Hearing disorders and deafness",
@@ -1353,25 +1313,9 @@
       "title": "NCI: Gallbladder cancer symptoms",
       "url": "https://www.cancer.gov/types/gallbladder/symptoms"
     },
-    "mlp-achalasia": {
-      "title": "MedlinePlus Medical Encyclopedia: Achalasia",
-      "url": "https://medlineplus.gov/ency/article/000267.htm"
-    },
-    "mlp-esophageal-varices": {
-      "title": "MedlinePlus Medical Encyclopedia: Bleeding esophageal varices",
-      "url": "https://medlineplus.gov/ency/article/000268.htm"
-    },
-    "mlp-aortic-dissection": {
-      "title": "MedlinePlus Medical Encyclopedia: Aortic dissection",
-      "url": "https://medlineplus.gov/ency/article/000181.htm"
-    },
     "mlp-plantar-fasciitis": {
       "title": "MedlinePlus Medical Encyclopedia: Plantar fasciitis",
       "url": "https://medlineplus.gov/ency/article/007021.htm"
-    },
-    "mlp-intestinal-obstruction": {
-      "title": "MedlinePlus Medical Encyclopedia: Intestinal obstruction and ileus",
-      "url": "https://medlineplus.gov/ency/article/000260.htm"
     },
     "mlp-rib-fracture": {
       "title": "MedlinePlus Medical Encyclopedia: Rib fracture - aftercare",
@@ -1385,33 +1329,13 @@
       "title": "MedlinePlus Medical Encyclopedia: Colles wrist fracture - aftercare",
       "url": "https://medlineplus.gov/ency/patientinstructions/000896.htm"
     },
-    "mlp-tennis-elbow": {
-      "title": "MedlinePlus Medical Encyclopedia: Tennis elbow",
-      "url": "https://medlineplus.gov/ency/article/000449.htm"
-    },
     "mlp-frozen-shoulder": {
       "title": "MedlinePlus Medical Encyclopedia: Frozen shoulder",
       "url": "https://medlineplus.gov/ency/article/000455.htm"
     },
-    "mlp-skull-fracture": {
-      "title": "MedlinePlus Medical Encyclopedia: Skull fracture",
-      "url": "https://medlineplus.gov/ency/article/000060.htm"
-    },
     "mlp-craniosynostosis": {
       "title": "MedlinePlus Medical Encyclopedia: Craniosynostosis",
       "url": "https://medlineplus.gov/ency/article/001590.htm"
-    },
-    "mlp-tailbone-trauma": {
-      "title": "MedlinePlus Medical Encyclopedia: Tailbone trauma",
-      "url": "https://medlineplus.gov/ency/article/000008.htm"
-    },
-    "mlp-shin-splints": {
-      "title": "MedlinePlus Medical Encyclopedia: Shin splints",
-      "url": "https://medlineplus.gov/ency/imagepages/19482.htm"
-    },
-    "mlp-ankle-sprain": {
-      "title": "MedlinePlus Medical Encyclopedia: Ankle sprain - aftercare",
-      "url": "https://medlineplus.gov/ency/patientinstructions/000574.htm"
     },
     "mlp-nose-fracture": {
       "title": "MedlinePlus Medical Encyclopedia: Nose fracture",
@@ -1441,46 +1365,6 @@
       "title": "MedlinePlus Medical Encyclopedia: Kyphosis",
       "url": "https://medlineplus.gov/ency/article/001240.htm"
     },
-    "mlp-spondylolisthesis": {
-      "title": "MedlinePlus Medical Encyclopedia: Spondylolisthesis",
-      "url": "https://medlineplus.gov/ency/article/001260.htm"
-    },
-    "mlp-syringomyelia": {
-      "title": "MedlinePlus Medical Encyclopedia: Syringomyelia",
-      "url": "https://medlineplus.gov/ency/article/001398.htm"
-    },
-    "mlp-pcl-injury": {
-      "title": "MedlinePlus Medical Encyclopedia: Posterior cruciate ligament (PCL) injury - aftercare",
-      "url": "https://medlineplus.gov/ency/patientinstructions/000680.htm"
-    },
-    "mlp-anterior-knee-pain": {
-      "title": "MedlinePlus Medical Encyclopedia: Anterior knee pain",
-      "url": "https://medlineplus.gov/ency/article/000452.htm"
-    },
-    "mlp-achilles-tendinitis": {
-      "title": "MedlinePlus Medical Encyclopedia: Achilles tendinitis",
-      "url": "https://medlineplus.gov/ency/article/001072.htm"
-    },
-    "mlp-muscle-cramps": {
-      "title": "MedlinePlus Medical Encyclopedia: Muscle cramps",
-      "url": "https://medlineplus.gov/ency/article/003193.htm"
-    },
-    "mlp-torticollis": {
-      "title": "MedlinePlus Medical Encyclopedia: Torticollis",
-      "url": "https://medlineplus.gov/ency/article/000749.htm"
-    },
-    "mlp-thoracic-outlet": {
-      "title": "MedlinePlus Medical Encyclopedia: Thoracic outlet syndrome",
-      "url": "https://medlineplus.gov/ency/article/001434.htm"
-    },
-    "mlp-bruxism": {
-      "title": "MedlinePlus Medical Encyclopedia: Bruxism",
-      "url": "https://medlineplus.gov/ency/article/001413.htm"
-    },
-    "mlp-umbilical-hernia": {
-      "title": "MedlinePlus Medical Encyclopedia: Umbilical hernia",
-      "url": "https://medlineplus.gov/ency/article/000987.htm"
-    },
     "mlp-diastasis-recti": {
       "title": "MedlinePlus Medical Encyclopedia: Diastasis recti",
       "url": "https://medlineplus.gov/ency/article/001602.htm"
@@ -1493,10 +1377,6 @@
       "title": "MedlinePlus: Myositis",
       "url": "https://medlineplus.gov/myositis.html"
     },
-    "mlp-subdural-hematoma": {
-      "title": "MedlinePlus Medical Encyclopedia: Subdural hematoma",
-      "url": "https://medlineplus.gov/ency/article/000713.htm"
-    },
     "mlp-hypothalamic-dysfunction": {
       "title": "MedlinePlus Medical Encyclopedia: Hypothalamic dysfunction",
       "url": "https://medlineplus.gov/ency/article/001202.htm"
@@ -1508,10 +1388,6 @@
     "nci-thymoma": {
       "title": "NCI: Thymoma and thymic carcinoma treatment (PDQ), patient version",
       "url": "https://www.cancer.gov/types/thymoma/patient/thymoma-treatment-pdq"
-    },
-    "mlp-shingles": {
-      "title": "MedlinePlus Medical Encyclopedia: Shingles",
-      "url": "https://medlineplus.gov/ency/article/000858.htm"
     },
     "niddk-acromegaly": {
       "title": "NIDDK: Acromegaly",
@@ -1529,10 +1405,6 @@
       "title": "MedlinePlus: Encephalitis",
       "url": "https://medlineplus.gov/encephalitis.html"
     },
-    "mlp-narcolepsy": {
-      "title": "MedlinePlus Medical Encyclopedia: Narcolepsy",
-      "url": "https://medlineplus.gov/ency/article/000802.htm"
-    },
     "nei-dry-eye": {
       "title": "NEI: Dry eye",
       "url": "https://www.nei.nih.gov/learn-about-eye-health/eye-conditions-and-diseases/dry-eye"
@@ -1549,10 +1421,6 @@
       "title": "NEI: Macular hole",
       "url": "https://www.nei.nih.gov/learn-about-eye-health/eye-conditions-and-diseases/macular-hole"
     },
-    "mlp-optic-neuritis": {
-      "title": "MedlinePlus Medical Encyclopedia: Optic neuritis",
-      "url": "https://medlineplus.gov/ency/article/000741.htm"
-    },
     "mlp-scleritis": {
       "title": "MedlinePlus Medical Encyclopedia: Scleritis",
       "url": "https://medlineplus.gov/ency/article/001003.htm"
@@ -1565,33 +1433,13 @@
       "title": "MedlinePlus Medical Encyclopedia: Subconjunctival hemorrhage",
       "url": "https://medlineplus.gov/ency/article/001616.htm"
     },
-    "mlp-corneal-ulcer": {
-      "title": "MedlinePlus Medical Encyclopedia: Corneal ulcers and infections",
-      "url": "https://medlineplus.gov/ency/article/001032.htm"
-    },
     "mlp-endocarditis": {
       "title": "MedlinePlus: Endocarditis",
       "url": "https://medlineplus.gov/endocarditis.html"
     },
-    "mlp-tricuspid-regurgitation": {
-      "title": "MedlinePlus Medical Encyclopedia: Tricuspid regurgitation",
-      "url": "https://medlineplus.gov/ency/article/000169.htm"
-    },
-    "mlp-pulmonic-stenosis": {
-      "title": "MedlinePlus Medical Encyclopedia: Pulmonic valve stenosis",
-      "url": "https://medlineplus.gov/ency/article/001096.htm"
-    },
     "mlp-coarctation": {
       "title": "MedlinePlus Medical Encyclopedia: Coarctation of the aorta",
       "url": "https://medlineplus.gov/ency/article/000191.htm"
-    },
-    "mlp-myocarditis": {
-      "title": "MedlinePlus Medical Encyclopedia: Myocarditis",
-      "url": "https://medlineplus.gov/ency/article/000149.htm"
-    },
-    "mlp-renovascular-hypertension": {
-      "title": "MedlinePlus Medical Encyclopedia: Renovascular hypertension",
-      "url": "https://medlineplus.gov/ency/article/000204.htm"
     },
     "mlp-budd-chiari": {
       "title": "MedlinePlus Medical Encyclopedia: Hepatic vein obstruction (Budd-Chiari)",
@@ -1685,10 +1533,6 @@
       "title": "MedlinePlus: Cleft lip and palate",
       "url": "https://medlineplus.gov/cleftlipandpalate.html"
     },
-    "mlp-pharyngitis": {
-      "title": "MedlinePlus Medical Encyclopedia: Pharyngitis - sore throat",
-      "url": "https://medlineplus.gov/ency/article/000655.htm"
-    },
     "mlp-cellulitis": {
       "title": "MedlinePlus: Cellulitis",
       "url": "https://medlineplus.gov/cellulitis.html"
@@ -1772,6 +1616,162 @@
     "mlp-overactive-bladder": {
       "title": "MedlinePlus: Overactive bladder",
       "url": "https://medlineplus.gov/overactivebladder.html"
+    },
+    "mlp-cerebellar-disorders": {
+      "title": "MedlinePlus: Cerebellar disorders",
+      "url": "https://medlineplus.gov/cerebellardisorders.html"
+    },
+    "niams-sports-injuries": {
+      "title": "NIAMS: Sports injuries",
+      "url": "https://www.niams.nih.gov/health-topics/sports-injuries"
+    },
+    "mlp-eye-movement-disorders": {
+      "title": "MedlinePlus: Eye movement disorders",
+      "url": "https://medlineplus.gov/eyemovementdisorders.html"
+    },
+    "nei-amblyopia": {
+      "title": "NEI: Amblyopia (lazy eye)",
+      "url": "https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/amblyopia-lazy-eye"
+    },
+    "mlp-throat-disorders": {
+      "title": "MedlinePlus: Throat disorders",
+      "url": "https://medlineplus.gov/throatdisorders.html"
+    },
+    "mlp-hiccups-topic": {
+      "title": "MedlinePlus: Hiccups",
+      "url": "https://medlineplus.gov/hiccups.html"
+    },
+    "mlp-collapsed-lung-topic": {
+      "title": "MedlinePlus: Collapsed lung",
+      "url": "https://medlineplus.gov/collapsedlung.html"
+    },
+    "nhlbi-pleural-disorders": {
+      "title": "NHLBI: Pleurisy, pleural effusion and pneumothorax",
+      "url": "https://www.nhlbi.nih.gov/health/pleural-disorders"
+    },
+    "nhlbi-pleural-causes": {
+      "title": "NHLBI: Pleural disorders - causes and risk factors",
+      "url": "https://www.nhlbi.nih.gov/health/pleural-disorders/causes"
+    },
+    "mlp-sciatica-topic": {
+      "title": "MedlinePlus: Sciatica",
+      "url": "https://medlineplus.gov/sciatica.html"
+    },
+    "mlp-dislocations": {
+      "title": "MedlinePlus: Dislocations",
+      "url": "https://medlineplus.gov/dislocations.html"
+    },
+    "mlp-tendinitis": {
+      "title": "MedlinePlus: Tendinitis",
+      "url": "https://medlineplus.gov/tendinitis.html"
+    },
+    "mlp-esophagus-disorders": {
+      "title": "MedlinePlus: Esophagus disorders",
+      "url": "https://medlineplus.gov/esophagusdisorders.html"
+    },
+    "mlp-cirrhosis": {
+      "title": "MedlinePlus: Cirrhosis",
+      "url": "https://medlineplus.gov/cirrhosis.html"
+    },
+    "niddk-cirrhosis-symptoms": {
+      "title": "NIDDK: Symptoms and causes of cirrhosis",
+      "url": "https://www.niddk.nih.gov/health-information/liver-disease/cirrhosis/symptoms-causes"
+    },
+    "nhlbi-aortic-aneurysm-symptoms": {
+      "title": "NHLBI: Aortic aneurysm - symptoms",
+      "url": "https://www.nhlbi.nih.gov/health/aortic-aneurysm/symptoms"
+    },
+    "mlp-intestinal-obstruction-topic": {
+      "title": "MedlinePlus: Intestinal obstruction",
+      "url": "https://medlineplus.gov/intestinalobstruction.html"
+    },
+    "niddk-adhesions": {
+      "title": "NIDDK: Abdominal adhesions",
+      "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/abdominal-adhesions"
+    },
+    "ninds-tbi": {
+      "title": "NINDS: Traumatic brain injury (TBI)",
+      "url": "https://www.ninds.nih.gov/health-information/disorders/traumatic-brain-injury-tbi"
+    },
+    "mlp-head-injuries": {
+      "title": "MedlinePlus: Head injuries",
+      "url": "https://medlineplus.gov/headinjuries.html"
+    },
+    "mlp-tailbone-disorders": {
+      "title": "MedlinePlus: Tailbone disorders",
+      "url": "https://medlineplus.gov/tailbonedisorders.html"
+    },
+    "mlp-syringomyelia-topic": {
+      "title": "MedlinePlus: Syringomyelia",
+      "url": "https://medlineplus.gov/syringomyelia.html"
+    },
+    "ninds-syringomyelia": {
+      "title": "NINDS: Syringomyelia",
+      "url": "https://www.ninds.nih.gov/health-information/disorders/syringomyelia"
+    },
+    "mlp-muscle-cramps-topic": {
+      "title": "MedlinePlus: Muscle cramps",
+      "url": "https://medlineplus.gov/musclecramps.html"
+    },
+    "ninds-dystonia": {
+      "title": "NINDS: Dystonia",
+      "url": "https://www.ninds.nih.gov/health-information/disorders/dystonia"
+    },
+    "mlp-dystonia": {
+      "title": "MedlinePlus: Dystonia",
+      "url": "https://medlineplus.gov/dystonia.html"
+    },
+    "mlp-thoracic-outlet-topic": {
+      "title": "MedlinePlus: Thoracic outlet syndrome",
+      "url": "https://medlineplus.gov/thoracicoutletsyndrome.html"
+    },
+    "nidcr-bruxism": {
+      "title": "NIDCR: Bruxism",
+      "url": "https://www.nidcr.nih.gov/health-info/bruxism"
+    },
+    "mlp-hernia": {
+      "title": "MedlinePlus: Hernia",
+      "url": "https://medlineplus.gov/hernia.html"
+    },
+    "mlp-shingles-topic": {
+      "title": "MedlinePlus: Shingles",
+      "url": "https://medlineplus.gov/shingles.html"
+    },
+    "ninds-narcolepsy": {
+      "title": "NINDS: Narcolepsy",
+      "url": "https://www.ninds.nih.gov/health-information/disorders/narcolepsy"
+    },
+    "mlp-optic-nerve-disorders": {
+      "title": "MedlinePlus: Optic nerve disorders",
+      "url": "https://medlineplus.gov/opticnervedisorders.html"
+    },
+    "nei-corneal-conditions": {
+      "title": "NEI: Corneal conditions",
+      "url": "https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/corneal-conditions"
+    },
+    "nhlbi-chd-types": {
+      "title": "NHLBI: Types of congenital heart defects",
+      "url": "https://www.nhlbi.nih.gov/health/congenital-heart-defects/types"
+    },
+    "nhlbi-myocarditis": {
+      "title": "NHLBI: Myocarditis",
+      "url": "https://www.nhlbi.nih.gov/health/heart-inflammation/myocarditis"
+    },
+    "nhlbi-heart-inflammation-causes": {
+      "title": "NHLBI: Heart inflammation - causes and risk factors",
+      "url": "https://www.nhlbi.nih.gov/health/heart-inflammation/causes"
+    },
+    "nhlbi-heart-inflammation-symptoms": {
+      "title": "NHLBI: Heart inflammation - symptoms",
+      "url": "https://www.nhlbi.nih.gov/health/heart-inflammation/symptoms"
+    },
+    "niddk-renal-artery-stenosis": {
+      "title": "NIDDK: Renal artery stenosis",
+      "url": "https://www.niddk.nih.gov/health-information/kidney-disease/renal-artery-stenosis"
+    },
+    "mlp-sore-throat": {
+      "title": "MedlinePlus: Sore throat",
+      "url": "https://medlineplus.gov/sorethroat.html"
     }
   },
   "cards": {
@@ -2892,14 +2892,14 @@
     },
     "anatomy.cerebellum": {
       "overview": "The second largest part of the brain, below the occipital lobes of the cerebrum. The supplied cerebellum is split into several source parts.",
-      "function": "Processes input from other areas of the brain, the spinal cord and sensory receptors to time coordinated, smooth movements.",
+      "function": "Controls coordination and balance. Paired bundles of nerve fibers, the cerebellar peduncles, link it with the rest of the central nervous system.",
       "related": [
         "anatomy.brain",
         "anatomy.brainstem"
       ],
       "source_ids": [
-        "seer-cns",
-        "mlp-cerebellum"
+        "mlp-cerebellar-disorders",
+        "seer-cns"
       ],
       "review_status": "draft",
       "expert_review": "pending",
@@ -3924,7 +3924,6 @@
       ],
       "source_ids": [
         "mlp-knee",
-        "mlp-acl",
         "tm-knee"
       ],
       "review_status": "draft",
@@ -3978,7 +3977,8 @@
         "anatomy.knee-cartilage"
       ],
       "source_ids": [
-        "mlp-acl"
+        "tm-knee",
+        "niams-sports-injuries"
       ],
       "review_status": "draft",
       "expert_review": "pending",
@@ -4033,7 +4033,8 @@
         "anatomy.fibula"
       ],
       "source_ids": [
-        "mlp-acl"
+        "tm-knee",
+        "niams-sports-injuries"
       ],
       "review_status": "draft",
       "expert_review": "pending",
@@ -4121,13 +4122,14 @@
     },
     "anatomy.meniscus": {
       "overview": "A C-shaped piece of tough but flexible cartilage in the knee joint. Each knee has two.",
-      "function": "Cushions the bones of the knee like a shock absorber, helps distribute weight to the cartilage and helps stabilize the joint.",
+      "function": "Acts as a shock absorber in the knee and deepens the top surface of the shin bone, which makes the joint more stable.",
       "related": [
         "anatomy.knee",
         "anatomy.knee-cartilage"
       ],
       "source_ids": [
-        "mlp-meniscus"
+        "tm-knee",
+        "niams-sports-injuries"
       ],
       "review_status": "draft",
       "expert_review": "pending",
@@ -4168,7 +4170,6 @@
         "anatomy.meniscus"
       ],
       "source_ids": [
-        "mlp-acl",
         "mlp-knee",
         "tm-knee"
       ],
@@ -4210,7 +4211,8 @@
         "anatomy.knee"
       ],
       "source_ids": [
-        "mlp-acl"
+        "tm-knee",
+        "mlp-knee"
       ],
       "review_status": "draft",
       "expert_review": "pending",
@@ -4250,7 +4252,8 @@
         "anatomy.knee"
       ],
       "source_ids": [
-        "mlp-acl"
+        "tm-knee",
+        "mlp-knee"
       ],
       "review_status": "draft",
       "expert_review": "pending",
@@ -4291,7 +4294,7 @@
         "anatomy.fibula"
       ],
       "source_ids": [
-        "mlp-acl",
+        "mlp-knee",
         "tm-knee"
       ],
       "review_status": "draft",
@@ -8234,7 +8237,7 @@
       ],
       "source_ids": [
         "tm-extraocular",
-        "mlp-strabismus"
+        "mlp-eye-movement-disorders"
       ],
       "review_status": "draft",
       "expert_review": "pending",
@@ -12478,13 +12481,12 @@
     },
     "anatomy.vulva": {
       "overview": "The external female genital organs. The vulva includes the inner and outer lips of the vagina, the clitoris, the opening of the vagina and its glands, the opening of the urethra, and the mons pubis, the rounded area in front of the pubic bones.",
-      "function": "Surrounds the openings of the vagina and the urethra. The Bartholin glands lie on each side of the vaginal opening.",
+      "function": "Surrounds the openings of the vagina and the urethra.",
       "related": [
         "anatomy.vagina"
       ],
       "source_ids": [
-        "nci-def-vulva",
-        "mlp-bartholin"
+        "nci-def-vulva"
       ],
       "review_status": "draft",
       "expert_review": "pending",
@@ -15987,7 +15989,7 @@
     "condition.stroke": {
       "title": "Stroke",
       "summary": "Blood flow to part of the brain is lost, so brain cells cannot get the oxygen and nutrients they need and start to die within minutes. Most strokes are ischemic, caused by a clot blocking a blood vessel in the brain; hemorrhagic strokes are caused by a vessel that breaks and bleeds into the brain. A stroke needs emergency help right away.",
-      "location": "The brain is divided into the cerebrum, diencephalon, brain stem and cerebellum. A stroke affecting the cerebellum may cause dizziness, nausea and problems with balance and coordination.",
+      "location": "The brain is divided into the cerebrum, diencephalon, brain stem and cerebellum. The cerebellum controls coordination and balance.",
       "focus_id": "anatomy.brain",
       "related_anatomy": [
         "anatomy.brain"
@@ -16000,8 +16002,8 @@
       "geometry_mode": "reference_location_only",
       "source_ids": [
         "mlp-stroke",
-        "mlp-cerebellum",
-        "seer-cns"
+        "seer-cns",
+        "mlp-cerebellar-disorders"
       ],
       "review_status": "draft",
       "expert_review": "pending",
@@ -16033,7 +16035,7 @@
     },
     "condition.parkinsons": {
       "title": "Parkinson's disease",
-      "summary": "A movement disorder in which the brain cells that make the chemical dopamine slowly die. Without enough dopamine, movement becomes hard to control; symptoms include trembling, stiffness, slowness and poor balance, often starting on one side of the body.",
+      "summary": "A movement disorder that happens when nerve cells in the brain don't produce enough of the chemical dopamine. Symptoms begin gradually, often on one side of the body, and include trembling, stiffness, slowness of movement and poor balance and coordination.",
       "location": "The brain is divided into the cerebrum, diencephalon, brain stem and cerebellum.",
       "focus_id": "anatomy.brain",
       "related_anatomy": [
@@ -16047,7 +16049,6 @@
       "geometry_mode": "reference_location_only",
       "source_ids": [
         "mlp-parkinsons",
-        "mlp-parkinson-disease",
         "seer-cns",
         "ninds-parkinsons"
       ],
@@ -16176,7 +16177,7 @@
     },
     "condition.acl-injury": {
       "title": "Anterior cruciate ligament (ACL) injury",
-      "summary": "Over-stretching or tearing, partial or complete, of the ACL in the knee. It can happen from a hard hit to the side of the knee, over-extending the knee, or quickly stopping and changing direction while running, landing from a jump or turning. It often occurs with other injuries, such as tears of the MCL and the menisci.",
+      "summary": "A tear of the ACL when the knee is overextended or twisted. ACL injuries are especially common in athletes and often happen when the person changes direction suddenly or lands from a jump.",
       "location": "The ACL is in the middle of the knee, connecting the thigh bone and shin bone.",
       "focus_id": "anatomy.acl",
       "related_anatomy": [
@@ -16189,7 +16190,7 @@
       ],
       "geometry_mode": "reference_location_only",
       "source_ids": [
-        "mlp-acl",
+        "niams-sports-injuries",
         "mlp-knee"
       ],
       "review_status": "draft",
@@ -16199,7 +16200,7 @@
     },
     "condition.meniscus-tear": {
       "title": "Meniscus tear",
-      "summary": "A tear in the shock-absorbing cartilage of the knee. It can happen when the knee is twisted or over-flexed, and the meniscus becomes more brittle and easier to tear with age.",
+      "summary": "A tear in a meniscus, the cartilage that acts as a shock absorber in the knee. An awkward twist or pivot can cause it, and menisci are often torn along with a sprain or complete tear of the knee ligaments.",
       "location": "Each knee has two C-shaped menisci cushioning the bones of the joint.",
       "focus_id": "anatomy.meniscus",
       "related_anatomy": [
@@ -16212,7 +16213,8 @@
       ],
       "geometry_mode": "reference_location_only",
       "source_ids": [
-        "mlp-meniscus"
+        "niams-sports-injuries",
+        "tm-knee"
       ],
       "review_status": "draft",
       "expert_review": "pending",
@@ -17187,7 +17189,7 @@
     },
     "condition.strabismus": {
       "title": "Strabismus (crossed eyes)",
-      "summary": "The six muscles around each eye normally work as a team so both eyes focus on the same object. In strabismus they do not, so one eye turns in a different direction. In children, untreated strabismus can lead to amblyopia (lazy eye).",
+      "summary": "Several muscles normally move both eyes together to focus on an object. In strabismus the two eyes don't line up in the same direction, giving crossed eyes or walleye: one eye might drift in, out, up or down. In children, strabismus can cause amblyopia (lazy eye).",
       "location": "The six muscles that move each eye lie in the orbit around the eyeball.",
       "focus_id": "anatomy.extraocular-muscles",
       "related_anatomy": [
@@ -17200,7 +17202,8 @@
       ],
       "geometry_mode": "reference_location_only",
       "source_ids": [
-        "mlp-strabismus",
+        "mlp-eye-movement-disorders",
+        "nei-amblyopia",
         "tm-extraocular"
       ],
       "review_status": "draft",
@@ -17280,7 +17283,7 @@
     },
     "condition.laryngitis": {
       "title": "Laryngitis",
-      "summary": "Swelling and irritation of the voice box, usually caused by a virus, that causes hoarseness. Allergies, bacterial infection, GERD, injury, irritants and overuse of the voice can also cause it.",
+      "summary": "Swelling of the voice box (larynx), which can cause a hoarse voice or loss of voice. Hoarseness can also come from overusing the voice, infections and stomach acid moving up into the throat.",
       "location": "The larynx sits at the top of the airway to the lungs and contains the vocal cords.",
       "focus_id": "anatomy.larynx",
       "related_anatomy": [
@@ -17293,7 +17296,8 @@
       ],
       "geometry_mode": "reference_location_only",
       "source_ids": [
-        "mlp-laryngitis",
+        "mlp-throat-disorders",
+        "mlp-voice-disorders",
         "seer-larynx"
       ],
       "review_status": "draft",
@@ -17668,7 +17672,7 @@
     },
     "condition.hiccups": {
       "title": "Hiccups",
-      "summary": "An unintentional movement (spasm) of the diaphragm, the muscle at the base of the lungs. Hiccups often start for no apparent reason.",
+      "summary": "An involuntary movement of the diaphragm, the main breathing muscle at the base of the lungs, followed by a quick closing of the vocal cords that makes the \"hic\" sound. Hiccups can start for no obvious reason or when something irritates the diaphragm, such as eating too quickly, and usually stop after a few minutes.",
       "location": "The diaphragm separates the chest from the abdomen.",
       "focus_id": "anatomy.diaphragm",
       "related_anatomy": [
@@ -17679,7 +17683,7 @@
       ],
       "geometry_mode": "reference_location_only",
       "source_ids": [
-        "mlp-hiccups",
+        "mlp-hiccups-topic",
         "nci-def-diaphragm"
       ],
       "review_status": "draft",
@@ -18628,7 +18632,7 @@
     },
     "condition.collapsed-lung": {
       "title": "Collapsed lung (pneumothorax)",
-      "summary": "Air escapes from the lung and fills the space between the lung and the chest wall, pressing on the lung so it cannot expand fully. Causes include chest injuries and air blisters on the lung that break open; tall, thin people, smokers and people with lung diseases are more at risk. Sharp chest pain made worse by breathing in and shortness of breath are common symptoms.",
+      "summary": "Air enters the pleural space between the lung and the chest wall; a total collapse is called pneumothorax. Chest injuries and lung diseases can cause it, and spontaneous pneumothorax is more likely in smokers and in men who are taller than average. A large collapse can cause shortness of breath and a rapid heart rate, and chest pain is common.",
       "location": "Each lung sits inside the chest cavity, against the inside of the chest wall.",
       "focus_id": "anatomy.lungs",
       "related_anatomy": [
@@ -18641,7 +18645,9 @@
       ],
       "geometry_mode": "reference_location_only",
       "source_ids": [
-        "mlp-collapsed-lung"
+        "mlp-collapsed-lung-topic",
+        "nhlbi-pleural-disorders",
+        "nhlbi-pleural-causes"
       ],
       "review_status": "draft",
       "expert_review": "pending",
@@ -18894,7 +18900,7 @@
     },
     "condition.sciatica": {
       "title": "Sciatica",
-      "summary": "Pain, weakness, numbness or tingling in the leg caused by pressure on or injury to the sciatic nerve, which starts in the lower back and runs down the back of each leg. It is a symptom rather than a condition by itself; common causes include a herniated disk and spinal stenosis. The pain is usually on one side.",
+      "summary": "Pain, weakness, numbness or tingling from a problem with the sciatic nerve, the largest nerve in the body. It can start in the lower back and extend down the leg to the calf, foot or toes, usually on one side. Causes include a ruptured disk and spinal stenosis; in many cases no cause is found.",
       "location": "The sciatic nerve starts in the lower back, near the lumbar vertebrae.",
       "focus_id": "anatomy.lumbar-vertebrae",
       "related_anatomy": [
@@ -18907,7 +18913,7 @@
       ],
       "geometry_mode": "reference_location_only",
       "source_ids": [
-        "mlp-sciatica"
+        "mlp-sciatica-topic"
       ],
       "review_status": "draft",
       "expert_review": "pending",
@@ -18939,7 +18945,7 @@
     },
     "condition.patellar-dislocation": {
       "title": "Kneecap (patellar) dislocation",
-      "summary": "The kneecap moves fully out of the groove it glides in as the knee bends and straightens; sliding partway out is called a subluxation. Most dislocations are toward the outside of the knee, caused by a hit to the knee or a sudden twisting movement, and they are more common in contact sports. It can happen more than once.",
+      "summary": "A large impact to the knee forces the kneecap out of its groove in the thigh bone and out of alignment. Dislocations are often caused by a fall or a blow, sometimes in contact sports, and once a kneecap has dislocated it is more likely to dislocate again.",
       "location": "The kneecap sits within the quadriceps tendon, in a groove at the front of the lower end of the thigh bone.",
       "focus_id": "anatomy.patella",
       "related_anatomy": [
@@ -18952,7 +18958,8 @@
       ],
       "geometry_mode": "reference_location_only",
       "source_ids": [
-        "mlp-kneecap-dislocation",
+        "niams-sports-injuries",
+        "mlp-dislocations",
         "tm-patella"
       ],
       "review_status": "draft",
@@ -19228,7 +19235,7 @@
     },
     "condition.achalasia": {
       "title": "Achalasia",
-      "summary": "A rare condition that makes it harder for the esophagus to move food into the stomach: the muscular ring where they meet does not relax as it should. It is caused by damage to the nerves of the esophagus. Symptoms include difficulty swallowing liquids and solids, backflow of food and weight loss.",
+      "summary": "The muscle at the lower end of the esophagus, where it meets the stomach, doesn't relax as it should. Esophagus problems like this can cause trouble swallowing, food or liquid coming back up and weight loss, and achalasia raises the risk of esophageal cancer.",
       "location": "The lower esophageal sphincter is the muscular ring where the esophagus and stomach meet.",
       "focus_id": "anatomy.esophagus",
       "related_anatomy": [
@@ -19241,7 +19248,7 @@
       ],
       "geometry_mode": "reference_location_only",
       "source_ids": [
-        "mlp-achalasia"
+        "mlp-esophagus-disorders"
       ],
       "review_status": "draft",
       "expert_review": "pending",
@@ -19250,7 +19257,7 @@
     },
     "condition.esophageal-varices": {
       "title": "Esophageal varices",
-      "summary": "Enlarged veins in the esophagus that may tear and bleed. Scarring of the liver (cirrhosis) is the most common cause: it cuts down blood flow through the liver. Bleeding can cause vomiting of blood and black, tarry stools; some people have no symptoms.",
+      "summary": "Enlarged veins in the esophagus that can burst and bleed suddenly. They are a complication of cirrhosis, scarring of the liver, which can raise the blood pressure in the vein entering the liver.",
       "location": "The varices are veins in the esophagus; the liver scarring that most often causes them is in the liver.",
       "focus_id": "anatomy.esophagus",
       "related_anatomy": [
@@ -19263,7 +19270,8 @@
       ],
       "geometry_mode": "reference_location_only",
       "source_ids": [
-        "mlp-esophageal-varices"
+        "mlp-cirrhosis",
+        "niddk-cirrhosis-symptoms"
       ],
       "review_status": "draft",
       "expert_review": "pending",
@@ -19272,8 +19280,8 @@
     },
     "condition.aortic-dissection": {
       "title": "Aortic dissection",
-      "summary": "A tear in the wall of the aorta lets blood flow between the layers of the vessel wall. It can lead to rupture of the aorta or decreased blood flow to organs, and usually causes severe chest pain described as sharp, stabbing, tearing or ripping. It most often occurs in men over age 60; risks include aging, atherosclerosis and high blood pressure.",
-      "location": "The aorta leaves the left ventricle and carries oxygen-rich blood to the body. Dissection very often occurs in its chest part.",
+      "summary": "A tear in the wall of the aorta, the main artery from the heart. An aortic aneurysm that grows large can tear the artery wall (dissection) or burst, and both can be life-threatening. Sudden, severe pain in the chest, back or stomach area needs emergency help.",
+      "location": "The aorta leaves the left ventricle and carries oxygen-rich blood to the body.",
       "focus_id": "anatomy.aorta",
       "related_anatomy": [
         "anatomy.aorta"
@@ -19283,7 +19291,8 @@
       ],
       "geometry_mode": "reference_location_only",
       "source_ids": [
-        "mlp-aortic-dissection",
+        "nhlbi-aortic-aneurysm",
+        "nhlbi-aortic-aneurysm-symptoms",
         "heart-flow"
       ],
       "review_status": "draft",
@@ -19381,7 +19390,7 @@
     },
     "condition.intestinal-obstruction": {
       "title": "Intestinal obstruction",
-      "summary": "A partial or complete blockage of the bowel. It can be mechanical, for example from scar tissue (adhesions) that forms after surgery, or caused by ileus, in which the bowel does not work correctly. Symptoms include abdominal swelling, being unable to pass gas, and nausea and vomiting.",
+      "summary": "Food or stool cannot move through the intestines because of a partial or complete blockage. The most common causes are adhesions, which most often form after abdominal surgery, hernias, cancers and certain medicines; symptoms include severe abdominal pain, vomiting, swelling of the abdomen and being unable to pass gas. A complete blockage is a medical emergency.",
       "location": "The bowel includes the small intestine and the large intestine.",
       "focus_id": "anatomy.small-intestine",
       "related_anatomy": [
@@ -19394,7 +19403,8 @@
       ],
       "geometry_mode": "reference_location_only",
       "source_ids": [
-        "mlp-intestinal-obstruction",
+        "mlp-intestinal-obstruction-topic",
+        "niddk-adhesions",
         "niddk-digestive"
       ],
       "review_status": "draft",
@@ -19616,7 +19626,7 @@
     },
     "condition.tennis-elbow": {
       "title": "Tennis elbow (lateral epicondylitis)",
-      "summary": "Pain on the outside of the elbow where forearm muscle tendons attach to the upper arm bone. Repeated forceful arm use causes small tears that fail to heal; the pain can spread to the forearm and back of the hand, and grip can weaken.",
+      "summary": "Tendons in the elbow develop small tears, wear down and become inflamed, causing pain on the outside of the elbow. It comes from tennis or other racket sports and from repetitive forearm use, so painters, plumbers and carpenters are also at higher risk.",
       "location": "The humerus is the upper arm bone; the forearm muscles' tendons attach to it on the outside of the elbow.",
       "focus_id": "anatomy.humerus",
       "related_anatomy": [
@@ -19627,7 +19637,7 @@
       ],
       "geometry_mode": "reference_location_only",
       "source_ids": [
-        "mlp-tennis-elbow",
+        "niams-sports-injuries",
         "seer-appendicular"
       ],
       "review_status": "draft",
@@ -19658,7 +19668,7 @@
     },
     "condition.skull-fracture": {
       "title": "Skull fracture",
-      "summary": "A break in the cranial bones, from head trauma such as falls, accidents, assault or sports. It may come with a concussion or other brain injury, and signs include bleeding or clear fluid from the ears or nose, bruising behind the ears or under the eyes, headache and confusion.",
+      "summary": "A break or crack in one or more bones of the skull from blunt force trauma, which can damage the membranes, blood vessels and brain beneath it. Common causes of head injuries are falls, motor vehicle accidents, violence and sports, and helmets can help prevent skull fractures.",
       "location": "The cranial bones of the skull surround and protect the brain.",
       "focus_id": "anatomy.skull",
       "related_anatomy": [
@@ -19669,7 +19679,8 @@
       ],
       "geometry_mode": "reference_location_only",
       "source_ids": [
-        "mlp-skull-fracture",
+        "ninds-tbi",
+        "mlp-head-injuries",
         "nci-def-skull"
       ],
       "review_status": "draft",
@@ -19700,7 +19711,7 @@
     },
     "condition.tailbone-trauma": {
       "title": "Tailbone trauma",
-      "summary": "An injury to the tailbone, most often from falling backward onto a hard surface. Actual fractures are uncommon; usually the bone is bruised or ligaments are pulled, causing pain when sitting.",
+      "summary": "An injury to the tailbone, most often from a backward fall onto a hard surface, such as slipping on ice. The tailbone rarely breaks; most injuries cause bruises or pulled ligaments, with pain in the tailbone area and when sitting.",
       "location": "The tailbone (coccyx) is the small bone at the lower tip of the spine, below the sacrum.",
       "focus_id": "anatomy.coccyx",
       "related_anatomy": [
@@ -19711,7 +19722,7 @@
       ],
       "geometry_mode": "reference_location_only",
       "source_ids": [
-        "mlp-tailbone-trauma",
+        "mlp-tailbone-disorders",
         "nci-def-coccyx"
       ],
       "review_status": "draft",
@@ -19721,7 +19732,7 @@
     },
     "condition.shin-splints": {
       "title": "Shin splints (medial tibial stress syndrome)",
-      "summary": "Pain along the shin bone at the front of the lower leg, from small tears where the lower leg muscles attach to the tibia. It typically follows intense athletic activity and can resolve with rest, stretching and a changed exercise routine.",
+      "summary": "Pain from inflammation where muscles attach along the inside length of the shin bone (tibia), the large bone in the front of the lower leg. The pain is usually on the inner side of the lower leg, and it is seen mainly in runners, particularly those just starting a running program.",
       "location": "The tibia is the shin bone of the lower leg.",
       "focus_id": "anatomy.tibia",
       "related_anatomy": [
@@ -19732,8 +19743,7 @@
       ],
       "geometry_mode": "reference_location_only",
       "source_ids": [
-        "mlp-shin-splints",
-        "mlp-acl"
+        "niams-sports-injuries"
       ],
       "review_status": "draft",
       "expert_review": "pending",
@@ -19742,7 +19752,7 @@
     },
     "condition.ankle-sprain": {
       "title": "Ankle sprain",
-      "summary": "The ligaments of the ankle, which attach bones to one another, are stretched or torn. Severe sprains cause strong pain, a lot of swelling and difficulty walking, and bruising may appear after several days.",
+      "summary": "The ankle ligaments are stretched or torn when the ankle rolls, twists or turns awkwardly, for example when landing from a jump, walking on an uneven surface or landing on someone else's foot. Sprains cause pain, swelling, bruising and trouble moving the joint, and sports with a lot of pivoting raise the risk.",
       "location": "The fibula is the thinner bone on the outer side of the lower leg; its lower end forms the bony bump on the outside of the ankle.",
       "focus_id": "anatomy.fibula",
       "related_anatomy": [
@@ -19753,7 +19763,8 @@
       ],
       "geometry_mode": "reference_location_only",
       "source_ids": [
-        "mlp-ankle-sprain",
+        "niams-sports-injuries",
+        "mlp-sprains-strains",
         "tm-fibula"
       ],
       "review_status": "draft",
@@ -19910,7 +19921,7 @@
     },
     "condition.spondylolisthesis": {
       "title": "Spondylolisthesis",
-      "summary": "A vertebra slips forward out of position on the bone below it. In children it usually occurs between the fifth lumbar vertebra and the sacrum; in adults wear of cartilage and bone is the most common cause. It may cause lower back pain, tight hamstrings and pain in the thighs and buttocks.",
+      "summary": "A vertebra in the spine slips out of place or gradually moves out of alignment. It is one of the structural problems of the spine that can cause back pain.",
       "location": "The lumbar vertebrae are the large vertebrae of the lower back, above the sacrum.",
       "focus_id": "anatomy.lumbar-vertebrae",
       "related_anatomy": [
@@ -19921,7 +19932,7 @@
       ],
       "geometry_mode": "reference_location_only",
       "source_ids": [
-        "mlp-spondylolisthesis",
+        "niams-back-pain",
         "tm-vertebral-column"
       ],
       "review_status": "draft",
@@ -19931,7 +19942,7 @@
     },
     "condition.syringomyelia": {
       "title": "Syringomyelia",
-      "summary": "A fluid-filled, cyst-like cavity (syrinx) forms in the spinal cord, usually starting near the neck, and slowly damages it. Causes include Chiari malformation, spinal cord injury and tumors; symptoms include arm and neck pain, hand muscle wasting and numbness over the shoulders and upper trunk.",
+      "summary": "A fluid-filled cyst (syrinx) forms in the spinal cord and gets bigger and longer over time, destroying part of the cord. Most cases are linked to a Chiari malformation, often with the syrinx in the neck region; spinal cord injuries, tumors and inflammation can also cause it. Symptoms include pain and weakness in the back, shoulders, arms or legs and loss of feeling for hot and cold, especially in the hands.",
       "location": "The spinal cord runs from the base of the skull down the back inside the vertebral column.",
       "focus_id": "anatomy.spinal-cord",
       "related_anatomy": [
@@ -19942,7 +19953,8 @@
       ],
       "geometry_mode": "reference_location_only",
       "source_ids": [
-        "mlp-syringomyelia",
+        "mlp-syringomyelia-topic",
+        "ninds-syringomyelia",
         "nci-def-spinal-cord"
       ],
       "review_status": "draft",
@@ -19952,7 +19964,7 @@
     },
     "condition.pcl-injury": {
       "title": "Posterior cruciate ligament (PCL) injury",
-      "summary": "A stretch or tear of the PCL, the strongest knee ligament, often from a hard blow to the front of the knee or a fall on a bent knee. It can cause swelling, stiffness, pain and a feeling that the knee gives way, and often occurs with other ligament or meniscus damage.",
+      "summary": "A tear of the PCL, which keeps the shin bone from sliding backward under the thigh bone. It is most often damaged in a 'dashboard injury': with the knee bent, a large force pushes the shin bone backward, as when the knee hits the dashboard in a car accident.",
       "location": "The PCL is inside the knee joint and connects the bones of the upper and lower leg; it works opposite to the ACL.",
       "focus_id": "anatomy.pcl",
       "related_anatomy": [
@@ -19963,8 +19975,8 @@
       ],
       "geometry_mode": "reference_location_only",
       "source_ids": [
-        "mlp-pcl-injury",
-        "mlp-acl"
+        "tm-knee",
+        "niams-sports-injuries"
       ],
       "review_status": "draft",
       "expert_review": "pending",
@@ -19973,7 +19985,7 @@
     },
     "condition.anterior-knee-pain": {
       "title": "Anterior knee pain (runner's or jumper's knee)",
-      "summary": "Dull, aching pain behind, below or on the sides of the kneecap, often from overuse in running, jumping, skiing or soccer, alignment problems or weak thigh muscles. It is often worse with deep knee bends, stairs and running downhill.",
+      "summary": "Pain or tenderness close to or under the kneecap at the front of the knee. Runner's knee is common in runners and also affects hikers and cyclists; jumper's knee is a form of tendinitis named after the sport that raises its risk.",
       "location": "The patellar tendon attaches the kneecap to the shin bone, below the quadriceps tendon.",
       "focus_id": "anatomy.patellar-ligament",
       "related_anatomy": [
@@ -19984,7 +19996,8 @@
       ],
       "geometry_mode": "reference_location_only",
       "source_ids": [
-        "mlp-anterior-knee-pain",
+        "niams-sports-injuries",
+        "mlp-tendinitis",
         "tm-knee"
       ],
       "review_status": "draft",
@@ -19994,7 +20007,7 @@
     },
     "condition.achilles-tendinitis": {
       "title": "Achilles tendinitis",
-      "summary": "The Achilles tendon, which connects the calf muscles to the heel, becomes swollen and painful, mostly from overuse. It causes heel pain and pain along the tendon with walking or running, and morning stiffness.",
+      "summary": "The Achilles tendon, the largest tendon in the body, connects the calf muscle to the back of the heel. Tendinitis there is usually a chronic overuse injury, with pain and stiffness at the back of the heel, especially in the morning; serious cases can lead to a tear.",
       "location": "The gastrocnemius and soleus calf muscles of each lower leg join the Achilles tendon, which attaches to the heel.",
       "focus_id": "anatomy.calf-muscles",
       "related_anatomy": [
@@ -20005,7 +20018,7 @@
       ],
       "geometry_mode": "reference_location_only",
       "source_ids": [
-        "mlp-achilles-tendinitis",
+        "niams-sports-injuries",
         "seer-lower-muscles"
       ],
       "review_status": "draft",
@@ -20015,7 +20028,7 @@
     },
     "condition.muscle-cramps": {
       "title": "Muscle cramps",
-      "summary": "A muscle tightens on its own and does not relax, and may feel hard or bulging. The calf, hamstrings and quadriceps are the most common sites; causes include overuse, dehydration and low sodium, potassium or calcium.",
+      "summary": "Sudden, involuntary contractions or spasms of a muscle, very common and often after exercise. They happen most often in the thighs, feet, hands, arms and abdomen; straining or overusing a muscle is the most common cause, along with dehydration and low magnesium, potassium or calcium.",
       "location": "The quadriceps femoris group forms the front of each thigh.",
       "focus_id": "anatomy.quadriceps",
       "related_anatomy": [
@@ -20026,7 +20039,7 @@
       ],
       "geometry_mode": "reference_location_only",
       "source_ids": [
-        "mlp-muscle-cramps",
+        "mlp-muscle-cramps-topic",
         "seer-lower-muscles"
       ],
       "review_status": "draft",
@@ -20035,8 +20048,8 @@
       "not_depicted": "Muscle contraction is not depicted."
     },
     "condition.torticollis": {
-      "title": "Torticollis (wry neck)",
-      "summary": "The neck muscles cause the head to tilt, turn or rotate to one side, with limited head movement, neck pain and stiff or swollen neck muscles. Causes include genetic changes and problems of the nervous system, upper spine or muscles; some cases are present from birth.",
+      "title": "Cervical dystonia (spasmodic torticollis)",
+      "summary": "The most common focal dystonia: involuntary contractions of the neck muscles turn or pull the head in a specific direction, and they can be painful. It can start at any age, but most people first have it in midlife.",
       "location": "The neck's muscles attach to the cervical vertebrae, the upper spine.",
       "focus_id": "anatomy.cervical-vertebrae",
       "related_anatomy": [
@@ -20047,7 +20060,8 @@
       ],
       "geometry_mode": "reference_location_only",
       "source_ids": [
-        "mlp-torticollis",
+        "ninds-dystonia",
+        "mlp-dystonia",
         "tm-vertebral-column"
       ],
       "review_status": "draft",
@@ -20057,7 +20071,7 @@
     },
     "condition.thoracic-outlet-syndrome": {
       "title": "Thoracic outlet syndrome",
-      "summary": "A rare condition in which nerves and major blood vessels are compressed in the thoracic outlet, the narrow space between the ribcage and the collarbone. Causes include an extra rib and past injury; symptoms include neck and shoulder pain, tingling in the ring and little fingers, and a cold or bluish arm.",
+      "summary": "Nerves or blood vessels just below the neck are compressed, between the muscles of the neck and shoulder or between the first rib and collarbone. It causes pain in the shoulder, arm and neck and burning, tingling and numbness along the arm, hand and fingers; a compressed vein can make the hand cold, pale or bluish. Causes include injury, anatomical defects and repetitive arm movements.",
       "location": "The collarbones lie at the base of the front of the neck, above the first ribs; the thoracic outlet is the space between them and the ribcage.",
       "focus_id": "anatomy.clavicles",
       "related_anatomy": [
@@ -20070,7 +20084,7 @@
       ],
       "geometry_mode": "reference_location_only",
       "source_ids": [
-        "mlp-thoracic-outlet",
+        "mlp-thoracic-outlet-topic",
         "nci-def-clavicle",
         "seer-axial"
       ],
@@ -20081,7 +20095,7 @@
     },
     "condition.bruxism": {
       "title": "Bruxism (teeth grinding)",
-      "summary": "Grinding the teeth back and forth, during the day or at night. It puts pressure on the jaw muscles and joint and can cause a sore jaw, headache, tooth wear and jaw joint problems; daily stress may be a trigger.",
+      "summary": "Grinding, clenching or gnashing the teeth, while awake or asleep. Severe bruxism can damage teeth and cause jaw pain or tiredness and headache, and stress and other psychosocial factors are linked to it.",
       "location": "The chewing muscles (masseter, temporalis and pterygoids) all connect to the mandible.",
       "focus_id": "anatomy.muscles-of-mastication",
       "related_anatomy": [
@@ -20092,7 +20106,7 @@
       ],
       "geometry_mode": "reference_location_only",
       "source_ids": [
-        "mlp-bruxism",
+        "nidcr-bruxism",
         "seer-muscles-head-neck"
       ],
       "review_status": "draft",
@@ -20102,7 +20116,7 @@
     },
     "condition.umbilical-hernia": {
       "title": "Umbilical hernia",
-      "summary": "Internal organs or the abdominal lining push through a weak spot in the muscles around the belly button, where the umbilical cord opening did not fully close. It is common in infants and shows as a soft, usually painless swelling that bulges when straining.",
+      "summary": "Part of an internal organ or tissue bulges through a weak area of muscle around the belly button. Hernias are common in men, women and children, and treatment is usually surgery to repair the opening in the muscle wall.",
       "location": "The rectus abdominis runs down each side of the front of the abdominal wall, either side of the midline.",
       "focus_id": "anatomy.rectus-abdominis",
       "related_anatomy": [
@@ -20113,7 +20127,7 @@
       ],
       "geometry_mode": "reference_location_only",
       "source_ids": [
-        "mlp-umbilical-hernia",
+        "mlp-hernia",
         "tma-abdominal-wall"
       ],
       "review_status": "draft",
@@ -20186,7 +20200,7 @@
     },
     "condition.subdural-hematoma": {
       "title": "Subdural hematoma",
-      "summary": "Blood collects between the surface of the brain and its outer covering, the dura, when tiny veins there stretch and tear, most often after a severe head injury. Blood thinners and older age raise the risk; symptoms include headache, confusion, drowsiness and weakness.",
+      "summary": "Bleeding between the dura and the arachnoid mater, the outer and middle membranes around the brain, from a burst blood vessel. The blood presses on the outside of the brain; subdural hematomas are very common in older adults after a fall.",
       "location": "The dura mater is the tough outer layer of the meninges that covers the brain and spinal cord; in these models it is supplied only with the nerves of each eye.",
       "focus_id": "anatomy.brain",
       "related_anatomy": [
@@ -20199,7 +20213,7 @@
       ],
       "geometry_mode": "reference_location_only",
       "source_ids": [
-        "mlp-subdural-hematoma",
+        "ninds-tbi",
         "nci-def-dura-mater"
       ],
       "review_status": "draft",
@@ -20273,7 +20287,7 @@
     },
     "condition.shingles": {
       "title": "Shingles",
-      "summary": "A painful, blistering rash caused by the chickenpox virus (varicella-zoster), which stays dormant in nerves and reactivates. The rash usually covers a narrow band from the spine around to the chest or abdomen on one side, and pain or tingling often comes first; age over 60 raises the risk.",
+      "summary": "A painful rash caused by the varicella-zoster virus, the chickenpox virus, which stays in the body afterward and can become active again. Burning or shooting pain and tingling usually come first, on one side of the body or face, and the blistering rash is usually a single stripe around the left or right side of the body. It is most common in people over age 50.",
       "location": "The skin covers the entire outside of the body and contains nerve endings.",
       "focus_id": "anatomy.skin",
       "related_anatomy": [
@@ -20284,7 +20298,7 @@
       ],
       "geometry_mode": "reference_location_only",
       "source_ids": [
-        "mlp-shingles",
+        "mlp-shingles-topic",
         "seer-skin"
       ],
       "review_status": "draft",
@@ -20378,7 +20392,7 @@
     },
     "condition.narcolepsy": {
       "title": "Narcolepsy",
-      "summary": "A nervous system problem that causes extreme daytime sleepiness and sudden attacks of sleep, sometimes with sudden muscle weakness triggered by strong emotion (cataplexy). Many people have low levels of hypocretin (orexin), a brain chemical that helps keep you awake.",
+      "summary": "Excessive daytime sleepiness that doesn't improve even after enough sleep at night, sometimes with cataplexy, sudden muscle weakness triggered by strong emotions. Nearly all people with type 1 narcolepsy have extremely low levels of hypocretin (orexin), a brain chemical that helps you stay awake.",
       "location": "The brain is divided into the cerebrum, diencephalon, brain stem and cerebellum.",
       "focus_id": "anatomy.brain",
       "related_anatomy": [
@@ -20389,7 +20403,7 @@
       ],
       "geometry_mode": "reference_location_only",
       "source_ids": [
-        "mlp-narcolepsy",
+        "ninds-narcolepsy",
         "seer-cns"
       ],
       "review_status": "draft",
@@ -20485,7 +20499,7 @@
     },
     "condition.optic-neuritis": {
       "title": "Optic neuritis",
-      "summary": "Swelling or inflammation of the optic nerve, which carries visual information from the eye to the brain. It can cause sudden vision loss in one eye over hours, loss of color vision and pain when moving the eye; it is linked with multiple sclerosis, autoimmune diseases and infections.",
+      "summary": "Inflammation of the optic nerve, which connects the back of each eye to the brain. Causes include infections and immune-related illnesses such as multiple sclerosis, and sometimes the cause is unknown; damage to an optic nerve can cause vision loss.",
       "location": "Each optic nerve leaves the back of an eye.",
       "focus_id": "anatomy.optic-nerves",
       "related_anatomy": [
@@ -20496,7 +20510,7 @@
       ],
       "geometry_mode": "reference_location_only",
       "source_ids": [
-        "mlp-optic-neuritis",
+        "mlp-optic-nerve-disorders",
         "nei-how-eyes-work"
       ],
       "review_status": "draft",
@@ -20568,8 +20582,8 @@
       "not_depicted": "The bleeding is not depicted."
     },
     "condition.corneal-ulcer": {
-      "title": "Corneal ulcers and infections (keratitis)",
-      "summary": "An open sore in the outer layer of the cornea, most often caused by bacteria, viruses, fungi or a parasite. Contact lens wear, especially overnight, is a risk factor; it causes a painful, watery, red eye, light sensitivity, blurred vision and sometimes a white patch on the cornea.",
+      "title": "Keratitis (inflammation of the cornea)",
+      "summary": "Inflammation, with redness and swelling, of the cornea. Infections related to contact lenses are the most common cause, and keratitis from an ocular herpes infection can scar the cornea and cause vision loss.",
       "location": "The cornea is the clear, dome-shaped front layer of the eye.",
       "focus_id": "anatomy.cornea",
       "related_anatomy": [
@@ -20580,7 +20594,7 @@
       ],
       "geometry_mode": "reference_location_only",
       "source_ids": [
-        "mlp-corneal-ulcer",
+        "nei-corneal-conditions",
         "nei-how-eyes-work"
       ],
       "review_status": "draft",
@@ -20611,7 +20625,7 @@
     },
     "condition.tricuspid-regurgitation": {
       "title": "Tricuspid regurgitation",
-      "summary": "The tricuspid valve does not close tightly, so blood flows back into the right atrium when the right ventricle contracts. The most common cause is an enlarged right ventricle, often from pulmonary hypertension; severe cases cause heart-failure symptoms such as swelling and fatigue.",
+      "summary": "The tricuspid valve, between the right atrium and right ventricle, doesn't seal tightly, so blood leaks backward and the heart cannot work efficiently. Regurgitation can be present at birth or develop over time.",
       "location": "The tricuspid valve lies between the right atrium and right ventricle.",
       "focus_id": "anatomy.heart.valve.tricuspid",
       "related_anatomy": [
@@ -20622,7 +20636,7 @@
       ],
       "geometry_mode": "reference_location_only",
       "source_ids": [
-        "mlp-tricuspid-regurgitation",
+        "valve-disease-types",
         "heart-flow"
       ],
       "review_status": "draft",
@@ -20632,7 +20646,7 @@
     },
     "condition.pulmonic-stenosis": {
       "title": "Pulmonary valve stenosis",
-      "summary": "The pulmonary valve is narrowed, so blood flows less easily from the heart to the lungs. It is most often present at birth; mild cases may only cause a heart murmur, while severe cases can cause fainting, chest pain and shortness of breath.",
+      "summary": "A heart valve disease in which the pulmonary valve, between the right ventricle and the pulmonary artery, is too narrow or stiff. It affects how well blood moves from the heart into the pulmonary artery, which connects the heart to the lungs; many children with it do not need treatment.",
       "location": "The pulmonary valve lies between the right ventricle and the pulmonary artery.",
       "focus_id": "anatomy.heart.valve.pulmonary",
       "related_anatomy": [
@@ -20643,7 +20657,8 @@
       ],
       "geometry_mode": "reference_location_only",
       "source_ids": [
-        "mlp-pulmonic-stenosis",
+        "nhlbi-chd-types",
+        "valve-disease-types",
         "heart-flow"
       ],
       "review_status": "draft",
@@ -20674,7 +20689,7 @@
     },
     "condition.myocarditis": {
       "title": "Myocarditis",
-      "summary": "Inflammation of the heart muscle, most often from a viral infection, and sometimes from bacteria, certain medicines, toxins, radiation or autoimmune disease. Symptoms can mimic the flu and include chest pain, fatigue, shortness of breath and a fast heart rate; some people have none.",
+      "summary": "Inflammation of the heart muscle. Viruses are the most common cause; bacteria, parasites, autoimmune diseases and some medicines can also cause it. Symptoms include chest pain and fatigue and may feel like the flu, some people have none, and it can lead to heart failure or rhythm problems.",
       "location": "The heart's four chambers are surrounded by muscle and other heart tissue, in the center of the chest.",
       "focus_id": "anatomy.heart",
       "related_anatomy": [
@@ -20685,7 +20700,9 @@
       ],
       "geometry_mode": "reference_location_only",
       "source_ids": [
-        "mlp-myocarditis",
+        "nhlbi-myocarditis",
+        "nhlbi-heart-inflammation-causes",
+        "nhlbi-heart-inflammation-symptoms",
         "heart-anatomy"
       ],
       "review_status": "draft",
@@ -20695,7 +20712,7 @@
     },
     "condition.renal-artery-stenosis": {
       "title": "Renal artery stenosis (renovascular hypertension)",
-      "summary": "Narrowing or blockage of the arteries that supply the kidneys, most often from atherosclerosis and sometimes from fibromuscular dysplasia. It can cause high blood pressure that starts young or is hard to control, and kidney problems.",
+      "summary": "Narrowing of one or both renal arteries, which carry blood to the kidneys from the aorta. About 90 percent of cases are caused by atherosclerosis and most others by fibromuscular dysplasia. It often has no symptoms until it is severe; its signs are high blood pressure (renovascular hypertension), decreased kidney function or both.",
       "location": "The renal arteries branch from the abdominal aorta, and each enters a kidney at its hilum.",
       "focus_id": "anatomy.renal-arteries",
       "related_anatomy": [
@@ -20706,7 +20723,7 @@
       ],
       "geometry_mode": "reference_location_only",
       "source_ids": [
-        "mlp-renovascular-hypertension",
+        "niddk-renal-artery-stenosis",
         "seer-pathways"
       ],
       "review_status": "draft",
@@ -21174,7 +21191,7 @@
     },
     "condition.pharyngitis": {
       "title": "Pharyngitis (sore throat)",
-      "summary": "Pain or discomfort from swelling at the back of the throat (pharynx), between the tonsils and the voice box. Most cases are caused by colds, flu or other viruses, some by strep bacteria; swallowing is often painful and fever and swollen neck glands can occur.",
+      "summary": "Pain in the throat (pharynx), the tube that carries food to the esophagus and air to the windpipe and voice box. The cause is usually a viral infection such as a cold or the flu; other causes include allergies, mononucleosis, smoking, strep throat and tonsillitis.",
       "location": "The pharynx is the hollow, muscular tube in the neck from behind the nose to the larynx and esophagus.",
       "focus_id": "anatomy.pharynx-muscles",
       "related_anatomy": [
@@ -21185,7 +21202,8 @@
       ],
       "geometry_mode": "reference_location_only",
       "source_ids": [
-        "mlp-pharyngitis",
+        "mlp-sore-throat",
+        "mlp-throat-disorders",
         "nci-def-pharynx"
       ],
       "review_status": "draft",
@@ -21641,7 +21659,7 @@
   "assistant_checks": {
     "actor": "assistant",
     "kind": "preliminary_source_cross_check",
-    "checked_on": "2026-11-29",
+    "checked_on": "2026-11-30",
     "scope": "Preliminary comparison of the short explanations, route order and condition associations with the linked sources. This is not human reviewer evidence and does not establish anatomical mesh accuracy.",
     "source_ids": [
       "cdc-mumps",
@@ -21651,47 +21669,35 @@
       "heart-anatomy",
       "heart-flow",
       "lungs",
-      "mlp-achalasia",
-      "mlp-acl",
       "mlp-adenoids",
       "mlp-als",
       "mlp-alzheimers",
-      "mlp-aortic-dissection",
       "mlp-bartholin",
       "mlp-brain",
       "mlp-breast-diseases",
       "mlp-carotid",
       "mlp-carpal-tunnel",
-      "mlp-cerebellum",
-      "mlp-collapsed-lung",
       "mlp-dvt",
       "mlp-ear-infections",
       "mlp-ectopic-pregnancy",
       "mlp-epilepsy",
-      "mlp-esophageal-varices",
       "mlp-eyelid-disorders",
       "mlp-hearing",
       "mlp-herniated-disk",
       "mlp-hiatal-hernia",
-      "mlp-hiccups",
       "mlp-hip",
       "mlp-huntingtons",
       "mlp-hydrocele",
       "mlp-hydrocephalus",
-      "mlp-intestinal-obstruction",
       "mlp-keratoconus",
       "mlp-knee",
-      "mlp-kneecap-dislocation",
-      "mlp-laryngitis",
       "mlp-male-infertility",
       "mlp-meningitis",
-      "mlp-meniscus",
       "mlp-migraine",
       "mlp-ms",
       "mlp-mumps",
       "mlp-osgood-schlatter",
       "mlp-ovarian-cysts",
-      "mlp-parkinson-disease",
       "mlp-parkinsons",
       "mlp-pelvic-support",
       "mlp-pituitary-tumors",
@@ -21699,12 +21705,10 @@
       "mlp-retinal-artery-occlusion",
       "mlp-rotator-cuff",
       "mlp-salivary",
-      "mlp-sciatica",
       "mlp-sinusitis",
       "mlp-spinal-cord-injury",
       "mlp-spleen-diseases",
       "mlp-sprains-strains",
-      "mlp-strabismus",
       "mlp-stroke",
       "mlp-tbi",
       "mlp-testicular-torsion",
@@ -21989,13 +21993,8 @@
       "mlp-rib-fracture",
       "mlp-broken-collarbone",
       "mlp-colles-fracture",
-      "mlp-tennis-elbow",
       "mlp-frozen-shoulder",
-      "mlp-skull-fracture",
       "mlp-craniosynostosis",
-      "mlp-tailbone-trauma",
-      "mlp-shin-splints",
-      "mlp-ankle-sprain",
       "mlp-nose-fracture",
       "mlp-osteomyelitis",
       "niams-paget",
@@ -22003,44 +22002,25 @@
       "nci-bone-cancer",
       "mlp-cervical-spondylosis",
       "mlp-kyphosis",
-      "mlp-spondylolisthesis",
-      "mlp-syringomyelia",
-      "mlp-pcl-injury",
-      "mlp-anterior-knee-pain",
-      "mlp-achilles-tendinitis",
-      "mlp-muscle-cramps",
-      "mlp-torticollis",
-      "mlp-thoracic-outlet",
-      "mlp-bruxism",
-      "mlp-umbilical-hernia",
       "mlp-diastasis-recti",
       "mlp-muscular-dystrophy",
       "mlp-myositis",
-      "mlp-subdural-hematoma",
       "mlp-hypothalamic-dysfunction",
       "mlp-myasthenia-gravis",
       "nci-thymoma",
-      "mlp-shingles",
       "niddk-acromegaly",
       "mlp-cerebral-palsy",
       "mlp-brain-aneurysm",
       "mlp-encephalitis",
-      "mlp-narcolepsy",
       "nei-dry-eye",
       "nei-retinitis-pigmentosa",
       "nei-color-blindness",
       "nei-macular-hole",
-      "mlp-optic-neuritis",
       "mlp-scleritis",
       "mlp-pterygium",
       "mlp-subconjunctival-hemorrhage",
-      "mlp-corneal-ulcer",
       "mlp-endocarditis",
-      "mlp-tricuspid-regurgitation",
-      "mlp-pulmonic-stenosis",
       "mlp-coarctation",
-      "mlp-myocarditis",
-      "mlp-renovascular-hypertension",
       "mlp-budd-chiari",
       "mlp-mesenteric-ischemia",
       "mlp-svc-obstruction",
@@ -22064,7 +22044,6 @@
       "mlp-pheochromocytoma",
       "mlp-peritonsillar-abscess",
       "mlp-cleft-lip-palate",
-      "mlp-pharyngitis",
       "mlp-cellulitis",
       "niams-alopecia-areata",
       "nci-oropharyngeal",
@@ -22085,7 +22064,46 @@
       "nhlbi-aplastic-anemia",
       "nci-mds",
       "mlp-mono",
-      "mlp-overactive-bladder"
+      "mlp-overactive-bladder",
+      "mlp-cerebellar-disorders",
+      "niams-sports-injuries",
+      "mlp-eye-movement-disorders",
+      "nei-amblyopia",
+      "mlp-throat-disorders",
+      "mlp-hiccups-topic",
+      "mlp-collapsed-lung-topic",
+      "nhlbi-pleural-disorders",
+      "nhlbi-pleural-causes",
+      "mlp-sciatica-topic",
+      "mlp-dislocations",
+      "mlp-tendinitis",
+      "mlp-esophagus-disorders",
+      "mlp-cirrhosis",
+      "niddk-cirrhosis-symptoms",
+      "nhlbi-aortic-aneurysm-symptoms",
+      "mlp-intestinal-obstruction-topic",
+      "niddk-adhesions",
+      "ninds-tbi",
+      "mlp-head-injuries",
+      "mlp-tailbone-disorders",
+      "mlp-syringomyelia-topic",
+      "ninds-syringomyelia",
+      "mlp-muscle-cramps-topic",
+      "ninds-dystonia",
+      "mlp-dystonia",
+      "mlp-thoracic-outlet-topic",
+      "nidcr-bruxism",
+      "mlp-hernia",
+      "mlp-shingles-topic",
+      "ninds-narcolepsy",
+      "mlp-optic-nerve-disorders",
+      "nei-corneal-conditions",
+      "nhlbi-chd-types",
+      "nhlbi-myocarditis",
+      "nhlbi-heart-inflammation-causes",
+      "nhlbi-heart-inflammation-symptoms",
+      "niddk-renal-artery-stenosis",
+      "mlp-sore-throat"
     ]
   },
   "human_source_review": "pending"
