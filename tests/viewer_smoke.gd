@@ -61,6 +61,15 @@ func run() -> void:
 			model.select("anatomy.heart")
 		var selected_mesh_index := int(model.structures["anatomy.heart"].mesh_nodes[0])
 		check(model.materials[selected_mesh_index][0].emission_enabled, "Selected group meshes must visibly highlight despite JSON numeric types")
+		var rendered := model.meshes[selected_mesh_index].get_surface_override_material(0) as StandardMaterial3D
+		check(rendered.emission_enabled and rendered != model.materials[selected_mesh_index][0], "The selected part draws with a shared highlighted material")
+		var distinct := {}
+		var surfaces := 0
+		for index in model.meshes:
+			for surface in model.meshes[index].mesh.get_surface_count():
+				distinct[model.meshes[index].get_surface_override_material(surface)] = true
+				surfaces += 1
+		check(distinct.size() * 4 < surfaces, "Parts that look the same share rendered materials")
 		model.checkpoint()
 		model.offset_selection(Vector3(0.12, 0.03, 0.0))
 		check(model.bounds_for("anatomy.heart").get_center().is_equal_approx(original.get_center() + Vector3(0.12, 0.03, 0.0)), "Multi-mesh heart must move as one selection")

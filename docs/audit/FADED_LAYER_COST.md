@@ -82,5 +82,6 @@ quarters and the side show the heart unobstructed.
   run with every sample focused, the complete body's chest orbit averages 53.1–53.5 FPS,
   against 39.3–41.5 FPS before.
 - The complete body's whole-body orbit (51–53 FPS) has no faded layers. Its frame time
-  is dominated by about 2,280 draw calls, and this change does not address it.
+  is dominated by about 2,280 draw calls, and this change does not address it. A later
+  [shared-material change](SHARED_MATERIALS.md) does.
 - The visual comparison is numerical and by eye, not a review.

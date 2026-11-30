@@ -18,6 +18,10 @@ var baseline: Dictionary = {}
 var baseline_world: Dictionary = {}
 var states: Dictionary = {}
 var materials: Dictionary = {}
+# Rendered materials, one per distinct appearance. Thousands of parts share a few dozen
+# appearances; giving each part its own material made the renderer rebind material state
+# for every draw, which dominated the complete body's frame time on the CPU.
+var shared_materials: Dictionary = {}
 var tissues: Dictionary = {} # Mesh index -> illustrative tissue class; display only.
 var reveal_selection := true
 var reveal_cache_id := "<unset>"
@@ -418,6 +422,7 @@ func clear_body() -> void:
 	baseline_world.clear()
 	states.clear()
 	materials.clear()
+	shared_materials.clear()
 	tissues.clear()
 	reveal_cache_id = "<unset>"
 	reveal_cache.clear()
@@ -557,9 +562,22 @@ func refresh_appearance() -> void:
 				material.rim_enabled = true
 				material.rim = 0.65
 				material.rim_tint = 0.15
-			mesh.set_surface_override_material(surface, material)
+			mesh.set_surface_override_material(surface, shared_material(material))
 		refresh_original_ghost(index)
 	appearance_changed.emit()
+
+
+## The rendered material for a part's configured appearance. Parts that look the same
+## draw with the same material; a cached material is never changed after it is made.
+func shared_material(material: StandardMaterial3D) -> StandardMaterial3D:
+	var key := [material.albedo_color, material.albedo_texture, material.vertex_color_use_as_albedo,
+		material.roughness, material.metallic, material.metallic_specular, material.rim_enabled,
+		material.rim, material.rim_tint, material.transparency, material.shading_mode,
+		material.emission_enabled, material.emission, material.cull_mode, material.normal_enabled,
+		material.normal_texture]
+	if not shared_materials.has(key):
+		shared_materials[key] = material.duplicate()
+	return shared_materials[key]
 
 
 func refresh_original_ghost(index: int) -> void:
