@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "revision": "body-study-18-draft",
+  "revision": "body-study-19-draft",
   "review_status": "draft",
   "expert_review": "pending",
   "scope": "Private draft explanations covering the chest, abdomen, pelvis, brain, eyes, knees and skin, including selected vessels, kidney interior, intestines, airways, bone tissue, the lymphatic system, deep brain nuclei and the vertebral regions. General anatomy is separate from completeness and accuracy of the supplied source meshes. No source illustrations or video are reused.",
@@ -1700,6 +1700,78 @@
     "nci-oropharyngeal": {
       "title": "NCI: Oropharyngeal cancer treatment (PDQ), patient version",
       "url": "https://www.cancer.gov/types/head-and-neck/patient/adult/oropharyngeal-treatment-pdq"
+    },
+    "mlp-concussion": {
+      "title": "MedlinePlus: Concussion",
+      "url": "https://medlineplus.gov/concussion.html"
+    },
+    "mlp-colonic-polyps": {
+      "title": "MedlinePlus: Colonic polyps",
+      "url": "https://medlineplus.gov/colonicpolyps.html"
+    },
+    "mlp-eosinophilic-esophagitis": {
+      "title": "MedlinePlus: Eosinophilic esophagitis",
+      "url": "https://medlineplus.gov/eosinophilicesophagitis.html"
+    },
+    "mlp-period-pain": {
+      "title": "MedlinePlus: Period pain",
+      "url": "https://medlineplus.gov/periodpain.html"
+    },
+    "mlp-poi": {
+      "title": "MedlinePlus: Primary ovarian insufficiency",
+      "url": "https://medlineplus.gov/primaryovarianinsufficiency.html"
+    },
+    "mlp-hives": {
+      "title": "MedlinePlus: Hives",
+      "url": "https://medlineplus.gov/hives.html"
+    },
+    "mlp-warts": {
+      "title": "MedlinePlus: Warts",
+      "url": "https://medlineplus.gov/warts.html"
+    },
+    "mlp-burns": {
+      "title": "MedlinePlus: Burns",
+      "url": "https://medlineplus.gov/burns.html"
+    },
+    "mlp-pressure-sores": {
+      "title": "MedlinePlus: Pressure sores",
+      "url": "https://medlineplus.gov/pressuresores.html"
+    },
+    "mlp-impetigo": {
+      "title": "MedlinePlus: Impetigo",
+      "url": "https://medlineplus.gov/impetigo.html"
+    },
+    "mlp-tinnitus": {
+      "title": "MedlinePlus: Tinnitus",
+      "url": "https://medlineplus.gov/tinnitus.html"
+    },
+    "mlp-menieres": {
+      "title": "MedlinePlus: Meniere's disease",
+      "url": "https://medlineplus.gov/menieresdisease.html"
+    },
+    "niddk-medullary-sponge-kidney": {
+      "title": "NIDDK: Medullary sponge kidney",
+      "url": "https://www.niddk.nih.gov/health-information/kidney-disease/children/medullary-sponge-kidney"
+    },
+    "nci-myeloma": {
+      "title": "NCI: Plasma cell neoplasms (including multiple myeloma) treatment (PDQ), patient version",
+      "url": "https://www.cancer.gov/types/myeloma/patient/myeloma-treatment-pdq"
+    },
+    "nhlbi-aplastic-anemia": {
+      "title": "NHLBI: Aplastic anemia",
+      "url": "https://www.nhlbi.nih.gov/health/anemia/aplastic-anemia"
+    },
+    "nci-mds": {
+      "title": "NCI: Myelodysplastic syndromes treatment (PDQ), patient version",
+      "url": "https://www.cancer.gov/types/myeloproliferative/patient/myelodysplastic-treatment-pdq"
+    },
+    "mlp-mono": {
+      "title": "MedlinePlus: Infectious mononucleosis",
+      "url": "https://medlineplus.gov/infectiousmononucleosis.html"
+    },
+    "mlp-overactive-bladder": {
+      "title": "MedlinePlus: Overactive bladder",
+      "url": "https://medlineplus.gov/overactivebladder.html"
     }
   },
   "cards": {
@@ -21186,6 +21258,384 @@
       "expert_review": "pending",
       "human_source_review": "pending",
       "not_depicted": "Hair follicles and hair loss are not depicted."
+    },
+    "condition.concussion": {
+      "title": "Concussion",
+      "summary": "A type of brain injury with a short loss of normal brain function, when a hit to the head or body moves the head and brain rapidly back and forth. Sports injuries, falls and car accidents are common causes; symptoms include headache, dizziness, nausea, ringing in the ears and feeling dazed, sometimes starting days later.",
+      "location": "The brain is divided into the cerebrum, diencephalon, brain stem and cerebellum.",
+      "focus_id": "anatomy.brain",
+      "related_anatomy": [
+        "anatomy.brain"
+      ],
+      "display_on": [
+        "anatomy.brain"
+      ],
+      "geometry_mode": "reference_location_only",
+      "source_ids": [
+        "mlp-concussion",
+        "seer-cns"
+      ],
+      "review_status": "draft",
+      "expert_review": "pending",
+      "human_source_review": "pending",
+      "not_depicted": "Brain movement and injury are not depicted."
+    },
+    "condition.colon-polyps": {
+      "title": "Colon polyps",
+      "summary": "Growths on the inner lining of the colon or rectum. Most are benign but some are precancerous; risk rises from age 45 and with a family history. Most cause no symptoms and are found and removed during colonoscopy.",
+      "location": "The colon is the main part of the large intestine, which also includes the rectum and anal canal.",
+      "focus_id": "anatomy.colon",
+      "related_anatomy": [
+        "anatomy.colon"
+      ],
+      "display_on": [
+        "anatomy.colon"
+      ],
+      "geometry_mode": "reference_location_only",
+      "source_ids": [
+        "mlp-colonic-polyps",
+        "seer-intestine"
+      ],
+      "review_status": "draft",
+      "expert_review": "pending",
+      "human_source_review": "pending",
+      "not_depicted": "Polyps are not depicted."
+    },
+    "condition.eosinophilic-esophagitis": {
+      "title": "Eosinophilic esophagitis",
+      "summary": "A chronic disease in which white blood cells called eosinophils build up in the esophagus and inflame it, possibly from an allergic reaction to foods or environmental substances. Adults have trouble swallowing solid food, food getting stuck, and heartburn or reflux that medicine does not help.",
+      "location": "The esophagus is the muscular tube through which food passes from the throat to the stomach.",
+      "focus_id": "anatomy.esophagus",
+      "related_anatomy": [
+        "anatomy.esophagus"
+      ],
+      "display_on": [
+        "anatomy.esophagus"
+      ],
+      "geometry_mode": "reference_location_only",
+      "source_ids": [
+        "mlp-eosinophilic-esophagitis",
+        "nci-def-esophagus"
+      ],
+      "review_status": "draft",
+      "expert_review": "pending",
+      "human_source_review": "pending",
+      "not_depicted": "Inflammation of the esophagus is not depicted."
+    },
+    "condition.period-pain": {
+      "title": "Period pain (dysmenorrhea)",
+      "summary": "Painful periods, most often throbbing or cramping pain in the lower abdomen. Primary period pain usually comes from prostaglandins that make the uterine muscles tighten and relax; secondary period pain comes from conditions such as endometriosis or uterine fibroids and often worsens over time.",
+      "location": "The uterus is a muscular organ in the pelvis, about the size and shape of a pear before a first pregnancy.",
+      "focus_id": "anatomy.uterus",
+      "related_anatomy": [
+        "anatomy.uterus"
+      ],
+      "display_on": [
+        "anatomy.uterus"
+      ],
+      "geometry_mode": "reference_location_only",
+      "source_ids": [
+        "mlp-period-pain",
+        "seer-female-tract"
+      ],
+      "review_status": "draft",
+      "expert_review": "pending",
+      "human_source_review": "pending",
+      "not_depicted": "Uterine contractions are not depicted."
+    },
+    "condition.primary-ovarian-insufficiency": {
+      "title": "Primary ovarian insufficiency",
+      "summary": "The ovaries stop working normally before age 40, because their follicles run out early or do not work properly. Most causes are unknown; known ones include genetic disorders, autoimmune disease and cancer treatment. Irregular or missed periods usually come first, then symptoms such as hot flashes.",
+      "location": "The ovaries are two almond-sized organs, one on each side of the uterus in the side walls of the pelvic cavity.",
+      "focus_id": "anatomy.ovaries",
+      "related_anatomy": [
+        "anatomy.ovaries"
+      ],
+      "display_on": [
+        "anatomy.ovaries"
+      ],
+      "geometry_mode": "reference_location_only",
+      "source_ids": [
+        "mlp-poi",
+        "seer-ovaries"
+      ],
+      "review_status": "draft",
+      "expert_review": "pending",
+      "human_source_review": "pending",
+      "not_depicted": "Ovarian follicles are not depicted."
+    },
+    "condition.hives": {
+      "title": "Hives (urticaria)",
+      "summary": "Red, sometimes itchy bumps on the skin, usually from an allergic reaction to a drug or food, and sometimes from infections or stress. They usually go away on their own; rarely, swelling in the airways makes breathing hard and is an emergency.",
+      "location": "The skin covers the entire outside of the body.",
+      "focus_id": "anatomy.skin",
+      "related_anatomy": [
+        "anatomy.skin"
+      ],
+      "display_on": [
+        "anatomy.skin"
+      ],
+      "geometry_mode": "reference_location_only",
+      "source_ids": [
+        "mlp-hives",
+        "seer-skin"
+      ],
+      "review_status": "draft",
+      "expert_review": "pending",
+      "human_source_review": "pending",
+      "not_depicted": "The rash is not depicted."
+    },
+    "condition.warts": {
+      "title": "Warts",
+      "summary": "Skin growths caused by human papillomavirus (HPV), including common warts on the fingers, plantar warts on the soles of the feet and flat warts. In children they often go away on their own; in adults they tend to stay.",
+      "location": "The skin covers the entire outside of the body; its outer layer is the epidermis.",
+      "focus_id": "anatomy.skin",
+      "related_anatomy": [
+        "anatomy.skin"
+      ],
+      "display_on": [
+        "anatomy.skin"
+      ],
+      "geometry_mode": "reference_location_only",
+      "source_ids": [
+        "mlp-warts",
+        "seer-skin"
+      ],
+      "review_status": "draft",
+      "expert_review": "pending",
+      "human_source_review": "pending",
+      "not_depicted": "Warts are not depicted."
+    },
+    "condition.burns": {
+      "title": "Burns",
+      "summary": "Damage to tissue from heat, chemicals, electricity, sunlight or radiation. First-degree burns damage only the outer layer of skin, second-degree burns also the layer underneath, and third-degree burns the deepest layer and the tissues below; burns can blister, scar and become infected.",
+      "location": "The skin's outer layer, the epidermis, covers the dermis, which contains nerve endings, glands and hair follicles.",
+      "focus_id": "anatomy.skin",
+      "related_anatomy": [
+        "anatomy.skin"
+      ],
+      "display_on": [
+        "anatomy.skin"
+      ],
+      "geometry_mode": "reference_location_only",
+      "source_ids": [
+        "mlp-burns",
+        "seer-skin"
+      ],
+      "review_status": "draft",
+      "expert_review": "pending",
+      "human_source_review": "pending",
+      "not_depicted": "Burned skin is not depicted."
+    },
+    "condition.pressure-sores": {
+      "title": "Pressure sores (bedsores)",
+      "summary": "Areas of damaged skin from staying in one position too long, a risk for people who are bedridden or use a wheelchair. They commonly form where bones are close to the skin, such as the ankles, back, elbows, heels and hips, and can lead to serious infection.",
+      "location": "The skin covers the entire outside of the body.",
+      "focus_id": "anatomy.skin",
+      "related_anatomy": [
+        "anatomy.skin"
+      ],
+      "display_on": [
+        "anatomy.skin"
+      ],
+      "geometry_mode": "reference_location_only",
+      "source_ids": [
+        "mlp-pressure-sores",
+        "seer-skin"
+      ],
+      "review_status": "draft",
+      "expert_review": "pending",
+      "human_source_review": "pending",
+      "not_depicted": "Skin damage is not depicted."
+    },
+    "condition.impetigo": {
+      "title": "Impetigo",
+      "summary": "A bacterial skin infection, usually from staph and sometimes strep, most common in children aged two to six. Red, pimple-like sores, usually on the face, arms and legs, fill with pus, break open and form a thick crust; it spreads by contact.",
+      "location": "The skin covers the entire outside of the body.",
+      "focus_id": "anatomy.skin",
+      "related_anatomy": [
+        "anatomy.skin"
+      ],
+      "display_on": [
+        "anatomy.skin"
+      ],
+      "geometry_mode": "reference_location_only",
+      "source_ids": [
+        "mlp-impetigo",
+        "seer-skin"
+      ],
+      "review_status": "draft",
+      "expert_review": "pending",
+      "human_source_review": "pending",
+      "not_depicted": "The sores are not depicted."
+    },
+    "condition.tinnitus": {
+      "title": "Tinnitus",
+      "summary": "Ringing, roaring, clicking, hissing or buzzing in one or both ears. Causes include hearing loss with age, loud noise, ear and sinus infections, Meniere's disease and certain medicines; severe tinnitus can affect hearing, work and sleep.",
+      "location": "The ear is the organ of hearing; sound waves have to reach the inner ear, which connects to the brain through the auditory nerve.",
+      "focus_id": "anatomy.ear",
+      "related_anatomy": [
+        "anatomy.ear"
+      ],
+      "display_on": [
+        "anatomy.ear"
+      ],
+      "geometry_mode": "reference_location_only",
+      "source_ids": [
+        "mlp-tinnitus",
+        "mlp-hearing"
+      ],
+      "review_status": "draft",
+      "expert_review": "pending",
+      "human_source_review": "pending",
+      "not_depicted": "Sound perception and the inner ear are not depicted."
+    },
+    "condition.menieres-disease": {
+      "title": "Meniere's disease",
+      "summary": "A disorder of the inner ear that causes attacks of severe dizziness, roaring in the ears, hearing loss that comes and goes and a feeling of pressure, usually in one ear. Its cause is not known; it is linked to fluid in the inner ear's canals.",
+      "location": "The ear is the organ of hearing; sound waves have to reach the inner ear, which connects to the brain through the auditory nerve.",
+      "focus_id": "anatomy.ear",
+      "related_anatomy": [
+        "anatomy.ear"
+      ],
+      "display_on": [
+        "anatomy.ear"
+      ],
+      "geometry_mode": "reference_location_only",
+      "source_ids": [
+        "mlp-menieres",
+        "mlp-hearing"
+      ],
+      "review_status": "draft",
+      "expert_review": "pending",
+      "human_source_review": "pending",
+      "not_depicted": "The inner ear and its fluid are not depicted."
+    },
+    "condition.medullary-sponge-kidney": {
+      "title": "Medullary sponge kidney",
+      "summary": "A birth defect in which fluid-filled cysts form in the tubules of the kidney's medulla, its inner part, giving it a spongelike look, in one or both kidneys. Many people have no symptoms; the first sign, usually in the teens or 20s, is often a urinary tract infection or kidney stone.",
+      "location": "The renal medulla is a darker region surrounded by the renal cortex, made of a series of renal pyramids.",
+      "focus_id": "anatomy.renal-medulla",
+      "related_anatomy": [
+        "anatomy.renal-medulla"
+      ],
+      "display_on": [
+        "anatomy.renal-medulla"
+      ],
+      "geometry_mode": "reference_location_only",
+      "source_ids": [
+        "niddk-medullary-sponge-kidney",
+        "seer-kidney"
+      ],
+      "review_status": "draft",
+      "expert_review": "pending",
+      "human_source_review": "pending",
+      "not_depicted": "The cysts are not depicted."
+    },
+    "condition.multiple-myeloma": {
+      "title": "Multiple myeloma",
+      "summary": "A cancer in which abnormal plasma cells build up in the bone marrow and form tumors in many bones. They can crowd out healthy blood cells and weaken bone, causing bone pain, especially in the back or ribs, bones that break easily, infections and tiredness.",
+      "location": "Spongy bone has small, irregular cavities that contain red bone marrow; it is supplied here for the pubis, ilium and ischium of the pelvis.",
+      "focus_id": "anatomy.spongy-bone",
+      "related_anatomy": [
+        "anatomy.spongy-bone"
+      ],
+      "display_on": [
+        "anatomy.spongy-bone"
+      ],
+      "geometry_mode": "reference_location_only",
+      "source_ids": [
+        "nci-myeloma",
+        "seer-bone-tissue"
+      ],
+      "review_status": "draft",
+      "expert_review": "pending",
+      "human_source_review": "pending",
+      "not_depicted": "Bone marrow and tumors are not depicted."
+    },
+    "condition.aplastic-anemia": {
+      "title": "Aplastic anemia",
+      "summary": "A rare, serious condition in which the bone marrow, the sponge-like tissue inside bones, cannot make enough new blood cells, usually because the immune system attacks its stem cells. It causes tiredness, long-lasting infections and easy bruising or bleeding.",
+      "location": "Spongy bone has small, irregular cavities that contain red bone marrow; it is supplied here for the pubis, ilium and ischium of the pelvis.",
+      "focus_id": "anatomy.spongy-bone",
+      "related_anatomy": [
+        "anatomy.spongy-bone"
+      ],
+      "display_on": [
+        "anatomy.spongy-bone"
+      ],
+      "geometry_mode": "reference_location_only",
+      "source_ids": [
+        "nhlbi-aplastic-anemia",
+        "seer-bone-tissue"
+      ],
+      "review_status": "draft",
+      "expert_review": "pending",
+      "human_source_review": "pending",
+      "not_depicted": "Bone marrow and blood cells are not depicted."
+    },
+    "condition.myelodysplastic-syndromes": {
+      "title": "Myelodysplastic syndromes",
+      "summary": "A group of cancers in which immature blood cells in the bone marrow do not mature into healthy blood cells. Past chemotherapy or radiation and exposure to chemicals such as benzene and tobacco smoke are risk factors; there may be no early symptoms, then tiredness, shortness of breath and easy bruising.",
+      "location": "Spongy bone has small, irregular cavities that contain red bone marrow; it is supplied here for the pubis, ilium and ischium of the pelvis.",
+      "focus_id": "anatomy.spongy-bone",
+      "related_anatomy": [
+        "anatomy.spongy-bone"
+      ],
+      "display_on": [
+        "anatomy.spongy-bone"
+      ],
+      "geometry_mode": "reference_location_only",
+      "source_ids": [
+        "nci-mds",
+        "seer-bone-tissue"
+      ],
+      "review_status": "draft",
+      "expert_review": "pending",
+      "human_source_review": "pending",
+      "not_depicted": "Bone marrow and blood cells are not depicted."
+    },
+    "condition.mononucleosis": {
+      "title": "Infectious mononucleosis (mono)",
+      "summary": "A contagious viral disease, most often from the Epstein-Barr virus, common in teens and young adults and spread mainly through saliva. It causes extreme tiredness, fever, sore throat and swollen lymph glands, and can enlarge the spleen, which could rupture.",
+      "location": "The spleen is the largest lymphatic organ, in the upper left abdomen just beneath the diaphragm and behind the stomach.",
+      "focus_id": "anatomy.spleen",
+      "related_anatomy": [
+        "anatomy.spleen"
+      ],
+      "display_on": [
+        "anatomy.spleen"
+      ],
+      "geometry_mode": "reference_location_only",
+      "source_ids": [
+        "mlp-mono",
+        "seer-spleen"
+      ],
+      "review_status": "draft",
+      "expert_review": "pending",
+      "human_source_review": "pending",
+      "not_depicted": "The infection and spleen enlargement are not depicted."
+    },
+    "condition.overactive-bladder": {
+      "title": "Overactive bladder",
+      "summary": "The bladder squeezes urine out at the wrong time, causing frequent urination, a sudden strong need to urinate and sometimes leaking afterwards. The cause is often unknown.",
+      "location": "The bladder lies in the pelvic cavity, behind the pubic symphysis.",
+      "focus_id": "anatomy.bladder",
+      "related_anatomy": [
+        "anatomy.bladder"
+      ],
+      "display_on": [
+        "anatomy.bladder"
+      ],
+      "geometry_mode": "reference_location_only",
+      "source_ids": [
+        "mlp-overactive-bladder",
+        "seer-bladder"
+      ],
+      "review_status": "draft",
+      "expert_review": "pending",
+      "human_source_review": "pending",
+      "not_depicted": "Bladder muscle activity is not depicted."
     }
   },
   "assistant_checks": {
@@ -21617,7 +22067,25 @@
       "mlp-pharyngitis",
       "mlp-cellulitis",
       "niams-alopecia-areata",
-      "nci-oropharyngeal"
+      "nci-oropharyngeal",
+      "mlp-concussion",
+      "mlp-colonic-polyps",
+      "mlp-eosinophilic-esophagitis",
+      "mlp-period-pain",
+      "mlp-poi",
+      "mlp-hives",
+      "mlp-warts",
+      "mlp-burns",
+      "mlp-pressure-sores",
+      "mlp-impetigo",
+      "mlp-tinnitus",
+      "mlp-menieres",
+      "niddk-medullary-sponge-kidney",
+      "nci-myeloma",
+      "nhlbi-aplastic-anemia",
+      "nci-mds",
+      "mlp-mono",
+      "mlp-overactive-bladder"
     ]
   },
   "human_source_review": "pending"

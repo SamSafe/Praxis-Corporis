@@ -9,8 +9,8 @@ the brain, eyes and knees, for 63 cards and 25 conditions.
 [Revisions 3 and 4](#revisions-3-and-4-vessels-organ-interiors-airways-skin-and-bone)
 bring the totals to 112 cards and 54 conditions. Later revisions, from
 [revision 5](#revision-5-dictionary-terms-brain-fluid-spaces-and-more-cancers)
-to [revision 18](#revision-18-80-conditions-for-parts-that-had-none),
-bring them to 247 cards and 253 conditions.
+to [revision 19](#revision-19-18-conditions-from-health-topic-and-nih-pages),
+bring them to 247 cards and 271 conditions.
 
 **Everything here is a private draft.** Every record keeps `review_status: draft`
 with human source review and expert review pending, and the app labels it that
@@ -658,6 +658,33 @@ revision adds conditions there, plus a few common ones missing from organs.
   228 conditions, the male 216 and the complete male body 190. No card text, existing
   condition or catalogue ID changed. The review packet below still covers revision 17.
 
+## Revision 19: 18 conditions from health-topic and NIH pages
+
+Added 2026-11-29 as `body-study-19-draft`.
+
+- **New conditions (18):** concussion (brain), colon polyps, eosinophilic esophagitis,
+  period pain (uterus), primary ovarian insufficiency, hives, warts, burns, pressure
+  sores and impetigo (skin), tinnitus and Meniere's disease (ears), medullary sponge
+  kidney (renal medulla), multiple myeloma, aplastic anemia and myelodysplastic
+  syndromes (spongy bone, which holds the red bone marrow), infectious mononucleosis
+  (spleen) and overactive bladder. Every claim was read on its cited page that day
+  (preliminary assistant check, not human review).
+- **Sources.** This revision cites only MedlinePlus health-topic pages and NIH institute
+  pages. MedlinePlus Medical Encyclopedia pages (`medlineplus.gov/ency/`, licensed from
+  A.D.A.M.) carry a notice restricting automated extraction for AI use, so candidates
+  found only there were held back: knee collateral ligament injury, compartment
+  syndrome, vertebral compression fractures, hip bursitis, facial trauma,
+  tracheomalacia, anisocoria, costochondritis, renal vein thrombosis, renal papillary
+  necrosis, hydronephrosis, mesenteric venous thrombosis, transverse myelitis,
+  adenomyosis, chronic thyroiditis, nystagmus, nasal polyps and tooth abscess.
+  Earlier revisions, revision 18 included, cite 72 encyclopedia pages; whether to keep,
+  replace or remove those citations is open.
+- **Not found:** frontotemporal and Lewy body dementia (the NIA site refused automated
+  reads), subclavian steal syndrome and biceps tendon injuries (no dedicated page).
+- **Totals:** 247 cards, 271 conditions, one route, 442 sources. The female body offers
+  246 conditions, the male 232 and the complete male body 202. The review packet below
+  still covers revision 17.
+
 ## Deliberate limits
 
 - **Sources (revision 1).** Claims come only from NIH pages: NHLBI, NIDDK, NICHD and NCI SEER
@@ -674,7 +701,7 @@ revision adds conditions there, plus a few common ones missing from organs.
 - **Review packet.** The [content-review packet](CONTENT_REVIEW_PACKET.md) now
   covers build `853a6bb` (revision `body-study-17-draft`, all 247 cards and 173
   conditions, with each card's parts listed for the female, male and complete
-  bodies). Revision 18 (80 conditions) came after it.
+  bodies). Revisions 18 and 19 (98 conditions) came after it.
   - The study text and frozen JSON are the same as in the earlier `09970ee` packet.
     The packet was regenerated because the geometry of all three full bodies changed
     in the skin, normals and chest-wall corrections.
@@ -685,6 +712,27 @@ revision adds conditions there, plus a few common ones missing from organs.
     content or geometry change.
 
 ## Sources
+
+Revision 19 adds:
+
+- `mlp-concussion`: [MedlinePlus: Concussion](https://medlineplus.gov/concussion.html)
+- `mlp-colonic-polyps`: [MedlinePlus: Colonic polyps](https://medlineplus.gov/colonicpolyps.html)
+- `mlp-eosinophilic-esophagitis`: [MedlinePlus: Eosinophilic esophagitis](https://medlineplus.gov/eosinophilicesophagitis.html)
+- `mlp-period-pain`: [MedlinePlus: Period pain](https://medlineplus.gov/periodpain.html)
+- `mlp-poi`: [MedlinePlus: Primary ovarian insufficiency](https://medlineplus.gov/primaryovarianinsufficiency.html)
+- `mlp-hives`: [MedlinePlus: Hives](https://medlineplus.gov/hives.html)
+- `mlp-warts`: [MedlinePlus: Warts](https://medlineplus.gov/warts.html)
+- `mlp-burns`: [MedlinePlus: Burns](https://medlineplus.gov/burns.html)
+- `mlp-pressure-sores`: [MedlinePlus: Pressure sores](https://medlineplus.gov/pressuresores.html)
+- `mlp-impetigo`: [MedlinePlus: Impetigo](https://medlineplus.gov/impetigo.html)
+- `mlp-tinnitus`: [MedlinePlus: Tinnitus](https://medlineplus.gov/tinnitus.html)
+- `mlp-menieres`: [MedlinePlus: Meniere's disease](https://medlineplus.gov/menieresdisease.html)
+- `niddk-medullary-sponge-kidney`: [NIDDK: Medullary sponge kidney](https://www.niddk.nih.gov/health-information/kidney-disease/children/medullary-sponge-kidney)
+- `nci-myeloma`: [NCI: Plasma cell neoplasms (including multiple myeloma) treatment (PDQ), patient version](https://www.cancer.gov/types/myeloma/patient/myeloma-treatment-pdq)
+- `nhlbi-aplastic-anemia`: [NHLBI: Aplastic anemia](https://www.nhlbi.nih.gov/health/anemia/aplastic-anemia)
+- `nci-mds`: [NCI: Myelodysplastic syndromes treatment (PDQ), patient version](https://www.cancer.gov/types/myeloproliferative/patient/myelodysplastic-treatment-pdq)
+- `mlp-mono`: [MedlinePlus: Infectious mononucleosis](https://medlineplus.gov/infectiousmononucleosis.html)
+- `mlp-overactive-bladder`: [MedlinePlus: Overactive bladder](https://medlineplus.gov/overactivebladder.html)
 
 Revision 18 adds:
 
