@@ -685,8 +685,8 @@ Added 2026-11-29 as `body-study-19-draft`.
 - **Not found:** frontotemporal and Lewy body dementia (the NIA site refused automated
   reads), subclavian steal syndrome and biceps tendon injuries (no dedicated page).
 - **Totals:** 247 cards, 271 conditions, one route, 442 sources. The female body offers
-  246 conditions, the male 232 and the complete male body 202. The review packet below
-  covers this revision (build `57b1a1a`).
+  246 conditions, the male 232 and the complete male body 202. The `57b1a1a` review
+  packet covers this revision.
 
 ## Revision 20: encyclopedia citations replaced where possible
 
@@ -733,8 +733,8 @@ for them to be replaced where possible.
   reads that day. Whether to remove these conditions is the user's decision.
 - **Totals:** 247 cards, 271 conditions, one route, 442 sources, 33 of them
   encyclopedia pages. Which conditions each body offers is unchanged: the female body
-  offers 246, the male 232 and the complete male body 202. The review packet below still
-  covers revision 19.
+  offers 246, the male 232 and the complete male body 202. The review packet below
+  covers this revision (build `52e90bb`).
 
 ## Deliberate limits
 
@@ -750,12 +750,13 @@ for them to be replaced where possible.
   samples, so they have no cards. (An earlier version of this note also listed
   the brain; the samples do include it, and revision 2 adds brain cards.)
 - **Review packet.** The [content-review packet](CONTENT_REVIEW_PACKET.md) now
-  covers build `57b1a1a` (revision `body-study-19-draft`, all 247 cards and 271
+  covers build `52e90bb` (revision `body-study-20-draft`, all 247 cards and 271
   conditions, with each card's parts listed for the female, male and complete
-  bodies, and a 519-row results template). Revision 20 came after it and changed
-  the text and citations of 39 conditions and 11 cards.
-  - The earlier `853a6bb` packet (revision 17, 173 conditions) is kept in
-    `docs/reviews/`; its items are unchanged in this one.
+  bodies, and a 519-row results template).
+  - The earlier `57b1a1a` (revision 19) and `853a6bb` (revision 17, 173 conditions)
+    packets are kept in `docs/reviews/`. This packet differs from the `57b1a1a` one
+    in 39 conditions and 11 cards, the items revision 20 rewrote; the rest are
+    unchanged.
   - Regenerate the packet with `tools/build_review_packet.py` after any later
     content or geometry change.
 
