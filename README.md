@@ -12,6 +12,12 @@ Praxis Corporis is a desktop 3D anatomy explorer for medical students. Start wit
 - **Follow the heart to the lungs.** The guided chest study lets you separate the chambers, follow either lung branch, and return to your starting view. Study cards link to related structures and sources. Entries without a 3D model are marked in search.
 - **Build a study collection.** Save a camera angle and anatomy arrangement with a personal note. Search your saved views or export them to reopen on another machine.
 
+### A closer look
+
+| Inspect a bone | Revisit a saved view |
+| --- | --- |
+| ![Male BodyParts3D bone study in the Windows viewer](docs/prototype/windows-part-actions-native-bones-bodyparts-male-bones-study.png) | ![Saved-view library with personal study notes](docs/prototype/windows-study-notes-female.png) |
+
 ## Run it locally
 
 Packaged trial builds include the runtime and anatomy assets. If you have a Windows or macOS trial archive, follow the [desktop build guide](docs/NATIVE_BUILDS.md).
@@ -28,7 +34,7 @@ On Windows, use `python` if that is your Python command. The [prototype guide](d
 
 ## Project status and sources
 
-Praxis Corporis is a private educational prototype. Coverage varies by reference, and the anatomy and draft condition summaries await medical review. The condition summaries identify the relevant anatomy. Windows trial builds have been tested. Acceptance testing on Mac hardware remains open. See the [production readiness report](docs/PRODUCTION_READINESS.md).
+Praxis Corporis is an educational prototype in private desktop trials. Coverage varies by reference, and the anatomy and draft condition summaries await medical review. The condition summaries identify the relevant anatomy. Windows trial builds have been tested. Acceptance testing on Mac hardware remains open. See the [production readiness report](docs/PRODUCTION_READINESS.md).
 
 The models draw on the Human Reference Atlas, the Visible Human Project, and BodyParts3D. Each source retains its own terms, and the application code licence is undecided. See [asset credits and licences](ATTRIBUTIONS.md).
 

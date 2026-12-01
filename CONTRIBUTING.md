@@ -1,14 +1,14 @@
 # Contributing
 
-The present team is the user and assistant. Planning established the product
-direction; the user authorised the first private feasibility prototype on 2026-10-11.
+Changes to Praxis Corporis usually involve the Godot viewer, the anatomy catalogue,
+or the study material. Start with the [prototype guide](docs/PROTOTYPE.md) to run
+the viewer and the [asset credits](ATTRIBUTIONS.md) to trace a model to its source.
 
 ## Version control
 
 Keep progress in small local Git commits grouped by purpose. Inspect the diff,
 validate the changed artifacts, and stage explicit files. Commit documentation
 separately from later application changes. Preserve existing history and user edits.
-Repository initialization is already complete; reinitialization is unnecessary.
 Remote creation, pushing, public publication, and contacting others require their
 own user instruction rather than being implied by local version control.
 
