@@ -37,6 +37,11 @@ func run() -> void:
 		query(viewer, "heart")
 		check(str(viewer.model.body.label) in viewer.search_summary.text, "Results identify the active HRA reference")
 		check(viewer.search_results.get_item_metadata(0) == "anatomy.heart", "Exact label precedes related heart records")
+		query(viewer, "femur")
+		var femurs := [str(viewer.model.structures[viewer.search_results.get_item_metadata(0)].label), str(viewer.model.structures[viewer.search_results.get_item_metadata(1)].label)]
+		femurs.sort()
+		check(femurs == ["Left femur", "Right femur"], "Sided names rank ahead of labels that only mention the word: " + str(femurs))
+		query(viewer, "heart")
 		check(viewer.export_view_state() == before and viewer.model.undo_stack == undo and viewer.back_views == history,
 			"Filtering preserves camera, inspection edits and both histories")
 		query(viewer, "  uBeRoN 0002135  ")

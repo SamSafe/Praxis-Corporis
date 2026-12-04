@@ -52,6 +52,13 @@ var hash_worker: Thread
 var pending_resource_path := ""
 var staged_scene: Node3D
 var cancel_requested := false
+## Nodes of replaced or abandoned scenes, children before parents, freed a few per frame.
+var retiring: Array[Node] = []
+## Materials of retiring scenes. Their meshes hold the last references; freeing a mesh
+## would otherwise release a material before the renderer drops the mesh's instance.
+var retiring_materials: Array[Material] = []
+var tissue_task := -1 # Worker classifying the incoming body's tissues, or -1.
+const RETIRE_BUDGET_USEC := 4000
 
 
 func _exit_tree() -> void:
@@ -59,9 +66,53 @@ func _exit_tree() -> void:
 	if hash_worker != null and hash_worker.is_started():
 		hash_worker.wait_to_finish()
 	drain_pending_resource()
+	finish_tissue_task()
 	if is_instance_valid(staged_scene):
 		staged_scene.free()
 	staged_scene = null
+	free_retiring(-1)
+
+
+func finish_tissue_task() -> void:
+	if tissue_task >= 0:
+		WorkerThreadPool.wait_for_task_completion(tissue_task)
+		tissue_task = -1
+
+
+## Freeing a whole body (meshes, materials, picking shapes) in one call held the swap
+## frame for 115-235 ms. A detached scene is instead freed leaves first, within a
+## per-frame budget; nothing references it once it leaves the tree.
+func retire(scene: Node) -> void:
+	if scene.is_inside_tree():
+		scene.get_parent().remove_child(scene)
+	var order: Array[Node] = []
+	var stack: Array[Node] = [scene]
+	while not stack.is_empty():
+		var node: Node = stack.pop_back()
+		order.append(node)
+		stack.append_array(node.get_children())
+	# `order` lists parents before children; popping from its end frees children first.
+	retiring.append_array(order)
+	set_process(true)
+
+
+func free_retiring(budget_usec: int) -> void:
+	var started := Time.get_ticks_usec()
+	while not retiring.is_empty() and (budget_usec < 0 or Time.get_ticks_usec() - started < budget_usec):
+		var node = retiring.pop_back()
+		if is_instance_valid(node):
+			node.free()
+	if retiring.is_empty():
+		retiring_materials.clear()
+
+
+func _process(_delta: float) -> void:
+	# Frees never overlap a load's worker-thread resource creation (see load_body).
+	if loading:
+		return
+	free_retiring(RETIRE_BUDGET_USEC)
+	if retiring.is_empty():
+		set_process(false)
 
 
 static func source_hash(path: String) -> String:
@@ -71,10 +122,14 @@ static func source_hash(path: String) -> String:
 func load_body(record: Dictionary) -> String:
 	if loading:
 		return "A reference is already loading."
+	# A switch right after another finishes freeing the previous body first, so freed
+	# geometry never races the worker threads that create the next body's resources.
+	free_retiring(-1)
 	loading = true
 	cancel_requested = false
 	var error: String = await prepare_body(record)
 	drain_pending_resource()
+	finish_tissue_task()
 	if is_instance_valid(staged_scene):
 		staged_scene.free()
 		staged_scene = null
@@ -217,6 +272,9 @@ func prepare_body(record: Dictionary) -> String:
 	for concept in record.structures:
 		next_structures[str(concept.id)] = concept
 	var root_record: Dictionary = next_structures[str(record.root_id)]
+	# Classifying 1,000-2,200 meshes by name took 37-123 ms in the swap frame.
+	var next_tissues := {}
+	tissue_task = WorkerThreadPool.add_task(TissueAppearance.fill_tissues.bind(next_structures, next_tissues), false, "Classify tissues")
 	var anatomy_root: Node = node_map[int(root_record.source_node)]
 	# Sampling-site roots are removed only from the staged scene.
 	for child in next_scene.get_children():
@@ -281,7 +339,8 @@ func prepare_body(record: Dictionary) -> String:
 	add_child(source_scene)
 	structures = next_structures
 	materials = next_materials
-	tissues = TissueAppearance.tissues_for(structures)
+	finish_tissue_task()
+	tissues = next_tissues
 	colliders = next_colliders
 	for index in root_record.mesh_nodes:
 		var mesh: MeshInstance3D = node_map[int(index)]
@@ -412,8 +471,10 @@ func assign_cache_owners(node: Node) -> void:
 
 func clear_body() -> void:
 	if is_instance_valid(source_scene):
-		remove_child(source_scene)
-		source_scene.free()
+		retiring_materials.append_array(shared_materials.values())
+		for overrides in materials.values():
+			retiring_materials.append_array(overrides)
+		retire(source_scene)
 	source_scene = null
 	structures.clear()
 	node_labels.clear()

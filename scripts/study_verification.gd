@@ -703,7 +703,7 @@ static func verify_study_reader(viewer: Control, rendered: bool = false) -> bool
 			if id.is_empty():
 				continue
 			for related_id in viewer.study_content.card(id).related:
-				var related: String = viewer.study_content.structure_id(related_id, viewer.model.structures)
+				var related: String = viewer.study_content.structure_id_beside(related_id, viewer.model.structures, id)
 				if related.is_empty():
 					continue
 				viewer.select_structure(id, false)

@@ -6,6 +6,8 @@ const RESULT_LIMIT := 100
 static var spaces := RegEx.create_from_string(r"[\x{0009}-\x{000D}\x{0085}\p{Z}]+")
 var entries: Array[Dictionary] = []
 var records: Array[Dictionary] = []
+var pending: Array = []
+var complete := true
 
 
 static func normalize_spaces(value: String) -> String:
@@ -21,19 +23,44 @@ static func identifier(value: String) -> String:
 
 
 func build(structures: Dictionary) -> void:
+	begin(structures.values())
+	advance(-1)
+
+
+## Starts an index from a body's concept records (the same records, in the same order,
+## the model files under their ids); advance() then adds them within a time budget so
+## an index can be prepared across frames while the body's geometry loads.
+func begin(concepts: Array) -> void:
 	entries.clear()
 	records.clear()
-	for id in structures:
-		var record: Dictionary = structures[id]
-		var label := words(str(record.label))
-		var source := words(str(record.source_name))
-		var ontology := str(record.get("ontology", "")).to_lower()
-		entries.append({"id": str(id), "label": label, "source": source,
-			"raw_source": str(record.source_name).to_lower(), "ontology": ontology,
-			"identifier_keys": [identifier(str(id)), identifier(str(record.source_name)), identifier(ontology)],
-			"all_text": "%s %s %s %s %s" % [label, source, record.source_name.to_lower(), ontology, str(id).to_lower()]})
-		records.append({"id": str(id), "label": label, "source": str(record.source_name).to_lower()})
-	records.sort_custom(record_before)
+	pending = concepts.duplicate()
+	pending.reverse()
+	complete = false
+
+
+## Adds pending records for up to `budget_usec` (all of them when negative). True once complete.
+func advance(budget_usec: int) -> bool:
+	var started := Time.get_ticks_usec()
+	while not pending.is_empty():
+		if budget_usec >= 0 and Time.get_ticks_usec() - started >= budget_usec:
+			return false
+		add(pending.pop_back())
+	if not complete:
+		records.sort_custom(record_before)
+		complete = true
+	return true
+
+
+func add(record: Dictionary) -> void:
+	var id := str(record.id)
+	var label := words(str(record.label))
+	var source := words(str(record.source_name))
+	var ontology := str(record.get("ontology", "")).to_lower()
+	entries.append({"id": id, "label": label, "sided": without_side(label), "source": source,
+		"raw_source": str(record.source_name).to_lower(), "ontology": ontology,
+		"identifier_keys": [identifier(id), identifier(str(record.source_name)), identifier(ontology)],
+		"all_text": "%s %s %s %s %s" % [label, source, record.source_name.to_lower(), ontology, id.to_lower()]})
+	records.append({"id": id, "label": label, "source": str(record.source_name).to_lower()})
 
 
 static func record_before(a: Dictionary, b: Dictionary) -> bool:
@@ -60,7 +87,7 @@ func find(query: String) -> Dictionary:
 		var rank := -1
 		if phrase == entry.label or query.strip_edges().to_lower() == entry.raw_source or (not compact.is_empty() and compact in entry.identifier_keys):
 			rank = 0
-		elif entry.label.begins_with(phrase):
+		elif entry.label.begins_with(phrase) or entry.sided.begins_with(phrase):
 			rank = 1
 		elif contains_tokens(entry.label, tokens):
 			rank = 2
@@ -76,6 +103,15 @@ func find(query: String) -> Dictionary:
 	if total > RESULT_LIMIT:
 		matches.resize(RESULT_LIMIT)
 	return {"total": total, "results": matches}
+
+
+## A label without a leading "left"/"right", so "Left femur" ranks as a "femur" name
+## rather than among every label that merely mentions the femur.
+static func without_side(label: String) -> String:
+	for side in ["left ", "right "]:
+		if label.begins_with(side):
+			return label.substr(side.length())
+	return label
 
 
 static func contains_tokens(text: String, tokens: PackedStringArray) -> bool:

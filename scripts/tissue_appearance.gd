@@ -133,6 +133,13 @@ static func mesh_names(structures: Dictionary) -> Dictionary:
 
 static func tissues_for(structures: Dictionary) -> Dictionary:
 	var result := {}
+	fill_tissues(structures, result)
+	return result
+
+
+## Writes mesh index -> tissue class into `result`. Reads only its arguments, so the model
+## runs it on a worker thread while a body loads.
+static func fill_tissues(structures: Dictionary, result: Dictionary) -> void:
 	var described := mesh_names(structures)
 	for index in described:
 		var tissue := ""
@@ -141,4 +148,3 @@ static func tissues_for(structures: Dictionary) -> Dictionary:
 			if not tissue.is_empty():
 				break
 		result[index] = tissue
-	return result

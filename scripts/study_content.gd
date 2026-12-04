@@ -204,14 +204,60 @@ func card(id: String) -> Dictionary:
 ## Structure in the loaded body for a card or anatomy ID, or "" if the body has
 ## none. A mapping only applies while its source name and ontology still match.
 func structure_id(id: String, structures: Dictionary) -> String:
-	if structures.has(id):
-		return id
+	var found := structure_ids(id, structures)
 	# The first matching mapping is the card's focus in this body.
+	return found[0] if not found.is_empty() else ""
+
+
+## Every structure in the loaded body for a card or anatomy ID, in mapping order.
+func structure_ids(id: String, structures: Dictionary) -> Array[String]:
+	var result: Array[String] = []
+	if structures.has(id):
+		result.append(id)
+		return result
 	for value in data.get("cards", {}).get(id, {}).get("geometry", {}).values():
 		for mapping in mapping_list(value):
 			var structure: Dictionary = structures.get(mapping.id, {})
-			if not structure.is_empty() and structure.get("source_name") == mapping.source_name and structure.get("ontology") == mapping.ontology:
-				return str(mapping.id)
+			if not structure.is_empty() and structure.get("source_name") == mapping.source_name and structure.get("ontology") == mapping.ontology and not result.has(str(mapping.id)):
+				result.append(str(mapping.id))
+	return result
+
+
+## Structure for a related card, on the same side as `beside` when the card maps a left
+## and a right structure: the left gluteus maximus relates to the left femur.
+func structure_id_beside(id: String, structures: Dictionary, beside: String) -> String:
+	var side := side_of(str(structures.get(beside, {}).get("label", "")))
+	if not side.is_empty():
+		for candidate in structure_ids(id, structures):
+			if side_of(str(structures[candidate].get("label", ""))) == side:
+				return candidate
+	return structure_id(id, structures)
+
+
+## The structure whose card describes `id`: itself when it has a card, else the nearest
+## ancestor in the loaded body's hierarchy that has one (a part such as the head of the
+## pancreas shows the pancreas card). "" when neither it nor an ancestor has a card.
+func card_holder(id: String, structures: Dictionary) -> String:
+	var current := id
+	for depth in 32:
+		if not structures.has(current):
+			return ""
+		if not card(current).is_empty():
+			return current
+		var parent := str(structures[current].get("parent", ""))
+		if parent.is_empty() or parent == current:
+			return ""
+		current = parent
+	return ""
+
+
+## "left" or "right" when a display label names one side, else "".
+static func side_of(label: String) -> String:
+	var words := label.to_lower().replace(",", " ").split(" ", false)
+	if words.has("left") and not words.has("right"):
+		return "left"
+	if words.has("right") and not words.has("left"):
+		return "right"
 	return ""
 
 

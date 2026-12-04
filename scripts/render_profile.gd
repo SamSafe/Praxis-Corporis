@@ -80,7 +80,9 @@ func sample(viewer: Control, name: String, config: Dictionary, repetition: int) 
 	var started := Time.get_ticks_usec()
 	var previous := started
 	var all_focused := viewer.get_window().has_focus()
-	while (Time.get_ticks_usec() - started) / 1000000.0 < config.seconds:
+	# Test the last frame's timestamp, the one elapsed_seconds reports: a fresh clock read
+	# could pass the limit microseconds after a frame that ended just short of it.
+	while (previous - started) / 1000000.0 < config.seconds:
 		await RenderingServer.frame_post_draw
 		var now := Time.get_ticks_usec()
 		var interval := (now - previous) / 1000.0

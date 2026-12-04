@@ -96,5 +96,6 @@ scene p95 of 17.738 ms and no rendered intervals above 100 ms. Actual 3D buffers
 832 × 611/657, and samples lasted only two seconds. This does not replace the earlier
 [sustained observation](WINDOWS_SUSTAINED_PROFILE.md) or pass foreground 1080p 3D,
 representative Windows/Mac hardware, human-input or medical-review acceptance.
-Single large shapes and final reference replacement can still pause. Improving those
+Single large shapes and final reference replacement can still pause. The
+[swap-frame work](SWAP_FRAME_OPTIMIZATION.md) later shortened the replacement frame. Improving those
 operations and measuring the intended 3D resolution remain follow-up work.

@@ -54,6 +54,38 @@ func run() -> void:
 				var related_card: Dictionary = viewer.study_content.card(related)
 				var absent_here: bool = (related_card.has("geometry") and not related_card.geometry.has(reference)) or (not related_card.has("geometry") and not viewer.model.structures.has(related))
 				check(not target.is_empty() or absent_here, "Study relationship maps to this reference: " + related)
+		# A part without its own card shows the nearest ancestor's card, labelled as such.
+		var part := ""
+		for id in viewer.model.structures:
+			var holder: String = viewer.study_content.card_holder(id, viewer.model.structures)
+			if viewer.study_content.card(id).is_empty() and not holder.is_empty() and holder != id:
+				part = id
+				break
+		check(not part.is_empty(), "Some part inherits an ancestor's card: " + reference)
+		if not part.is_empty():
+			var holder: String = viewer.study_content.card_holder(part, viewer.model.structures)
+			viewer.select_structure(part)
+			check("No study card of its own yet" in viewer.study_summary.text and str(viewer.model.structures[holder].label) in viewer.study_summary.text
+				and viewer.study_content.text(holder, viewer.model.structures) in viewer.study_summary.text, "A part shows its ancestor's card text: " + str(viewer.model.structures[part].label))
+			check(viewer.study_reader_button.visible, "The reader opens the ancestor's card for a part")
+			var reader: Window = viewer.show_study_card()
+			check(reader != null and str(viewer.model.structures[holder].label) in reader.title, "The reader is titled with the card it shows")
+			if reader != null:
+				reader.queue_free()
+		viewer.select_structure(viewer.model.body.root_id)
+		check(viewer.study_card_id().is_empty() and not viewer.study_reader_button.visible, "The body root still has no card")
+		# A paired muscle links to the bone on its own side, not the card's first mapping.
+		var glutei: Array[String] = viewer.study_content.structure_ids("anatomy.gluteus-maximus", viewer.model.structures)
+		if glutei.size() == 2 and viewer.study_content.structure_ids("anatomy.femur", viewer.model.structures).size() == 2:
+			for gluteus in glutei:
+				viewer.select_structure(gluteus)
+				var side: String = viewer.study_content.side_of(str(viewer.model.structures[gluteus].label))
+				var texts: Array[String] = []
+				for child in viewer.study_links.get_children():
+					if child is LinkButton:
+						texts.append(child.text)
+				check(texts.has(side.capitalize() + " femur") and not texts.has(("Right" if side == "left" else "Left") + " femur"),
+					"Related femur stays on the selected side: " + str(viewer.model.structures[gluteus].label))
 		viewer.select_structure("anatomy.heart")
 		check("Pumps blood" in viewer.study_summary.text and viewer.study_links.get_child_count() == 5, "Heart card shows authored text, relationships and primary sources")
 		viewer.study_links.get_child(0).pressed.emit()

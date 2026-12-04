@@ -37,6 +37,8 @@ var viewport: SubViewport
 var body_choice: OptionButton
 var search: LineEdit
 var search_index := AnatomySearch.new()
+## Body record key -> its search index, prepared while the body loads and kept for return visits.
+var search_indices: Dictionary = {}
 var search_results: ItemList
 var search_summary: Label
 var search_items: Dictionary = {}
@@ -51,6 +53,7 @@ var browse_next: Button
 var browse_page := 0
 var tree: Tree
 var tree_items: Dictionary = {}
+const TREE_PLACEHOLDER := "<pending rows>"
 var heading: Label
 var detail: Label
 var context: Label
@@ -1224,6 +1227,7 @@ func build_interface() -> void:
 	tree.size_flags_vertical = Control.SIZE_EXPAND_FILL
 	tree.custom_minimum_size.x = 255
 	tree.item_selected.connect(on_tree_selected)
+	tree.item_collapsed.connect(on_tree_item_collapsed)
 	tree.focus_entered.connect(queue_selection_scroll)
 	left.add_child(tree)
 	peel_button = make_button("Peel away skin", peel_skin, left)
@@ -1604,6 +1608,7 @@ func switch_body(id: String) -> void:
 	context.text = "Loading %s…" % str(record.label)
 	on_load_progress("Checking source file", -1.0)
 	var previous_selection: String = str(guided_chest.original.selection) if guided_chest.active else model.selected_id
+	prepare_search_index(record)
 	await get_tree().process_frame
 	await get_tree().process_frame
 	var error: String = AnatomyModel.LOAD_CANCELED if load_cancel_requested else await model.load_body(record)
@@ -1637,7 +1642,9 @@ func switch_body(id: String) -> void:
 	move_button.button_pressed = false
 	orbit.move_mode = false
 	browse_page = 0
-	search_index.build(model.structures)
+	var next_index: AnatomySearch = search_indices.get(search_key(record))
+	next_index.advance(-1)
+	search_index = next_index
 	rebuild_tree()
 	if model.structures.has(previous_selection) and previous_selection != "anatomy.body":
 		select_structure(previous_selection, false)
@@ -1647,6 +1654,23 @@ func switch_body(id: String) -> void:
 	reference_state.remember(model.body)
 	get_window().title = "Praxis Corporis · " + str(record.get("short_label", record.label))
 	refresh_details()
+
+
+static func search_key(record: Dictionary) -> String:
+	return "%s:%s" % [record.id, record.get("sha256", "")]
+
+
+## Builds the incoming body's search index in small steps while its geometry loads;
+## building it in the swap frame cost 35-89 ms. Not awaited: switch_body finishes it.
+func prepare_search_index(record: Dictionary) -> void:
+	var key := search_key(record)
+	if search_indices.has(key):
+		return
+	var index := AnatomySearch.new()
+	index.begin(record.structures)
+	search_indices[key] = index
+	while not index.advance(3000):
+		await get_tree().process_frame
 
 
 func cancel_reference_load() -> void:
@@ -1810,6 +1834,10 @@ func on_search_selected(index: int) -> void:
 		select_structure(target)
 
 
+## Rows below the first open level are created when their branch opens or a selection
+## inside it needs its row: building every row (1,200-2,200) took 17-53 ms at each
+## reference swap and whenever search was cleared. A closed branch holds one
+## placeholder row so it still shows its expand arrow.
 func append_tree_branch(id: String, parent: TreeItem, depth: int) -> void:
 	var record: Dictionary = model.structures[id]
 	var item := tree.create_item(parent)
@@ -1818,8 +1846,48 @@ func append_tree_branch(id: String, parent: TreeItem, depth: int) -> void:
 	item.set_tooltip_text(0, SourceRecord.tooltip(model.structures, id))
 	item.collapsed = depth >= 1
 	tree_items[id] = item
-	for child in record.children:
-		append_tree_branch(child, item, depth + 1)
+	if depth < 1:
+		for child in record.children:
+			append_tree_branch(child, item, depth + 1)
+	elif not record.children.is_empty():
+		var placeholder := tree.create_item(item)
+		placeholder.set_metadata(0, TREE_PLACEHOLDER)
+		placeholder.set_selectable(0, false)
+
+
+func on_tree_item_collapsed(item: TreeItem) -> void:
+	if not item.collapsed:
+		fill_tree_branch(item)
+
+
+## Replaces a branch's placeholder with its child rows; true if the rows were created.
+func fill_tree_branch(item: TreeItem) -> bool:
+	var first := item.get_first_child()
+	if first == null or str(first.get_metadata(0)) != TREE_PLACEHOLDER:
+		return false
+	item.remove_child(first)
+	first.free()
+	var id := str(item.get_metadata(0))
+	var was_syncing := syncing_tree
+	syncing_tree = true
+	for child in model.structures[id].children:
+		append_tree_branch(child, item, 2)
+	syncing_tree = was_syncing
+	return true
+
+
+## The row for a structure, creating its branch's rows if needed; null when the
+## hierarchy is not shown or does not contain the structure.
+func tree_item(id: String) -> TreeItem:
+	if tree_items.has(id):
+		return tree_items[id]
+	var parent_id := str(model.structures.get(id, {}).get("parent", ""))
+	if parent_id.is_empty() or parent_id == id:
+		return null
+	var parent := tree_item(parent_id)
+	if parent == null or not fill_tree_branch(parent):
+		return null
+	return tree_items.get(id)
 
 
 func on_tree_selected() -> void:
@@ -1968,13 +2036,13 @@ func sync_selection_tree() -> void:
 	if search_items.has(model.selected_id):
 		search_results.select(int(search_items[model.selected_id]))
 		queue_selection_scroll()
-	if tree_items.has(model.selected_id):
-		var id: String = model.selected_id
-		var parent: TreeItem = tree_items[id].get_parent()
+	var selected_item := tree_item(model.selected_id)
+	if selected_item != null:
+		var parent: TreeItem = selected_item.get_parent()
 		while parent != null:
 			parent.collapsed = false
 			parent = parent.get_parent()
-		tree_items[id].select(0)
+		selected_item.select(0)
 		queue_selection_scroll()
 	syncing_tree = false
 	sync_parts_selection()
@@ -2249,9 +2317,10 @@ func refresh_expanded_menu() -> void:
 	popup.set_item_disabled(popup.get_item_index(ExpandedAction.SCREENSHOT), unavailable or capture_in_progress)
 	popup.set_item_disabled(popup.get_item_index(ExpandedAction.GUIDED_CHEST), unavailable or not chest_supported())
 	popup.set_item_disabled(popup.get_item_index(ExpandedAction.CIRCULATION_ROUTE), unavailable or not route_supported)
-	popup.set_item_disabled(popup.get_item_index(ExpandedAction.READ_STUDY), unavailable or study_content.card(model.selected_id).is_empty())
+	var has_card := not study_card_id().is_empty()
+	popup.set_item_disabled(popup.get_item_index(ExpandedAction.READ_STUDY), unavailable or not has_card)
 	popup.set_item_tooltip(popup.get_item_index(ExpandedAction.READ_STUDY),
-		"No authored study card for this structure." if study_content.card(model.selected_id).is_empty() else "Read selectable draft study text and source addresses without leaving expanded anatomy.")
+		"Read selectable draft study text and source addresses without leaving expanded anatomy." if has_card else "No authored study card for this structure.")
 	popup.set_item_checked(popup.get_item_index(ExpandedAction.SELECTION_LABELS), labels_button.button_pressed)
 	popup.set_item_checked(popup.get_item_index(ExpandedAction.LOCAL_LABELS), local_labels_button.button_pressed)
 	popup.set_item_checked(popup.get_item_index(ExpandedAction.MOVE), orbit.move_mode)
@@ -2684,15 +2753,21 @@ func refresh_study_content() -> void:
 	if key == study_key:
 		return
 	study_key = key
-	study_summary.text = study_content.text(model.selected_id, model.structures) if not model.selected_id.is_empty() else "Select a structure to explore its position and read available study information."
+	var holder := study_card_id()
+	if model.selected_id.is_empty():
+		study_summary.text = "Select a structure to explore its position and read available study information."
+	elif holder.is_empty() or holder == model.selected_id:
+		study_summary.text = study_content.text(model.selected_id, model.structures)
+	else:
+		study_summary.text = part_card_note(holder) + "\n\n" + study_content.text(holder, model.structures)
 	for child in study_links.get_children():
 		study_links.remove_child(child)
 		child.queue_free()
-	var card := study_content.card(model.selected_id)
+	var card := study_content.card(holder)
 	study_reader_button.visible = not card.is_empty()
 	study_reader_button.disabled = loading or card.is_empty()
 	for related in card.get("related", []):
-		var target := study_content.structure_id(str(related), model.structures)
+		var target := study_content.structure_id_beside(str(related), model.structures, model.selected_id)
 		if target.is_empty():
 			continue
 		var link := LinkButton.new()
@@ -2727,7 +2802,7 @@ func refresh_study_content() -> void:
 	for child in condition_links.get_children():
 		condition_links.remove_child(child)
 		child.queue_free()
-	var available_conditions: Array[String] = study_content.conditions_for(model.selected_id)
+	var available_conditions: Array[String] = study_content.conditions_for(holder if not holder.is_empty() else model.selected_id)
 	for unmodelled_id in study_content.unmodelled_near(model.selected_id, model.structures):
 		for id in study_content.conditions_for(unmodelled_id):
 			if id not in available_conditions:
@@ -2759,18 +2834,30 @@ func select_related_study(id: String) -> void:
 			scene_container.grab_focus()
 
 
+## Structure whose study card the panel shows for the selection: the selection itself,
+## or the nearest ancestor with a card when the selected part has none of its own.
+func study_card_id() -> String:
+	return study_content.card_holder(model.selected_id, model.structures) if not model.selected_id.is_empty() else ""
+
+
+func part_card_note(holder: String) -> String:
+	return "No study card of its own yet. Showing the card for %s, which includes this part in the source hierarchy." % str(model.structures[holder].label)
+
+
 func show_study_card() -> Window:
 	if loading or not model.structures.has(model.selected_id):
 		return null
-	var card := study_content.card(model.selected_id)
+	var holder := study_card_id()
+	var card := study_content.card(holder)
 	if card.is_empty():
 		return null
 	var dialog := InformationDialog.new()
 	dialog.theme = theme
-	dialog.title = str(model.structures[model.selected_id].label) + " · draft study card"
-	dialog.message = "Reference: %s\nStructure: %s\n\n%s\n\nSources" % [
+	dialog.title = str(model.structures[holder].label) + " · draft study card"
+	dialog.message = "Reference: %s\nStructure: %s\n\n%s%s\n\nSources" % [
 		model.body.get("short_label", model.body.label), model.structures[model.selected_id].label,
-		study_content.text(model.selected_id, model.structures)]
+		"" if holder == model.selected_id else part_card_note(holder) + "\n\n",
+		study_content.text(holder, model.structures)]
 	for source_id in card.source_ids:
 		var source: Dictionary = study_content.data.sources[source_id]
 		dialog.message += "\n\n%s\n%s" % [source.title, source.url]
