@@ -734,7 +734,7 @@ for them to be replaced where possible.
 - **Totals:** 247 cards, 271 conditions, one route, 442 sources, 33 of them
   encyclopedia pages. Which conditions each body offers is unchanged: the female body
   offers 246, the male 232 and the complete male body 202. The review packet below
-  covers this revision (build `52e90bb`).
+  covered this revision (build `52e90bb`) and now covers revision 21.
 
 ## Revision 21: the male gluteus maximus
 
@@ -763,13 +763,13 @@ Added 2026-12-03 as `body-study-21-draft`, with the fifth tracing round
   samples, so they have no cards. (An earlier version of this note also listed
   the brain; the samples do include it, and revision 2 adds brain cards.)
 - **Review packet.** The [content-review packet](CONTENT_REVIEW_PACKET.md) now
-  covers build `52e90bb` (revision `body-study-20-draft`, all 247 cards and 271
+  covers build `2f22259` (revision `body-study-21-draft`, all 247 cards and 271
   conditions, with each card's parts listed for the female, male and complete
   bodies, and a 519-row results template).
-  - The earlier `57b1a1a` (revision 19) and `853a6bb` (revision 17, 173 conditions)
-    packets are kept in `docs/reviews/`. This packet differs from the `57b1a1a` one
-    in 39 conditions and 11 cards, the items revision 20 rewrote; the rest are
-    unchanged.
+  - The earlier `52e90bb` (revision 20), `57b1a1a` (revision 19) and `853a6bb`
+    (revision 17, 173 conditions) packets are kept in `docs/reviews/`. This packet's
+    text differs from the `52e90bb` one only in the gluteus-maximus card, which now
+    lists its parts on the male body; no card or condition text changed.
   - Regenerate the packet with `tools/build_review_packet.py` after any later
     content or geometry change.
 

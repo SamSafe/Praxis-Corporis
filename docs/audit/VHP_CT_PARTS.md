@@ -459,6 +459,10 @@ Both muscles end well above the volume's lower edge, so they are complete.
   mappings and coverage roots follow them. The female body is byte for byte the same.
   The male supplemented body changed, so male views saved against earlier builds are
   refused as a different reference geometry version.
+- **In the app (build `2f22259`, which passed the Windows QA):** from behind, nothing
+  shows through the skin at the hips. With the skin peeled, the maximus covers the
+  buttocks over the medius, as on the female. Inspected alone, the left maximus opens
+  the gluteus-maximus card, and its shape is like the female's.
 
 ## Licence
 
