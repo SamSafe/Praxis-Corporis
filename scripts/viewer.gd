@@ -2756,10 +2756,11 @@ func refresh_study_content() -> void:
 	var holder := study_card_id()
 	if model.selected_id.is_empty():
 		study_summary.text = "Select a structure to explore its position and read available study information."
-	elif holder.is_empty() or holder == model.selected_id:
+	elif holder.is_empty():
 		study_summary.text = study_content.text(model.selected_id, model.structures)
 	else:
-		study_summary.text = part_card_note(holder) + "\n\n" + study_content.text(holder, model.structures)
+		var note := part_card_note(holder)
+		study_summary.text = (note + "\n\n" if not note.is_empty() else "") + study_content.text(holder, model.structures)
 	for child in study_links.get_children():
 		study_links.remove_child(child)
 		child.queue_free()
@@ -2840,7 +2841,12 @@ func study_card_id() -> String:
 	return study_content.card_holder(model.selected_id, model.structures) if not model.selected_id.is_empty() else ""
 
 
+## Note shown above an inherited card. Empty when the selection holds the card, or when
+## the holder is the same structure under the same name (BodyParts3D nests a muscle's
+## pieces under a node with its own label).
 func part_card_note(holder: String) -> String:
+	if holder == model.selected_id or str(model.structures[holder].label) == str(model.structures[model.selected_id].label):
+		return ""
 	return "No study card of its own yet. Showing the card for %s, which includes this part in the source hierarchy." % str(model.structures[holder].label)
 
 
@@ -2856,7 +2862,7 @@ func show_study_card() -> Window:
 	dialog.title = str(model.structures[holder].label) + " · draft study card"
 	dialog.message = "Reference: %s\nStructure: %s\n\n%s%s\n\nSources" % [
 		model.body.get("short_label", model.body.label), model.structures[model.selected_id].label,
-		"" if holder == model.selected_id else part_card_note(holder) + "\n\n",
+		"" if part_card_note(holder).is_empty() else part_card_note(holder) + "\n\n",
 		study_content.text(holder, model.structures)]
 	for source_id in card.source_ids:
 		var source: Dictionary = study_content.data.sources[source_id]

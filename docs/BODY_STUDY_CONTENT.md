@@ -15,6 +15,8 @@ bring them to 247 cards and 271 conditions.
 encyclopedia citations with health-topic and NIH pages.
 [Revision 22](#revision-22-same-structure-parts-and-inherited-cards) attaches 95 more
 3D parts to cards that already described them.
+[Revision 23](#revision-23-the-complete-male-bodys-limb-shoulder-and-pelvic-floor-muscles)
+adds 13 muscle cards and brings the totals to 260 cards and 271 conditions.
 
 **Everything here is a private draft.** Every record keeps `review_status: draft`
 with human source review and expert review pending, and the app labels it that
@@ -746,8 +748,9 @@ Added 2026-12-03 as `body-study-21-draft`, with the fifth tracing round
 - **Existing card on new parts:** the gluteus-maximus card now shows the traced muscle
   on the male HRA body too, both sides. It was traced on a volume joined across the
   male scan's first pass and its leg pass. Its text is unchanged.
-- **Conditions:** none depends on the card, so the bodies still offer 110 female and
-  102 male conditions. No condition text changed.
+- **Conditions:** none depends on the card, so the bodies still offer 246 female and
+  232 male conditions. No condition text changed. (This line first said 110 and 102,
+  figures from revision 15.)
 - **IDs:** the male catalogue IDs from `n1171` on move by two; card mappings and
   coverage roots follow them. Female IDs are unchanged.
 
@@ -778,8 +781,53 @@ Added 2026-12-04 as `body-study-22-draft`.
   part on the same side as the selection; the left gluteus maximus links to the left
   femur.
 - **Conditions:** no card reached a body it was not already on, so the bodies still
-  offer 110 female and 102 male conditions. No card or condition text changed.
+  offer 246 female, 232 male and 202 complete-male conditions. No card or condition
+  text changed.
 - **IDs:** no catalogue ID changed.
+
+## Revision 23: the complete male body's limb, shoulder and pelvic-floor muscles
+
+Added 2026-12-04 as `body-study-23-draft`. Every change is on the complete male
+(BodyParts3D) body, where 1,225 of 3,476 parts had no card of their own or through
+an ancestor.
+
+- **New cards (13), complete male only:** rotator cuff, teres major, rhomboids,
+  pectoralis minor, subclavius, anterior arm muscles (coracobrachialis and brachialis),
+  forearm flexors, forearm extensors, hip adductors, deep hip rotators, tensor fasciae
+  latae (with the iliotibial tract), sartorius and pelvic floor. They map 108 parts.
+  Each statement was checked against the cited TeachMeAnatomy page on 2026-12-04.
+  The fetched copies of the posterior-forearm and gluteal pages were cut short: the
+  extensor card's sentence on the deep layer and the deep-rotator card's list rest on
+  the later part of those pages. The cards claim no more than the muscles' names, layer
+  and shared action there.
+- **Existing cards on more parts:** 93 complete-male nodes covering 154 parts now
+  show the card of the structure they belong to. Each rule was checked against the
+  target card's text:
+  - segmental branches and divisions of the renal arteries, segmental tributaries of
+    the hepatic veins, the left and right bronchial trees (with their segmental
+    bronchi), the anterior interventricular and right marginal veins (cardiac veins),
+    septal branches of the LAD, branches of the left colic and hepatic arteries;
+  - the clavicular part of the pectoralis major, the tendon of the levator palpebrae,
+    the psoas major (iliopsoas), the external iliac artery and its leg branches (leg
+    arteries), the eight carpal bones (hand bones) and the hip bones (pelvis);
+  - parts that the HRA bodies already showed under the same name: digastric,
+    sternothyroid and thyrohyoid (infrahyoid muscles), left internal jugular vein,
+    levator scapulae, sternocleidomastoid and deferent ducts.
+  Label matching alone also suggested the longus colli for the eye muscles and the
+  choroid plexus for the eye's choroid; both were rejected.
+- **Same-name pieces:** BodyParts3D nests some muscles' pieces under a node with the
+  same name. Such a piece now shows its holder's card without the "no study card of its
+  own" note.
+- **Conditions:** none was linked to the new cards. The rotator-cuff, carpal-tunnel,
+  tennis-elbow and pelvic-support conditions each state that their muscles or tendons
+  are not depicted. Linking them to the complete male would need body-specific
+  wording, left for a later round. The bodies still offer 246 female, 232 male and
+  202 complete-male conditions.
+- **Not covered yet:** pectineus and adductor minimus (no cited page describes them),
+  the lower-leg and foot muscles, the hand's intrinsic muscles, most named arteries and
+  veins of the limbs and brain, and the nose cartilages.
+- **IDs:** no catalogue ID changed.
+- **Totals:** 260 cards, 271 conditions, one route, 448 sources.
 
 ## Deliberate limits
 
@@ -804,9 +852,22 @@ Added 2026-12-04 as `body-study-22-draft`.
     lists its parts on the male body; no card or condition text changed.
   - Regenerate the packet with `tools/build_review_packet.py` after any later
     content or geometry change. Revision 22 changes only which parts each card
-    lists, so the next verified build's packet will pick it up.
+    lists, so the next verified build's packet will pick it up. Revision 23 adds 13
+    cards that the packet does not yet include.
 
 ## Sources
+
+Revision 23 adds:
+
+- `tma-shoulder-intrinsic`: [TeachMeAnatomy: The intrinsic muscles of the shoulder](https://teachmeanatomy.info/upper-limb/muscles/shoulder/intrinsic/)
+- `tma-upper-arm`: [TeachMeAnatomy: Muscles of the upper arm](https://teachmeanatomy.info/upper-limb/muscles/upper-arm/)
+- `tma-anterior-forearm`: [TeachMeAnatomy: Muscles of the anterior forearm](https://teachmeanatomy.info/upper-limb/muscles/anterior-forearm/)
+- `tma-posterior-forearm`: [TeachMeAnatomy: Muscles of the posterior forearm](https://teachmeanatomy.info/upper-limb/muscles/posterior-forearm/)
+- `tma-medial-thigh`: [TeachMeAnatomy: Muscles of the medial thigh](https://teachmeanatomy.info/lower-limb/muscles/thigh/medial-compartment/)
+- `tma-pelvic-floor`: [TeachMeAnatomy: The pelvic floor](https://teachmeanatomy.info/pelvis/muscles/pelvic-floor/)
+
+It also cites `tma-superficial-back`, `tma-pectoral-region`, `tma-gluteal-muscles` and
+`tma-anterior-thigh`, listed under earlier revisions.
 
 Revision 20 adds:
 

@@ -56,5 +56,14 @@ func run() -> void:
 	check(viewer.model.effective_visibility(skin_mesh) == "visible", "Selecting the skin shows it again")
 	viewer.select_structure("")
 	check(viewer.model.effective_visibility(skin_mesh) == "visible", "Clearing the selection restores every layer")
+	var piece := ""
+	for id in viewer.model.structures:
+		var record: Dictionary = viewer.model.structures[id]
+		if str(record.label) == "Left piriformis" and viewer.model.structures.has(str(record.get("parent", ""))) and str(viewer.model.structures[record.parent].label) == "Left piriformis":
+			piece = id
+	check(not piece.is_empty(), "The source nests a piece of the left piriformis under a node of the same name")
+	viewer.select_structure(piece)
+	check(viewer.study_card_id() != piece and viewer.study_summary.text.begins_with("The deep muscles of the buttock"), "A same-name piece shows its holder's card without the inherited-card note")
+	viewer.select_structure("")
 	print("Complete body failures: ", failures)
 	quit(0 if failures == 0 else 1)
