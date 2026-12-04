@@ -16,7 +16,7 @@ the same donors' scans with the method used for [the parotid glands](VHP_PAROTID
 | 24 ribs and the costal cartilages | added | added |
 | Sternum | added | added |
 | Gluteus medius and minimus, both sides | added | added |
-| Gluteus maximus, both sides | added | left out (cut off, see below) |
+| Gluteus maximus, both sides | added | left out (cut off, see below); added in the [fifth round](#fifth-round-the-male-gluteus-maximus) |
 | Iliopsoas, both sides | added | added |
 | Deep back muscles (erector spinae and transversospinalis), both sides | added | added |
 
@@ -102,7 +102,8 @@ Renders: [female front](vhp-ct/female-front.png), [female back](vhp-ct/female-ba
 - **Skull:** the fit was correct (the eyes sit in the orbits), but the scans' field of
   view cuts the front of the face, so the upper jaw is missing and the thin facial
   bones are rough. The complete male body keeps its BodyParts3D skull.
-- **Male gluteus maximus:** cut off where the male first pass ends.
+- **Male gluteus maximus:** cut off where the male first pass ends (added in the
+  [fifth round](#fifth-round-the-male-gluteus-maximus) from the leg pass).
 
 ## Second round: head, neck and trunk muscles, jaw, diaphragm and shoulders
 
@@ -307,7 +308,6 @@ blue): [female front](vhp-ct/female-round3-neck-front.png),
 ### Still not traced
 
 - **Skull, upper jaw and male humeri:** the scans' field of view cuts them.
-- **Male gluteus maximus:** cut off where the male first pass ends.
 - **Female sternocleidomastoid, male submandibular glands and digastric:** no fit
   places them inside the skin without crossing each other or entering the mandible.
 - **Limb muscles, deltoid, rotator cuff, forearm, hand and foot bones:** only licensed
@@ -375,6 +375,90 @@ through the skin on both bodies. `tools/skin_conform.py` now runs on each supple
 body after `tools/build_hra_supplements.py` and pulls every such part at least 1 mm
 under the skin. The traced GLBs in `assets/vhp-ct/` are unchanged; the correction is in
 the supplemented bodies only. See [the skin correction audit](SKIN_CONFORM.md).
+
+## Fifth round: the male gluteus maximus
+
+Date: 2026-12-03. Assistant technical check, not anatomical review.
+
+The user chose a round with the free models only. Every other part those models trace
+was already in the bodies or left out after review (the eye muscles, brain ventricles
+and liver and lung vessels are the bodies' own; limb muscles and the forearm, hand and
+foot bones need licensed models). One part was cut off by the scan rather than the
+model: the male gluteus maximus, where the male first pass ends at 955 mm.
+
+### Joining the leg pass
+
+The male series continues with a leg pass whose table coordinates restart: 62 slices
+5 mm apart (`c_vm1958` to `c_vm2263`), then a jump to the lower legs. Its first slice
+lies just below the last first-pass slice (`c_vm1957`).
+
+- **Depth:** the image numbers count millimetres down the body. Over the last 159
+  first-pass slices (475 mm), image number plus table position is constant, so each
+  leg slice is placed 1 mm below the slice numbered one less.
+- **Sideways:** the leg pass is shifted to match the femoral shafts. Between the last
+  first-pass slice and the first leg slice, their centres moved by -3.2/+3.9 mm (right)
+  and -2.7/+2.0 mm (left), right-left/front-back, so the leg slices move by the mean,
+  2.9 mm.
+- **Tool:** `build_region.py --legs` builds a 1.5 mm volume, depth 680 to 1100 mm,
+  across the seam. Without `--legs` the tool's output is unchanged (the 680-955 mm
+  section rebuilds byte for byte).
+- **Check:** in coronal and sagittal cuts across the seam, the femoral shafts, the
+  skin and the gluteal fold run on without a step.
+
+### Tracing and fit
+
+TotalSegmentator's free `total` task traced the gluteal muscles, hip bones, femurs and
+sacrum on the joined volume (`build/parotid-work/run_legs.ps1`). Only the gluteus
+maximus is used; it goes to `seg-male/legs/merged`, where `build_body_parts.py` takes
+it in place of the first-pass mask.
+
+| | Left | Right |
+|---|---|---|
+| Traced volume | 882 cm³, one piece | 884.5 cm³, one piece |
+| First-pass trace (cut off) | 791 cm³ | 817 cm³ |
+| Overlap with the first-pass trace above the seam (Dice) | 0.977 | 0.982 |
+| Below the seam | 91 cm³, 51 mm deeper | 64 cm³, 42 mm deeper |
+
+Both muscles end well above the volume's lower edge, so they are complete.
+
+- **Fit:** the pelvis fit, as for the gluteus medius and minimus. Nothing lies inside
+  the body's pelvis, femurs, coccyx or colon.
+- **Skin:** 14% (left) and 11% (right) of the vertices lie outside the skin, up to 19.5
+  and 16.2 mm, along the outer hips. The donor lay on the scanner table, which spreads
+  the hips, while the body stands. Skin refits were tried and rejected:
+  - one rigid refit for the pair left the left side 17 mm out;
+  - per-side rigid refits put both inside the skin, but buried 19-22% of the gluteus
+    medius and minimus inside the maximus (0-2.4% with the pelvis fit; 0-1.3% on the
+    female);
+  - refits with scale shrank the muscles to 60-70%.
+
+  With the pelvis fit, `tools/skin_conform.py` pulls the hips under the skin and bends
+  the deeper layers with them, so the three gluteal muscles keep their order. It moves
+  the left and right maximus by up to 20.5 and 17.2 mm, and the left and right medius
+  by up to 14.5 and 8.5 mm (10.3 and 2.6 mm before). 19 male parts move (17 before),
+  and none is outside the skin afterwards
+  ([report](skin-conform-male.json)).
+- **Gluteus medius and minimus:** re-meshing them on Windows moves the right medius by
+  up to 3.9 mm against the committed mesh (made on Linux), so
+  `male-gluteal-muscles.glb` keeps the committed medius and minimus meshes exactly and
+  adds the two new ones.
+- **Muscle over bone:** the male report now also lifts the left rectus abdominis, by up
+  to 2.3 mm. One rib vertex lies 0.0005 mm from its surface and now counts as in front.
+  The muscle and ribs are unchanged; the female report reproduces exactly.
+- **Renders:** from behind, each maximus covers the lower medius and reaches the upper
+  femur; from the side it lies behind the hip joint ([back](vhp-ct/male-round5-gluteal-back.png),
+  [side](vhp-ct/male-round5-gluteal-side.png); maximus red, medius and minimus gold,
+  bones grey).
+
+### App
+
+- **Card:** the gluteus-maximus card now maps both male parts. No condition depends on
+  it, so the bodies offer 110 female and 102 male conditions as before.
+- **IDs:** the male body has 965 meshes. The two new parts come before the gluteal
+  group's parent node, so the male catalogue IDs from `n1171` on move by two; card
+  mappings and coverage roots follow them. The female body is byte for byte the same.
+  The male supplemented body changed, so male views saved against earlier builds are
+  refused as a different reference geometry version.
 
 ## Licence
 

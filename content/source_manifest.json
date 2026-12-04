@@ -29,8 +29,8 @@
       "label": "Male reference (HRA v1.1)",
       "anatomy_root": "VH_M",
       "supplemented_path": "assets/hra/male-supplemented.glb",
-      "supplemented_sha256": "ecc4ab44d2d65fc0f30d5b43e0720a1109f395174b454522a305cc0fe77794ac",
-      "supplemented_bytes": 104473032
+      "supplemented_sha256": "254a70d242c0ae4f9a9cdf78137d2f2c8408450b6e674de36f36dce727ce3ff6",
+      "supplemented_bytes": 104763052
     },
     {
       "local_path": "third_party/HRA-LICENSE.txt",

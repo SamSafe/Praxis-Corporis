@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "revision": "body-study-20-draft",
+  "revision": "body-study-21-draft",
   "review_status": "draft",
   "expert_review": "pending",
   "scope": "Private draft explanations covering the chest, abdomen, pelvis, brain, eyes, knees and skin, including selected vessels, kidney interior, intestines, airways, bone tissue, the lymphatic system, deep brain nuclei and the vertebral regions. General anatomy is separate from completeness and accuracy of the supplied source meshes. No source illustrations or video are reused.",
@@ -9958,7 +9958,7 @@
           "ontology": "FMA:13295"
         },
         "male": {
-          "id": "source.hra-v1-1.male.n1225",
+          "id": "source.hra-v1-1.male.n1227",
           "source_name": "VH_M_diaphragm",
           "ontology": "FMA:13295"
         }
@@ -10031,7 +10031,7 @@
           "ontology": "FMA:54640"
         },
         "male": {
-          "id": "source.hra-v1-1.male.n1182",
+          "id": "source.hra-v1-1.male.n1184",
           "source_name": "VH_M_tongue",
           "ontology": "FMA:54640"
         }
@@ -10796,12 +10796,12 @@
         ],
         "male": [
           {
-            "id": "source.hra-v1-1.male.n1228",
+            "id": "source.hra-v1-1.male.n1230",
             "source_name": "VH_M_clavicle_L",
             "ontology": "FMA:13323"
           },
           {
-            "id": "source.hra-v1-1.male.n1229",
+            "id": "source.hra-v1-1.male.n1231",
             "source_name": "VH_M_clavicle_R",
             "ontology": "FMA:13322"
           }
@@ -10850,12 +10850,12 @@
         ],
         "male": [
           {
-            "id": "source.hra-v1-1.male.n1226",
+            "id": "source.hra-v1-1.male.n1228",
             "source_name": "VH_M_scapula_L",
             "ontology": "FMA:13396"
           },
           {
-            "id": "source.hra-v1-1.male.n1227",
+            "id": "source.hra-v1-1.male.n1229",
             "source_name": "VH_M_scapula_R",
             "ontology": "FMA:13395"
           }
@@ -11065,7 +11065,7 @@
           "ontology": "FMA:52748"
         },
         "male": {
-          "id": "source.hra-v1-1.male.n1192",
+          "id": "source.hra-v1-1.male.n1194",
           "source_name": "VH_M_mandible",
           "ontology": "FMA:52748"
         }
@@ -11134,17 +11134,17 @@
         ],
         "male": [
           {
-            "id": "source.hra-v1-1.male.n1245",
+            "id": "source.hra-v1-1.male.n1247",
             "source_name": "VH_M_teeth",
             "ontology": ""
           },
           {
-            "id": "source.hra-v1-1.male.n1243",
+            "id": "source.hra-v1-1.male.n1245",
             "source_name": "VH_M_teeth_upper",
             "ontology": ""
           },
           {
-            "id": "source.hra-v1-1.male.n1244",
+            "id": "source.hra-v1-1.male.n1246",
             "source_name": "VH_M_teeth_lower",
             "ontology": ""
           }
@@ -11177,7 +11177,7 @@
           "ontology": "FMA:55021"
         },
         "male": {
-          "id": "source.hra-v1-1.male.n1242",
+          "id": "source.hra-v1-1.male.n1244",
           "source_name": "VH_M_soft_palate",
           "ontology": "FMA:55021"
         }
@@ -11245,22 +11245,22 @@
         ],
         "male": [
           {
-            "id": "source.hra-v1-1.male.n1205",
+            "id": "source.hra-v1-1.male.n1207",
             "source_name": "VH_M_pharyngeal_constrictors",
             "ontology": ""
           },
           {
-            "id": "source.hra-v1-1.male.n1202",
+            "id": "source.hra-v1-1.male.n1204",
             "source_name": "VH_M_superior_pharyngeal_constrictor",
             "ontology": ""
           },
           {
-            "id": "source.hra-v1-1.male.n1203",
+            "id": "source.hra-v1-1.male.n1205",
             "source_name": "VH_M_middle_pharyngeal_constrictor",
             "ontology": ""
           },
           {
-            "id": "source.hra-v1-1.male.n1204",
+            "id": "source.hra-v1-1.male.n1206",
             "source_name": "VH_M_inferior_pharyngeal_constrictor",
             "ontology": ""
           }
@@ -11502,12 +11502,12 @@
         ],
         "male": [
           {
-            "id": "source.hra-v1-1.male.n1206",
+            "id": "source.hra-v1-1.male.n1208",
             "source_name": "VH_M_pectoralis_major_L",
             "ontology": ""
           },
           {
-            "id": "source.hra-v1-1.male.n1207",
+            "id": "source.hra-v1-1.male.n1209",
             "source_name": "VH_M_pectoralis_major_R",
             "ontology": ""
           }
@@ -11724,12 +11724,12 @@
         ],
         "male": [
           {
-            "id": "source.hra-v1-1.male.n1212",
+            "id": "source.hra-v1-1.male.n1214",
             "source_name": "VH_M_trapezius_L",
             "ontology": ""
           },
           {
-            "id": "source.hra-v1-1.male.n1213",
+            "id": "source.hra-v1-1.male.n1215",
             "source_name": "VH_M_trapezius_R",
             "ontology": ""
           }
@@ -11772,6 +11772,18 @@
           {
             "id": "source.hra-v1-1.female.n1200",
             "source_name": "VH_F_gluteus_maximus_R",
+            "ontology": "FMA:22328"
+          }
+        ],
+        "male": [
+          {
+            "id": "source.hra-v1-1.male.n1171",
+            "source_name": "VH_M_gluteus_maximus_L",
+            "ontology": "FMA:22329"
+          },
+          {
+            "id": "source.hra-v1-1.male.n1172",
+            "source_name": "VH_M_gluteus_maximus_R",
             "ontology": "FMA:22328"
           }
         ]
@@ -12144,122 +12156,122 @@
         ],
         "male": [
           {
-            "id": "source.hra-v1-1.male.n1272",
+            "id": "source.hra-v1-1.male.n1274",
             "source_name": "VH_M_intervertebral_discs",
             "ontology": ""
           },
           {
-            "id": "source.hra-v1-1.male.n1249",
+            "id": "source.hra-v1-1.male.n1251",
             "source_name": "VH_M_intervertebral_disc_C2_C3",
             "ontology": ""
           },
           {
-            "id": "source.hra-v1-1.male.n1250",
+            "id": "source.hra-v1-1.male.n1252",
             "source_name": "VH_M_intervertebral_disc_C3_C4",
             "ontology": ""
           },
           {
-            "id": "source.hra-v1-1.male.n1251",
+            "id": "source.hra-v1-1.male.n1253",
             "source_name": "VH_M_intervertebral_disc_C4_C5",
             "ontology": ""
           },
           {
-            "id": "source.hra-v1-1.male.n1252",
+            "id": "source.hra-v1-1.male.n1254",
             "source_name": "VH_M_intervertebral_disc_C5_C6",
             "ontology": ""
           },
           {
-            "id": "source.hra-v1-1.male.n1253",
+            "id": "source.hra-v1-1.male.n1255",
             "source_name": "VH_M_intervertebral_disc_C6_C7",
             "ontology": ""
           },
           {
-            "id": "source.hra-v1-1.male.n1254",
+            "id": "source.hra-v1-1.male.n1256",
             "source_name": "VH_M_intervertebral_disc_C7_T1",
             "ontology": ""
           },
           {
-            "id": "source.hra-v1-1.male.n1255",
+            "id": "source.hra-v1-1.male.n1257",
             "source_name": "VH_M_intervertebral_disc_T1_T2",
             "ontology": ""
           },
           {
-            "id": "source.hra-v1-1.male.n1256",
+            "id": "source.hra-v1-1.male.n1258",
             "source_name": "VH_M_intervertebral_disc_T2_T3",
             "ontology": ""
           },
           {
-            "id": "source.hra-v1-1.male.n1257",
+            "id": "source.hra-v1-1.male.n1259",
             "source_name": "VH_M_intervertebral_disc_T3_T4",
             "ontology": ""
           },
           {
-            "id": "source.hra-v1-1.male.n1258",
+            "id": "source.hra-v1-1.male.n1260",
             "source_name": "VH_M_intervertebral_disc_T4_T5",
             "ontology": ""
           },
           {
-            "id": "source.hra-v1-1.male.n1259",
+            "id": "source.hra-v1-1.male.n1261",
             "source_name": "VH_M_intervertebral_disc_T5_T6",
             "ontology": ""
           },
           {
-            "id": "source.hra-v1-1.male.n1260",
+            "id": "source.hra-v1-1.male.n1262",
             "source_name": "VH_M_intervertebral_disc_T6_T7",
             "ontology": ""
           },
           {
-            "id": "source.hra-v1-1.male.n1261",
+            "id": "source.hra-v1-1.male.n1263",
             "source_name": "VH_M_intervertebral_disc_T7_T8",
             "ontology": ""
           },
           {
-            "id": "source.hra-v1-1.male.n1262",
+            "id": "source.hra-v1-1.male.n1264",
             "source_name": "VH_M_intervertebral_disc_T8_T9",
             "ontology": ""
           },
           {
-            "id": "source.hra-v1-1.male.n1263",
+            "id": "source.hra-v1-1.male.n1265",
             "source_name": "VH_M_intervertebral_disc_T9_T10",
             "ontology": ""
           },
           {
-            "id": "source.hra-v1-1.male.n1264",
+            "id": "source.hra-v1-1.male.n1266",
             "source_name": "VH_M_intervertebral_disc_T10_T11",
             "ontology": ""
           },
           {
-            "id": "source.hra-v1-1.male.n1265",
+            "id": "source.hra-v1-1.male.n1267",
             "source_name": "VH_M_intervertebral_disc_T11_T12",
             "ontology": ""
           },
           {
-            "id": "source.hra-v1-1.male.n1266",
+            "id": "source.hra-v1-1.male.n1268",
             "source_name": "VH_M_intervertebral_disc_T12_L1",
             "ontology": ""
           },
           {
-            "id": "source.hra-v1-1.male.n1267",
+            "id": "source.hra-v1-1.male.n1269",
             "source_name": "VH_M_intervertebral_disc_L1_L2",
             "ontology": ""
           },
           {
-            "id": "source.hra-v1-1.male.n1268",
+            "id": "source.hra-v1-1.male.n1270",
             "source_name": "VH_M_intervertebral_disc_L2_L3",
             "ontology": ""
           },
           {
-            "id": "source.hra-v1-1.male.n1269",
+            "id": "source.hra-v1-1.male.n1271",
             "source_name": "VH_M_intervertebral_disc_L3_L4",
             "ontology": ""
           },
           {
-            "id": "source.hra-v1-1.male.n1270",
+            "id": "source.hra-v1-1.male.n1272",
             "source_name": "VH_M_intervertebral_disc_L4_L5",
             "ontology": ""
           },
           {
-            "id": "source.hra-v1-1.male.n1271",
+            "id": "source.hra-v1-1.male.n1273",
             "source_name": "VH_M_intervertebral_disc_L5_S1",
             "ontology": ""
           }
@@ -12574,12 +12586,12 @@
         ],
         "male": [
           {
-            "id": "source.hra-v1-1.male.n1171",
+            "id": "source.hra-v1-1.male.n1173",
             "source_name": "VH_M_gluteus_medius_L",
             "ontology": "FMA:22331"
           },
           {
-            "id": "source.hra-v1-1.male.n1172",
+            "id": "source.hra-v1-1.male.n1174",
             "source_name": "VH_M_gluteus_medius_R",
             "ontology": "FMA:22330"
           }
@@ -12629,12 +12641,12 @@
         ],
         "male": [
           {
-            "id": "source.hra-v1-1.male.n1173",
+            "id": "source.hra-v1-1.male.n1175",
             "source_name": "VH_M_gluteus_minimus_L",
             "ontology": "FMA:22333"
           },
           {
-            "id": "source.hra-v1-1.male.n1174",
+            "id": "source.hra-v1-1.male.n1176",
             "source_name": "VH_M_gluteus_minimus_R",
             "ontology": "FMA:22332"
           }
@@ -12688,17 +12700,17 @@
         ],
         "male": [
           {
-            "id": "source.hra-v1-1.male.n1178",
+            "id": "source.hra-v1-1.male.n1180",
             "source_name": "VH_M_iliopsoas",
             "ontology": ""
           },
           {
-            "id": "source.hra-v1-1.male.n1176",
+            "id": "source.hra-v1-1.male.n1178",
             "source_name": "VH_M_iliopsoas_L",
             "ontology": "FMA:64920"
           },
           {
-            "id": "source.hra-v1-1.male.n1177",
+            "id": "source.hra-v1-1.male.n1179",
             "source_name": "VH_M_iliopsoas_R",
             "ontology": "FMA:64919"
           }
@@ -12762,17 +12774,17 @@
         ],
         "male": [
           {
-            "id": "source.hra-v1-1.male.n1181",
+            "id": "source.hra-v1-1.male.n1183",
             "source_name": "VH_M_deep_back_muscles",
             "ontology": ""
           },
           {
-            "id": "source.hra-v1-1.male.n1179",
+            "id": "source.hra-v1-1.male.n1181",
             "source_name": "VH_M_deep_back_muscles_L",
             "ontology": ""
           },
           {
-            "id": "source.hra-v1-1.male.n1180",
+            "id": "source.hra-v1-1.male.n1182",
             "source_name": "VH_M_deep_back_muscles_R",
             "ontology": ""
           }
@@ -12906,47 +12918,47 @@
         ],
         "male": [
           {
-            "id": "source.hra-v1-1.male.n1191",
+            "id": "source.hra-v1-1.male.n1193",
             "source_name": "VH_M_muscles_of_mastication",
             "ontology": ""
           },
           {
-            "id": "source.hra-v1-1.male.n1183",
+            "id": "source.hra-v1-1.male.n1185",
             "source_name": "VH_M_masseter_L",
             "ontology": ""
           },
           {
-            "id": "source.hra-v1-1.male.n1184",
+            "id": "source.hra-v1-1.male.n1186",
             "source_name": "VH_M_masseter_R",
             "ontology": ""
           },
           {
-            "id": "source.hra-v1-1.male.n1185",
+            "id": "source.hra-v1-1.male.n1187",
             "source_name": "VH_M_temporalis_L",
             "ontology": ""
           },
           {
-            "id": "source.hra-v1-1.male.n1186",
+            "id": "source.hra-v1-1.male.n1188",
             "source_name": "VH_M_temporalis_R",
             "ontology": ""
           },
           {
-            "id": "source.hra-v1-1.male.n1187",
+            "id": "source.hra-v1-1.male.n1189",
             "source_name": "VH_M_medial_pterygoid_L",
             "ontology": ""
           },
           {
-            "id": "source.hra-v1-1.male.n1188",
+            "id": "source.hra-v1-1.male.n1190",
             "source_name": "VH_M_medial_pterygoid_R",
             "ontology": ""
           },
           {
-            "id": "source.hra-v1-1.male.n1189",
+            "id": "source.hra-v1-1.male.n1191",
             "source_name": "VH_M_lateral_pterygoid_L",
             "ontology": ""
           },
           {
-            "id": "source.hra-v1-1.male.n1190",
+            "id": "source.hra-v1-1.male.n1192",
             "source_name": "VH_M_lateral_pterygoid_R",
             "ontology": ""
           }
@@ -13033,32 +13045,32 @@
         ],
         "male": [
           {
-            "id": "source.hra-v1-1.male.n1195",
+            "id": "source.hra-v1-1.male.n1197",
             "source_name": "VH_M_anterior_scalene_L",
             "ontology": ""
           },
           {
-            "id": "source.hra-v1-1.male.n1196",
+            "id": "source.hra-v1-1.male.n1198",
             "source_name": "VH_M_anterior_scalene_R",
             "ontology": ""
           },
           {
-            "id": "source.hra-v1-1.male.n1197",
+            "id": "source.hra-v1-1.male.n1199",
             "source_name": "VH_M_middle_scalene_L",
             "ontology": ""
           },
           {
-            "id": "source.hra-v1-1.male.n1198",
+            "id": "source.hra-v1-1.male.n1200",
             "source_name": "VH_M_middle_scalene_R",
             "ontology": ""
           },
           {
-            "id": "source.hra-v1-1.male.n1199",
+            "id": "source.hra-v1-1.male.n1201",
             "source_name": "VH_M_posterior_scalene_L",
             "ontology": ""
           },
           {
-            "id": "source.hra-v1-1.male.n1200",
+            "id": "source.hra-v1-1.male.n1202",
             "source_name": "VH_M_posterior_scalene_R",
             "ontology": ""
           }
@@ -13096,12 +13108,12 @@
         ],
         "male": [
           {
-            "id": "source.hra-v1-1.male.n1215",
+            "id": "source.hra-v1-1.male.n1217",
             "source_name": "VH_M_rectus_abdominis_L",
             "ontology": ""
           },
           {
-            "id": "source.hra-v1-1.male.n1216",
+            "id": "source.hra-v1-1.male.n1218",
             "source_name": "VH_M_rectus_abdominis_R",
             "ontology": ""
           }
@@ -13160,22 +13172,22 @@
         ],
         "male": [
           {
-            "id": "source.hra-v1-1.male.n1217",
+            "id": "source.hra-v1-1.male.n1219",
             "source_name": "VH_M_external_oblique_L",
             "ontology": ""
           },
           {
-            "id": "source.hra-v1-1.male.n1218",
+            "id": "source.hra-v1-1.male.n1220",
             "source_name": "VH_M_external_oblique_R",
             "ontology": ""
           },
           {
-            "id": "source.hra-v1-1.male.n1219",
+            "id": "source.hra-v1-1.male.n1221",
             "source_name": "VH_M_internal_oblique_L",
             "ontology": ""
           },
           {
-            "id": "source.hra-v1-1.male.n1220",
+            "id": "source.hra-v1-1.male.n1222",
             "source_name": "VH_M_internal_oblique_R",
             "ontology": ""
           }
@@ -13218,17 +13230,17 @@
         ],
         "male": [
           {
-            "id": "source.hra-v1-1.male.n1224",
+            "id": "source.hra-v1-1.male.n1226",
             "source_name": "VH_M_quadratus_lumborum",
             "ontology": ""
           },
           {
-            "id": "source.hra-v1-1.male.n1222",
+            "id": "source.hra-v1-1.male.n1224",
             "source_name": "VH_M_quadratus_lumborum_L",
             "ontology": ""
           },
           {
-            "id": "source.hra-v1-1.male.n1223",
+            "id": "source.hra-v1-1.male.n1225",
             "source_name": "VH_M_quadratus_lumborum_R",
             "ontology": ""
           }
@@ -13266,12 +13278,12 @@
         ],
         "male": [
           {
-            "id": "source.hra-v1-1.male.n1210",
+            "id": "source.hra-v1-1.male.n1212",
             "source_name": "VH_M_latissimus_dorsi_L",
             "ontology": ""
           },
           {
-            "id": "source.hra-v1-1.male.n1211",
+            "id": "source.hra-v1-1.male.n1213",
             "source_name": "VH_M_latissimus_dorsi_R",
             "ontology": ""
           }
@@ -13320,12 +13332,12 @@
         ],
         "male": [
           {
-            "id": "source.hra-v1-1.male.n1208",
+            "id": "source.hra-v1-1.male.n1210",
             "source_name": "VH_M_serratus_anterior_L",
             "ontology": ""
           },
           {
-            "id": "source.hra-v1-1.male.n1209",
+            "id": "source.hra-v1-1.male.n1211",
             "source_name": "VH_M_serratus_anterior_R",
             "ontology": ""
           }
@@ -13352,12 +13364,12 @@
       "geometry": {
         "male": [
           {
-            "id": "source.hra-v1-1.male.n1193",
+            "id": "source.hra-v1-1.male.n1195",
             "source_name": "VH_M_sternocleidomastoid_L",
             "ontology": ""
           },
           {
-            "id": "source.hra-v1-1.male.n1194",
+            "id": "source.hra-v1-1.male.n1196",
             "source_name": "VH_M_sternocleidomastoid_R",
             "ontology": ""
           }
@@ -13398,17 +13410,17 @@
         ],
         "male": [
           {
-            "id": "source.hra-v1-1.male.n1233",
+            "id": "source.hra-v1-1.male.n1235",
             "source_name": "VH_M_levator_scapulae",
             "ontology": ""
           },
           {
-            "id": "source.hra-v1-1.male.n1231",
+            "id": "source.hra-v1-1.male.n1233",
             "source_name": "VH_M_levator_scapulae_L",
             "ontology": ""
           },
           {
-            "id": "source.hra-v1-1.male.n1232",
+            "id": "source.hra-v1-1.male.n1234",
             "source_name": "VH_M_levator_scapulae_R",
             "ontology": ""
           }
@@ -13459,27 +13471,27 @@
         ],
         "male": [
           {
-            "id": "source.hra-v1-1.male.n1238",
+            "id": "source.hra-v1-1.male.n1240",
             "source_name": "VH_M_infrahyoid_muscles",
             "ontology": ""
           },
           {
-            "id": "source.hra-v1-1.male.n1234",
+            "id": "source.hra-v1-1.male.n1236",
             "source_name": "VH_M_sterno_thyroid_L",
             "ontology": ""
           },
           {
-            "id": "source.hra-v1-1.male.n1235",
+            "id": "source.hra-v1-1.male.n1237",
             "source_name": "VH_M_sterno_thyroid_R",
             "ontology": ""
           },
           {
-            "id": "source.hra-v1-1.male.n1236",
+            "id": "source.hra-v1-1.male.n1238",
             "source_name": "VH_M_thyrohyoid_L",
             "ontology": ""
           },
           {
-            "id": "source.hra-v1-1.male.n1237",
+            "id": "source.hra-v1-1.male.n1239",
             "source_name": "VH_M_thyrohyoid_R",
             "ontology": ""
           }
@@ -13520,17 +13532,17 @@
         ],
         "male": [
           {
-            "id": "source.hra-v1-1.male.n1241",
+            "id": "source.hra-v1-1.male.n1243",
             "source_name": "VH_M_prevertebral_muscles",
             "ontology": ""
           },
           {
-            "id": "source.hra-v1-1.male.n1239",
+            "id": "source.hra-v1-1.male.n1241",
             "source_name": "VH_M_prevertebral_muscles_L",
             "ontology": ""
           },
           {
-            "id": "source.hra-v1-1.male.n1240",
+            "id": "source.hra-v1-1.male.n1242",
             "source_name": "VH_M_prevertebral_muscles_R",
             "ontology": ""
           }
@@ -13605,17 +13617,17 @@
         ],
         "male": [
           {
-            "id": "source.hra-v1-1.male.n1248",
+            "id": "source.hra-v1-1.male.n1250",
             "source_name": "VH_M_internal_jugular_veins",
             "ontology": ""
           },
           {
-            "id": "source.hra-v1-1.male.n1246",
+            "id": "source.hra-v1-1.male.n1248",
             "source_name": "VH_M_internal_jugular_vein_L",
             "ontology": ""
           },
           {
-            "id": "source.hra-v1-1.male.n1247",
+            "id": "source.hra-v1-1.male.n1249",
             "source_name": "VH_M_internal_jugular_vein_R",
             "ontology": ""
           }

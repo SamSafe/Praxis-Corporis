@@ -244,14 +244,14 @@
     "note": "Source node counts are not verified anatomical coverage or clinical review."
   },
   "male": {
-    "sha256": "ecc4ab44d2d65fc0f30d5b43e0720a1109f395174b454522a305cc0fe77794ac",
-    "bytes": 104473032,
+    "sha256": "254a70d242c0ae4f9a9cdf78137d2f2c8408450b6e674de36f36dce727ce3ff6",
+    "bytes": 104763052,
     "generator": "babylon.js glTF exporter for Autodesk MAYA 2022.2 v20211115.1",
     "anatomy_root": 115,
-    "total_nodes": 1273,
-    "anatomy_nodes": 1158,
-    "anatomy_mesh_nodes": 963,
-    "anatomy_triangles": 4445256,
+    "total_nodes": 1275,
+    "anatomy_nodes": 1160,
+    "anatomy_mesh_nodes": 965,
+    "anatomy_triangles": 4457256,
     "excluded_nodes": 115,
     "systems": [
       {
@@ -356,8 +356,8 @@
       },
       {
         "source_name": "VH_M_gluteal_muscles",
-        "mesh_nodes": 4,
-        "triangles": 24000
+        "mesh_nodes": 6,
+        "triangles": 36000
       },
       {
         "source_name": "VH_M_iliopsoas",

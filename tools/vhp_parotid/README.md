@@ -47,6 +47,7 @@ byte, restore their committed GLBs from `assets/vhp-ct/` into the parts folder b
 | Join one structure traced on two volumes (third round: the trapezius) | `union.py OUT MASK MASK...` | one mask on the first mask's voxel size |
 | Refit superficial parts by the skin around them (third round) | `skin_fit.py VOLUMES BASE_FIT SKIN.npz OUT.json MASKS [NEAR_MM] [--scale]`; list the fits in `<body>-refits.json` (`{"mask": {"fit": FIT.json, "mask": MASK.nii.gz}}`) before `build_body_parts.py` | fit JSON per pair or side |
 | Intervertebral discs (fourth round) | `TotalSegmentator -ta vertebrae_body` on the 0-330, 230-630 and 480-860 sections, merged with `merge.py` into `seg-<body>/discs`; then `discs.py DISC_MASK <body>-fit-spine.json <body>-anchors.npz seg-<body>/disc-levels` before `build_body_parts.py` | one mask per level, named by the body's vertebrae |
+| Join the leg pass (fifth round: the male gluteus maximus) | `build_region.py ct-male male-sec-680-1100-legs.nii.gz 680 1100 1.5 --legs`, `TotalSegmentator --roi_subset` on it, then copy the masks to use into `seg-<body>/legs/merged` (`build/parotid-work/run_legs.ps1`) | masks that replace the first-pass ones |
 | Mesh (called by the above) | `mesh.py` | labelled GLB |
 | Check against skin and organs | `check.py` | outside-skin and overlap shares |
 | Check renders | `render.py` | PNG |

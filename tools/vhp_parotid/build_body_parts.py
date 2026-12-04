@@ -184,14 +184,26 @@ def refit(p):
     return (mask, *p[1:5], str((work / r["fit"]).resolve()))
 
 
+# Fifth round: a mask in seg-<body>/legs/merged was traced on a volume joined across the
+# first pass and the leg pass (build_region.py --legs) and replaces the first-pass mask
+# that the pass's end cuts off (the male gluteus maximus). It keeps its group's fit.
+legs = seg / "legs" / "merged"
+
+
+def joined(p):
+    q = legs / f"{p[0]}.nii.gz"
+    return (str(q.resolve())[:-len(".nii.gz")], *p[1:]) if q.exists() else p
+
+
 manifest = {}
 for group, (region, parts, *where) in groups.items():
     folder = where[0] if where else merged
     if group in skip:
         print(f"[{group}] skipped after review"); continue
     parts = [p for p in parts if p[0] not in skip]
-    names = {refit(p)[0]: p[0] for p in parts}  # traced mask name for the manifest
-    parts = [refit(p) for p in parts]
+    placed = [refit(p) if p[0] in refits else joined(p) for p in parts]
+    names = {q[0]: p[0] for p, q in zip(parts, placed)}  # traced mask name for the manifest
+    parts = placed
     parts = [p for p in parts if (pathlib.Path(p[0] + ".nii.gz").exists() if pathlib.Path(p[0]).is_absolute() else present(p[0], folder))]
     if any(len(p) > 5 and not pathlib.Path(p[5]).exists() for p in parts):
         print(f"[{group}] needs shoulder_fit.py first"); continue

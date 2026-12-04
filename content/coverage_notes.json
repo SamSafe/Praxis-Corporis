@@ -285,11 +285,11 @@
       "label": "Gluteal muscles (Visible Human CT)",
       "roots": {
         "female": "source.hra-v1-1.female.n1205",
-        "male": "source.hra-v1-1.male.n1175"
+        "male": "source.hra-v1-1.male.n1177"
       },
       "supplied": {
         "female": "Gluteus maximus, medius and minimus on both sides, traced from the Visible Human female CT and fitted to this body's hip bones, sacrum and lumbar spine.",
-        "male": "Gluteus medius and minimus on both sides, traced from the Visible Human male CT. Gluteus maximus is left out: the male scan's first pass ends before the muscle does."
+        "male": "Gluteus maximus, medius and minimus on both sides, traced from the Visible Human male CT and fitted to this body's hip bones, sacrum and lumbar spine. The gluteus maximus was traced on a volume joined across the scan's first pass and its leg pass, because the first pass ends before the muscle does."
       },
       "gaps": "Approximate outer surfaces; no tendons or attachments."
     },
@@ -298,7 +298,7 @@
       "label": "Iliopsoas muscles (Visible Human CT)",
       "roots": {
         "female": "source.hra-v1-1.female.n1208",
-        "male": "source.hra-v1-1.male.n1178"
+        "male": "source.hra-v1-1.male.n1180"
       },
       "supplied": {
         "female": "Left and right iliopsoas, traced from the Visible Human female CT and fitted to this body's hip bones, sacrum and lumbar spine.",
@@ -311,7 +311,7 @@
       "label": "Deep back muscles (Visible Human CT)",
       "roots": {
         "female": "source.hra-v1-1.female.n1211",
-        "male": "source.hra-v1-1.male.n1181"
+        "male": "source.hra-v1-1.male.n1183"
       },
       "supplied": {
         "female": "The deep muscles along each side of the spine (erector spinae and transversospinalis groups), traced from the Visible Human female CT and fitted to this body's vertebrae.",
@@ -337,7 +337,7 @@
       "label": "Tongue (Visible Human CT)",
       "roots": {
         "female": "source.hra-v1-1.female.n1215",
-        "male": "source.hra-v1-1.male.n1182"
+        "male": "source.hra-v1-1.male.n1184"
       },
       "supplied": {
         "female": "The tongue, traced from the Visible Human female head CT and fitted to this body's eyes and neck vertebrae.",
@@ -350,7 +350,7 @@
       "label": "Muscles of mastication (Visible Human CT)",
       "roots": {
         "female": "source.hra-v1-1.female.n1224",
-        "male": "source.hra-v1-1.male.n1191"
+        "male": "source.hra-v1-1.male.n1193"
       },
       "supplied": {
         "female": "Masseter, temporalis and medial and lateral pterygoid muscles on both sides, traced from the Visible Human female head CT and fitted to this body's eyes and neck vertebrae. Each temporalis is placed by a fit of the scan's skin around it to this body's skin.",
@@ -363,7 +363,7 @@
       "label": "Mandible (Visible Human CT)",
       "roots": {
         "female": "source.hra-v1-1.female.n1225",
-        "male": "source.hra-v1-1.male.n1192"
+        "male": "source.hra-v1-1.male.n1194"
       },
       "supplied": {
         "female": "The mandible, traced from the Visible Human female head CT and fitted to this body's eyes and neck vertebrae.",
@@ -376,7 +376,7 @@
       "label": "Neck muscles (Visible Human CT)",
       "roots": {
         "female": "source.hra-v1-1.female.n1232",
-        "male": "source.hra-v1-1.male.n1201"
+        "male": "source.hra-v1-1.male.n1203"
       },
       "supplied": {
         "female": "Anterior, middle and posterior scalene muscles on both sides, traced from the Visible Human female CT. Sternocleidomastoid is left out: fitted by the skin around each side, the two muscles cross at the sternum, and one fit for both leaves the right side 36% outside this body's skin.",
@@ -389,7 +389,7 @@
       "label": "Pharyngeal constrictor muscles (Visible Human CT)",
       "roots": {
         "female": "source.hra-v1-1.female.n1234",
-        "male": "source.hra-v1-1.male.n1205"
+        "male": "source.hra-v1-1.male.n1207"
       },
       "supplied": {
         "female": "The inferior pharyngeal constrictor, traced from the Visible Human female CT. The superior and middle constrictors traced only as fragments and are left out.",
@@ -415,7 +415,7 @@
       "label": "Chest and back muscles (Visible Human CT)",
       "roots": {
         "female": "source.hra-v1-1.female.n1244",
-        "male": "source.hra-v1-1.male.n1214"
+        "male": "source.hra-v1-1.male.n1216"
       },
       "supplied": {
         "female": "Pectoralis major, serratus anterior, latissimus dorsi and trapezius on both sides, traced from the Visible Human female CT and fitted to this body's spine, lungs, heart and windpipe. Pectoralis major and trapezius are placed by one fit of the scan's skin around each pair to this body's skin; the trapezius joins its upper part, traced on the head-and-neck scan, and its lower part, traced on the trunk.",
@@ -428,7 +428,7 @@
       "label": "Abdominal wall muscles (Visible Human CT)",
       "roots": {
         "female": "source.hra-v1-1.female.n1251",
-        "male": "source.hra-v1-1.male.n1221"
+        "male": "source.hra-v1-1.male.n1223"
       },
       "supplied": {
         "female": "Rectus abdominis and external and internal oblique muscles on both sides, traced from the Visible Human female CT and fitted to this body's abdominal organs and lower spine.",
@@ -441,7 +441,7 @@
       "label": "Quadratus lumborum muscles (Visible Human CT)",
       "roots": {
         "female": "source.hra-v1-1.female.n1254",
-        "male": "source.hra-v1-1.male.n1224"
+        "male": "source.hra-v1-1.male.n1226"
       },
       "supplied": {
         "female": "Left and right quadratus lumborum, traced from the Visible Human female CT and fitted to this body's vertebrae.",
@@ -454,7 +454,7 @@
       "label": "Diaphragm (Visible Human CT)",
       "roots": {
         "female": "source.hra-v1-1.female.n1255",
-        "male": "source.hra-v1-1.male.n1225"
+        "male": "source.hra-v1-1.male.n1227"
       },
       "supplied": {
         "female": "The diaphragm, taken from the Visible Human female CT as the sheet where the traced chest and abdominal cavities meet, and fitted to this body's abdominal organs.",
@@ -467,7 +467,7 @@
       "label": "Shoulder girdle (Visible Human CT)",
       "roots": {
         "female": "source.hra-v1-1.female.n1260",
-        "male": "source.hra-v1-1.male.n1230"
+        "male": "source.hra-v1-1.male.n1232"
       },
       "supplied": {
         "female": "Left and right scapulae and clavicles, traced from the Visible Human female CT and placed by a per-side fit of the scan's skin around each shoulder to this body's skin.",
@@ -506,7 +506,7 @@
       "label": "Levator scapulae (Visible Human CT)",
       "roots": {
         "female": "source.hra-v1-1.female.n1266",
-        "male": "source.hra-v1-1.male.n1233"
+        "male": "source.hra-v1-1.male.n1235"
       },
       "supplied": {
         "female": "Left and right levator scapulae, traced from the Visible Human female head-and-neck CT and fitted to this body's eyes and neck vertebrae.",
@@ -519,7 +519,7 @@
       "label": "Infrahyoid muscles (Visible Human CT)",
       "roots": {
         "female": "source.hra-v1-1.female.n1271",
-        "male": "source.hra-v1-1.male.n1238"
+        "male": "source.hra-v1-1.male.n1240"
       },
       "supplied": {
         "female": "Sternothyroid and thyrohyoid on both sides, traced from the Visible Human female head-and-neck CT.",
@@ -532,7 +532,7 @@
       "label": "Prevertebral muscles (Visible Human CT)",
       "roots": {
         "female": "source.hra-v1-1.female.n1274",
-        "male": "source.hra-v1-1.male.n1241"
+        "male": "source.hra-v1-1.male.n1243"
       },
       "supplied": {
         "female": "The prevertebral muscles on each side (longus colli and longus capitis together), traced from the Visible Human female head-and-neck CT.",
@@ -558,7 +558,7 @@
       "label": "Soft palate (Visible Human CT)",
       "roots": {
         "female": "source.hra-v1-1.female.n1278",
-        "male": "source.hra-v1-1.male.n1242"
+        "male": "source.hra-v1-1.male.n1244"
       },
       "supplied": {
         "female": "The soft palate, traced from the Visible Human female head CT and fitted to this body's eyes and neck vertebrae.",
@@ -571,7 +571,7 @@
       "label": "Teeth (Visible Human CT)",
       "roots": {
         "female": "source.hra-v1-1.female.n1280",
-        "male": "source.hra-v1-1.male.n1245"
+        "male": "source.hra-v1-1.male.n1247"
       },
       "supplied": {
         "female": "The lower teeth, traced together from the Visible Human female head CT. The upper teeth are not supplied: the scan's field of view cuts them off.",
@@ -584,7 +584,7 @@
       "label": "Internal jugular veins (Visible Human CT)",
       "roots": {
         "female": "source.hra-v1-1.female.n1283",
-        "male": "source.hra-v1-1.male.n1248"
+        "male": "source.hra-v1-1.male.n1250"
       },
       "supplied": {
         "female": "Left and right internal jugular veins, traced from the Visible Human female head-and-neck CT and fitted to this body's eyes and neck vertebrae.",
@@ -610,7 +610,7 @@
       "label": "Intervertebral discs (Visible Human CT)",
       "roots": {
         "female": "source.hra-v1-1.female.n1311",
-        "male": "source.hra-v1-1.male.n1272"
+        "male": "source.hra-v1-1.male.n1274"
       },
       "supplied": {
         "female": "24 intervertebral discs, C2-C3 to L6-S1, traced from the Visible Human female CT and fitted to this body's spine; each is named by this body's vertebrae above and below it (this body has six lumbar vertebrae).",

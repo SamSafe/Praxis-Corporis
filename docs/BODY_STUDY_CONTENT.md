@@ -736,6 +736,19 @@ for them to be replaced where possible.
   offers 246, the male 232 and the complete male body 202. The review packet below
   covers this revision (build `52e90bb`).
 
+## Revision 21: the male gluteus maximus
+
+Added 2026-12-03 as `body-study-21-draft`, with the fifth tracing round
+([audit](audit/VHP_CT_PARTS.md#fifth-round-the-male-gluteus-maximus)).
+
+- **Existing card on new parts:** the gluteus-maximus card now shows the traced muscle
+  on the male HRA body too, both sides. It was traced on a volume joined across the
+  male scan's first pass and its leg pass. Its text is unchanged.
+- **Conditions:** none depends on the card, so the bodies still offer 110 female and
+  102 male conditions. No condition text changed.
+- **IDs:** the male catalogue IDs from `n1171` on move by two; card mappings and
+  coverage roots follow them. Female IDs are unchanged.
+
 ## Deliberate limits
 
 - **Sources (revision 1).** Claims come only from NIH pages: NHLBI, NIDDK, NICHD and NCI SEER
