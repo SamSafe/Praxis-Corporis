@@ -843,17 +843,16 @@ an ancestor.
   samples, so they have no cards. (An earlier version of this note also listed
   the brain; the samples do include it, and revision 2 adds brain cards.)
 - **Review packet.** The [content-review packet](CONTENT_REVIEW_PACKET.md) now
-  covers build `2f22259` (revision `body-study-21-draft`, all 247 cards and 271
+  covers build `ed60167` (revision `body-study-23-draft`, all 260 cards and 271
   conditions, with each card's parts listed for the female, male and complete
-  bodies, and a 519-row results template).
-  - The earlier `52e90bb` (revision 20), `57b1a1a` (revision 19) and `853a6bb`
-    (revision 17, 173 conditions) packets are kept in `docs/reviews/`. This packet's
-    text differs from the `52e90bb` one only in the gluteus-maximus card, which now
-    lists its parts on the male body; no card or condition text changed.
+  bodies, and a 532-row results template).
+  - The earlier `2f22259` (revision 21), `52e90bb` (revision 20), `57b1a1a`
+    (revision 19) and `853a6bb` (revision 17, 173 conditions) packets are kept in
+    `docs/reviews/`. This packet adds the 13 revision-23 cards; otherwise it differs
+    from the `2f22259` one only in the parts each card lists (revisions 22 and 23). No
+    earlier card or condition text changed.
   - Regenerate the packet with `tools/build_review_packet.py` after any later
-    content or geometry change. Revision 22 changes only which parts each card
-    lists, so the next verified build's packet will pick it up. Revision 23 adds 13
-    cards that the packet does not yet include.
+    content or geometry change.
 
 ## Sources
 
