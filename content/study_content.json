@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "revision": "body-study-21-draft",
+  "revision": "body-study-22-draft",
   "review_status": "draft",
   "expert_review": "pending",
   "scope": "Private draft explanations covering the chest, abdomen, pelvis, brain, eyes, knees and skin, including selected vessels, kidney interior, intestines, airways, bone tissue, the lymphatic system, deep brain nuclei and the vertebral regions. General anatomy is separate from completeness and accuracy of the supplied source meshes. No source illustrations or video are reused.",
@@ -2193,16 +2193,40 @@
       "expert_review": "pending",
       "human_source_review": "pending",
       "geometry": {
-        "female": {
-          "id": "source.hra-v1-1.female.n750",
-          "source_name": "VH_F_inferior_vena_cava",
-          "ontology": ""
-        },
-        "male": {
-          "id": "source.hra-v1-1.male.n257",
-          "source_name": "VH_M_inferior_vena_cava",
-          "ontology": ""
-        }
+        "female": [
+          {
+            "id": "source.hra-v1-1.female.n750",
+            "source_name": "VH_F_inferior_vena_cava",
+            "ontology": ""
+          },
+          {
+            "id": "source.hra-v1-1.female.n751",
+            "source_name": "VH_F_inferior_vena_cava_a",
+            "ontology": "FMA:10951"
+          },
+          {
+            "id": "source.hra-v1-1.female.n752",
+            "source_name": "VH_F_inferior_vena_cava_b",
+            "ontology": "FMA:10951"
+          }
+        ],
+        "male": [
+          {
+            "id": "source.hra-v1-1.male.n257",
+            "source_name": "VH_M_inferior_vena_cava",
+            "ontology": ""
+          },
+          {
+            "id": "source.hra-v1-1.male.n258",
+            "source_name": "VH_M_inferior_vena_cava_b",
+            "ontology": "FMA:10951"
+          },
+          {
+            "id": "source.hra-v1-1.male.n259",
+            "source_name": "VH_M_inferior_vena_cava_a",
+            "ontology": "FMA:10951"
+          }
+        ]
       }
     },
     "anatomy.pulmonary-veins": {
@@ -2219,16 +2243,60 @@
       "expert_review": "pending",
       "human_source_review": "pending",
       "geometry": {
-        "female": {
-          "id": "source.hra-v1-1.female.n734",
-          "source_name": "VH_F_pulmonary_vein",
-          "ontology": ""
-        },
-        "male": {
-          "id": "source.hra-v1-1.male.n247",
-          "source_name": "VH_M_pulmonary_vein",
-          "ontology": ""
-        },
+        "female": [
+          {
+            "id": "source.hra-v1-1.female.n734",
+            "source_name": "VH_F_pulmonary_vein",
+            "ontology": ""
+          },
+          {
+            "id": "source.hra-v1-1.female.n735",
+            "source_name": "VH_F_pulmonary_vein_L_sup",
+            "ontology": "FMA:49916"
+          },
+          {
+            "id": "source.hra-v1-1.female.n736",
+            "source_name": "VH_F_pulmonary_vein_R_inf",
+            "ontology": "FMA:49913"
+          },
+          {
+            "id": "source.hra-v1-1.female.n737",
+            "source_name": "VH_F_pulmonary_vein_R_sup",
+            "ontology": "FMA:49914"
+          },
+          {
+            "id": "source.hra-v1-1.female.n738",
+            "source_name": "VH_F_pulmonary_vein_L_inf",
+            "ontology": "FMA:49911"
+          }
+        ],
+        "male": [
+          {
+            "id": "source.hra-v1-1.male.n247",
+            "source_name": "VH_M_pulmonary_vein",
+            "ontology": ""
+          },
+          {
+            "id": "source.hra-v1-1.male.n248",
+            "source_name": "VH_M_pulmonary_vein_R_inf",
+            "ontology": "FMA:49911"
+          },
+          {
+            "id": "source.hra-v1-1.male.n249",
+            "source_name": "VH_M_pulmonary_vein_R_sup",
+            "ontology": "FMA:49914"
+          },
+          {
+            "id": "source.hra-v1-1.male.n250",
+            "source_name": "VH_M_pulmonary_vein_L_inf",
+            "ontology": "FMA:49913"
+          },
+          {
+            "id": "source.hra-v1-1.male.n251",
+            "source_name": "VH_M_pulmonary_vein_L_sup",
+            "ontology": "FMA:49916"
+          }
+        ],
         "bodyparts-male-complete": [
           {
             "id": "source.bodyparts3d-v4-complete.FMA49913",
@@ -2297,16 +2365,40 @@
       "expert_review": "pending",
       "human_source_review": "pending",
       "geometry": {
-        "female": {
-          "id": "source.hra-v1-1.female.n830",
-          "source_name": "VH_F_bronchi",
-          "ontology": ""
-        },
-        "male": {
-          "id": "source.hra-v1-1.male.n1040",
-          "source_name": "VH_M_bronchi",
-          "ontology": ""
-        },
+        "female": [
+          {
+            "id": "source.hra-v1-1.female.n830",
+            "source_name": "VH_F_bronchi",
+            "ontology": ""
+          },
+          {
+            "id": "source.hra-v1-1.female.n831",
+            "source_name": "VH_F_bronchi_L",
+            "ontology": ""
+          },
+          {
+            "id": "source.hra-v1-1.female.n847",
+            "source_name": "VH_F_bronchi_R",
+            "ontology": ""
+          }
+        ],
+        "male": [
+          {
+            "id": "source.hra-v1-1.male.n1040",
+            "source_name": "VH_M_bronchi",
+            "ontology": ""
+          },
+          {
+            "id": "source.hra-v1-1.male.n1041",
+            "source_name": "VH_M_bronchi_L",
+            "ontology": ""
+          },
+          {
+            "id": "source.hra-v1-1.male.n1057",
+            "source_name": "VH_M_bronchi_R",
+            "ontology": ""
+          }
+        ],
         "bodyparts-male-complete": [
           {
             "id": "source.bodyparts3d-v4-complete.FMA7396",
@@ -2364,16 +2456,30 @@
       "expert_review": "pending",
       "human_source_review": "pending",
       "geometry": {
-        "female": {
-          "id": "source.hra-v1-1.female.n498",
-          "source_name": "VH_F_gallbladder",
-          "ontology": "UBERON:0002110"
-        },
-        "male": {
-          "id": "source.hra-v1-1.male.n480",
-          "source_name": "VH_M_gallbladder",
-          "ontology": "UBERON:0002110"
-        }
+        "female": [
+          {
+            "id": "source.hra-v1-1.female.n498",
+            "source_name": "VH_F_gallbladder",
+            "ontology": "UBERON:0002110"
+          },
+          {
+            "id": "source.hra-v1-1.female.n497",
+            "source_name": "VH_F_gallbladder_",
+            "ontology": ""
+          }
+        ],
+        "male": [
+          {
+            "id": "source.hra-v1-1.male.n480",
+            "source_name": "VH_M_gallbladder",
+            "ontology": "UBERON:0002110"
+          },
+          {
+            "id": "source.hra-v1-1.male.n479",
+            "source_name": "VH_M_gallbladder_",
+            "ontology": ""
+          }
+        ]
       }
     },
     "anatomy.bile-duct.common": {
@@ -2769,16 +2875,40 @@
       "expert_review": "pending",
       "human_source_review": "pending",
       "geometry": {
-        "male": {
-          "id": "source.hra-v1-1.male.n579",
-          "source_name": "VH_M_ureter",
-          "ontology": ""
-        },
-        "female": {
-          "id": "source.hra-v1-1.female.n596",
-          "source_name": "VH_F_ureters",
-          "ontology": ""
-        },
+        "male": [
+          {
+            "id": "source.hra-v1-1.male.n579",
+            "source_name": "VH_M_ureter",
+            "ontology": ""
+          },
+          {
+            "id": "source.hra-v1-1.male.n580",
+            "source_name": "VH_M_ureter_L",
+            "ontology": "UBERON:0001223"
+          },
+          {
+            "id": "source.hra-v1-1.male.n581",
+            "source_name": "VH_M_ureter_R",
+            "ontology": "UBERON:0001222"
+          }
+        ],
+        "female": [
+          {
+            "id": "source.hra-v1-1.female.n596",
+            "source_name": "VH_F_ureters",
+            "ontology": ""
+          },
+          {
+            "id": "source.hra-v1-1.female.n597",
+            "source_name": "VH_F_left_ureter",
+            "ontology": "UBERON:0001223"
+          },
+          {
+            "id": "source.hra-v1-1.female.n598",
+            "source_name": "VH_F_right_ureter",
+            "ontology": "UBERON:0001222"
+          }
+        ],
         "bodyparts-male-complete": [
           {
             "id": "source.bodyparts3d-v4-complete.FMA15572",
@@ -2827,11 +2957,23 @@
       "expert_review": "pending",
       "human_source_review": "pending",
       "geometry": {
-        "female": {
-          "id": "source.hra-v1-1.female.n409",
-          "source_name": "VH_F_ovary",
-          "ontology": ""
-        }
+        "female": [
+          {
+            "id": "source.hra-v1-1.female.n409",
+            "source_name": "VH_F_ovary",
+            "ontology": ""
+          },
+          {
+            "id": "source.hra-v1-1.female.n410",
+            "source_name": "VH_F_left_ovary",
+            "ontology": "FMA:7214"
+          },
+          {
+            "id": "source.hra-v1-1.female.n411",
+            "source_name": "VH_F_right_ovary",
+            "ontology": "FMA:7213"
+          }
+        ]
       }
     },
     "anatomy.prostate": {
@@ -4358,6 +4500,11 @@
             "id": "source.hra-v1-1.female.n766",
             "source_name": "VH_F_pulmonary_artery_R",
             "ontology": "UBERON:0001651"
+          },
+          {
+            "id": "source.hra-v1-1.female.n763",
+            "source_name": "VH_F_pulmonary_artery",
+            "ontology": ""
           }
         ],
         "male": [
@@ -4375,6 +4522,11 @@
             "id": "source.hra-v1-1.male.n237",
             "source_name": "VH_M_pulmonary_trunk",
             "ontology": "UBERON:0002333"
+          },
+          {
+            "id": "source.hra-v1-1.male.n234",
+            "source_name": "VH_M_pulmonary_artery",
+            "ontology": ""
           }
         ],
         "bodyparts-male-complete": [
@@ -4476,6 +4628,11 @@
             "id": "source.hra-v1-1.female.n747",
             "source_name": "VH_F_small_cardiac_vein",
             "ontology": "UBERON:0035374"
+          },
+          {
+            "id": "source.hra-v1-1.female.n739",
+            "source_name": "VH_F_cardiac_vein",
+            "ontology": ""
           }
         ],
         "male": [
@@ -4508,6 +4665,11 @@
             "id": "source.hra-v1-1.male.n246",
             "source_name": "VH_M_small_cardiac_vein",
             "ontology": "UBERON:0035374"
+          },
+          {
+            "id": "source.hra-v1-1.male.n239",
+            "source_name": "VH_M_cardiac_vein",
+            "ontology": ""
           }
         ],
         "bodyparts-male-complete": [
@@ -4892,6 +5054,11 @@
             "id": "source.hra-v1-1.female.n657",
             "source_name": "VH_F_left_renal_artery",
             "ontology": "UBERON:0001186"
+          },
+          {
+            "id": "source.hra-v1-1.female.n655",
+            "source_name": "VH_F_renal_artery",
+            "ontology": ""
           }
         ],
         "male": [
@@ -4904,6 +5071,11 @@
             "id": "source.hra-v1-1.male.n207",
             "source_name": "VH_M_right_renal_artery",
             "ontology": "UBERON:0001185"
+          },
+          {
+            "id": "source.hra-v1-1.male.n205",
+            "source_name": "VH_M_renal_artery",
+            "ontology": ""
           }
         ],
         "bodyparts-male-complete": [
@@ -4945,6 +5117,11 @@
             "id": "source.hra-v1-1.female.n661",
             "source_name": "VH_F_right_renal_vein",
             "ontology": "UBERON:0001141"
+          },
+          {
+            "id": "source.hra-v1-1.female.n659",
+            "source_name": "VH_F_renal_vein",
+            "ontology": ""
           }
         ],
         "male": [
@@ -4957,6 +5134,11 @@
             "id": "source.hra-v1-1.male.n203",
             "source_name": "VH_M_renal_vein_R",
             "ontology": "UBERON:0001141"
+          },
+          {
+            "id": "source.hra-v1-1.male.n201",
+            "source_name": "VH_M_renal_vein",
+            "ontology": ""
           }
         ],
         "bodyparts-male-complete": [
@@ -5027,6 +5209,16 @@
             "id": "source.hra-v1-1.female.n828",
             "source_name": "VH_F_cricoid_cartilage",
             "ontology": "FMA:9615"
+          },
+          {
+            "id": "source.hra-v1-1.female.n819",
+            "source_name": "VH_F_corniculate_cartilage",
+            "ontology": ""
+          },
+          {
+            "id": "source.hra-v1-1.female.n822",
+            "source_name": "VH_F_arytenoid_cartilage",
+            "ontology": ""
           }
         ],
         "male": [
@@ -5059,6 +5251,16 @@
             "id": "source.hra-v1-1.male.n1038",
             "source_name": "VH_M_corniculate_cartilage_R",
             "ontology": "FMA:55115"
+          },
+          {
+            "id": "source.hra-v1-1.male.n1033",
+            "source_name": "VH_M_arytenoid_cartilage",
+            "ontology": ""
+          },
+          {
+            "id": "source.hra-v1-1.male.n1036",
+            "source_name": "VH_M_corniculate_cartilage",
+            "ontology": ""
           }
         ],
         "bodyparts-male-complete": [
@@ -5297,6 +5499,31 @@
             "id": "source.hra-v1-1.female.n800",
             "source_name": "VH_F_hilum_R",
             "ontology": "UBERON:0004888"
+          },
+          {
+            "id": "source.hra-v1-1.female.n786",
+            "source_name": "VH_F_hilum_upper_L",
+            "ontology": "UBERON:0004887"
+          },
+          {
+            "id": "source.hra-v1-1.female.n798",
+            "source_name": "VH_F_hilum_lower_L",
+            "ontology": "UBERON:0004887"
+          },
+          {
+            "id": "source.hra-v1-1.female.n807",
+            "source_name": "VH_F_hilum_lower_R",
+            "ontology": "UBERON:0004888"
+          },
+          {
+            "id": "source.hra-v1-1.female.n811",
+            "source_name": "VH_F_hilum_middle_R",
+            "ontology": "UBERON:0004888"
+          },
+          {
+            "id": "source.hra-v1-1.female.n816",
+            "source_name": "VH_F_hilum_upper_R",
+            "ontology": "UBERON:0004888"
           }
         ],
         "male": [
@@ -5308,6 +5535,31 @@
           {
             "id": "source.hra-v1-1.male.n1008",
             "source_name": "VH_M_hilum_R",
+            "ontology": "UBERON:0004888"
+          },
+          {
+            "id": "source.hra-v1-1.male.n994",
+            "source_name": "VH_M_hilum_upper_L",
+            "ontology": "UBERON:0004887"
+          },
+          {
+            "id": "source.hra-v1-1.male.n1001",
+            "source_name": "VH_M_hilum_lower_L",
+            "ontology": "UBERON:0004887"
+          },
+          {
+            "id": "source.hra-v1-1.male.n1012",
+            "source_name": "VH_M_hilum_middle_R",
+            "ontology": "UBERON:0004888"
+          },
+          {
+            "id": "source.hra-v1-1.male.n1014",
+            "source_name": "VH_M_hilum_lower_R",
+            "ontology": "UBERON:0004888"
+          },
+          {
+            "id": "source.hra-v1-1.male.n1024",
+            "source_name": "VH_M_hilum_upper_R",
             "ontology": "UBERON:0004888"
           }
         ]
@@ -8899,11 +9151,23 @@
       "expert_review": "pending",
       "human_source_review": "pending",
       "geometry": {
-        "male": {
-          "id": "source.hra-v1-1.male.n379",
-          "source_name": "VH_M_vas_deferens",
-          "ontology": ""
-        }
+        "male": [
+          {
+            "id": "source.hra-v1-1.male.n379",
+            "source_name": "VH_M_vas_deferens",
+            "ontology": ""
+          },
+          {
+            "id": "source.hra-v1-1.male.n380",
+            "source_name": "VH_M_vas_deferens_L",
+            "ontology": "FMA:19236"
+          },
+          {
+            "id": "source.hra-v1-1.male.n381",
+            "source_name": "VH_M_vas_deferens_R",
+            "ontology": "FMA:19235"
+          }
+        ]
       }
     },
     "anatomy.seminal-vesicles": {
@@ -8990,6 +9254,11 @@
             "id": "source.hra-v1-1.male.n584",
             "source_name": "VH_M_prostatic_urethra",
             "ontology": "UBERON:0001335"
+          },
+          {
+            "id": "source.hra-v1-1.male.n582",
+            "source_name": "VH_M_urethra",
+            "ontology": ""
           }
         ],
         "bodyparts-male-complete": {
@@ -9044,6 +9313,16 @@
             "id": "source.hra-v1-1.female.n395",
             "source_name": "VH_F_left_cardinal_ligament_of_uterus",
             "ontology": "FMA:77064"
+          },
+          {
+            "id": "source.hra-v1-1.female.n387",
+            "source_name": "VH_F_round_ligament_of_uterus",
+            "ontology": ""
+          },
+          {
+            "id": "source.hra-v1-1.female.n390",
+            "source_name": "VH_F_uterosacral_ligament",
+            "ontology": ""
           }
         ]
       }
@@ -9073,6 +9352,16 @@
             "id": "source.hra-v1-1.female.n399",
             "source_name": "VH_F_ovarian_ligament",
             "ontology": ""
+          },
+          {
+            "id": "source.hra-v1-1.female.n400",
+            "source_name": "VH_F_ovarian_ligament_L",
+            "ontology": "FMA:55424"
+          },
+          {
+            "id": "source.hra-v1-1.female.n401",
+            "source_name": "VH_F_ovarian_ligament_R",
+            "ontology": "FMA:55423"
           }
         ]
       }
@@ -9112,6 +9401,16 @@
             "id": "source.hra-v1-1.female.n633",
             "source_name": "VH_F_right_uterine_vein",
             "ontology": "FMA:18897"
+          },
+          {
+            "id": "source.hra-v1-1.female.n628",
+            "source_name": "VH_F_uterine_artery",
+            "ontology": ""
+          },
+          {
+            "id": "source.hra-v1-1.female.n631",
+            "source_name": "VH_F_uterine_vein",
+            "ontology": ""
           }
         ]
       }
@@ -9451,6 +9750,31 @@
             "id": "source.hra-v1-1.female.n702",
             "source_name": "VH_F_sigmoid_artery",
             "ontology": ""
+          },
+          {
+            "id": "source.hra-v1-1.female.n686",
+            "source_name": "VH_F_sigmoid_vein_a",
+            "ontology": "FMA:15395"
+          },
+          {
+            "id": "source.hra-v1-1.female.n687",
+            "source_name": "VH_F_sigmoid_vein_c",
+            "ontology": "FMA:15395"
+          },
+          {
+            "id": "source.hra-v1-1.female.n703",
+            "source_name": "VH_F_sigmoid_artery_c",
+            "ontology": "UBERON:0035180"
+          },
+          {
+            "id": "source.hra-v1-1.female.n704",
+            "source_name": "VH_F_sigmoid_artery_b",
+            "ontology": "UBERON:0035180"
+          },
+          {
+            "id": "source.hra-v1-1.female.n705",
+            "source_name": "VH_F_sigmoid_artery_a",
+            "ontology": "UBERON:0035180"
           }
         ],
         "male": [
@@ -9508,6 +9832,31 @@
             "id": "source.hra-v1-1.male.n198",
             "source_name": "VH_M_marginal_artery_of_Drummond",
             "ontology": "FMA:14824"
+          },
+          {
+            "id": "source.hra-v1-1.male.n178",
+            "source_name": "VH_M_colic_vein",
+            "ontology": ""
+          },
+          {
+            "id": "source.hra-v1-1.male.n187",
+            "source_name": "VH_M_colic_artery",
+            "ontology": ""
+          },
+          {
+            "id": "source.hra-v1-1.male.n193",
+            "source_name": "VH_M_sigmoid_artery_a",
+            "ontology": "UBERON:0035180"
+          },
+          {
+            "id": "source.hra-v1-1.male.n194",
+            "source_name": "VH_M_sigmoid_artery_b",
+            "ontology": "UBERON:0035180"
+          },
+          {
+            "id": "source.hra-v1-1.male.n195",
+            "source_name": "VH_M_sigmoid_artery_c",
+            "ontology": "UBERON:0035180"
           }
         ],
         "bodyparts-male-complete": [
@@ -9614,6 +9963,26 @@
             "id": "source.hra-v1-1.female.n698",
             "source_name": "VH_F_superior_rectal_artery",
             "ontology": "UBERON:0035040"
+          },
+          {
+            "id": "source.hra-v1-1.female.n674",
+            "source_name": "VH_F_inferior_rectal_vein_L",
+            "ontology": "FMA:21242"
+          },
+          {
+            "id": "source.hra-v1-1.female.n675",
+            "source_name": "VH_F_inferior_rectal_vein_R",
+            "ontology": "FMA:21242"
+          },
+          {
+            "id": "source.hra-v1-1.female.n683",
+            "source_name": "VH_F_middle_rectal_vein_L",
+            "ontology": "FMA:18895"
+          },
+          {
+            "id": "source.hra-v1-1.female.n684",
+            "source_name": "VH_F_middle_rectal_vein_R",
+            "ontology": "FMA:18894"
           }
         ],
         "male": [
@@ -9631,6 +10000,26 @@
             "id": "source.hra-v1-1.male.n183",
             "source_name": "VH_M_middle_rectal_vein",
             "ontology": ""
+          },
+          {
+            "id": "source.hra-v1-1.male.n170",
+            "source_name": "VH_M_inferior_rectal_vein_L",
+            "ontology": "FMA:21314"
+          },
+          {
+            "id": "source.hra-v1-1.male.n171",
+            "source_name": "VH_M_inferior_rectal_vein_R",
+            "ontology": "FMA:21313"
+          },
+          {
+            "id": "source.hra-v1-1.male.n184",
+            "source_name": "VH_M_middle_rectal_vein_L",
+            "ontology": "FMA:18895"
+          },
+          {
+            "id": "source.hra-v1-1.male.n185",
+            "source_name": "VH_M_middle_rectal_vein_R",
+            "ontology": "FMA:18894"
           }
         ],
         "bodyparts-male-complete": [
@@ -9724,6 +10113,36 @@
             "id": "source.hra-v1-1.female.n688",
             "source_name": "VH_F_median_sacral_vein",
             "ontology": "UBERON:0006687"
+          },
+          {
+            "id": "source.hra-v1-1.female.n667",
+            "source_name": "VH_F_left_common_iliac_vein",
+            "ontology": "FMA:21388"
+          },
+          {
+            "id": "source.hra-v1-1.female.n668",
+            "source_name": "VH_F_right_common_iliac_vein",
+            "ontology": "FMA:21387"
+          },
+          {
+            "id": "source.hra-v1-1.female.n677",
+            "source_name": "VH_F_internal_iliac_vein_L",
+            "ontology": "UBERON:0001317"
+          },
+          {
+            "id": "source.hra-v1-1.female.n678",
+            "source_name": "VH_F_internal_iliac_vein_R",
+            "ontology": "UBERON:0001317"
+          },
+          {
+            "id": "source.hra-v1-1.female.n680",
+            "source_name": "VH_F_internal_pudendal_vein_L",
+            "ontology": "UBERON:0018252"
+          },
+          {
+            "id": "source.hra-v1-1.female.n681",
+            "source_name": "VH_F_internal_pudendal_vein_R",
+            "ontology": "UBERON:0018252"
           }
         ],
         "male": [
@@ -9751,6 +10170,46 @@
             "id": "source.hra-v1-1.male.n175",
             "source_name": "VH_M_internal_iliac_vein",
             "ontology": ""
+          },
+          {
+            "id": "source.hra-v1-1.male.n163",
+            "source_name": "VH_M_common_iliac_vein_L",
+            "ontology": "FMA:21388"
+          },
+          {
+            "id": "source.hra-v1-1.male.n164",
+            "source_name": "VH_M_common_iliac_vein_R",
+            "ontology": "FMA:21387"
+          },
+          {
+            "id": "source.hra-v1-1.male.n167",
+            "source_name": "VH_M_external_iliac_vein_L",
+            "ontology": "UBERON:0001316"
+          },
+          {
+            "id": "source.hra-v1-1.male.n168",
+            "source_name": "VH_M_external_iliac_vein_R",
+            "ontology": "UBERON:0001316"
+          },
+          {
+            "id": "source.hra-v1-1.male.n173",
+            "source_name": "VH_M_internal_pudendal_vein_L",
+            "ontology": "UBERON:0018252"
+          },
+          {
+            "id": "source.hra-v1-1.male.n174",
+            "source_name": "VH_M_internal_pudendal_vein_R",
+            "ontology": "UBERON:0018252"
+          },
+          {
+            "id": "source.hra-v1-1.male.n176",
+            "source_name": "VH_M_internal_iliac_vein_L",
+            "ontology": "UBERON:0001317"
+          },
+          {
+            "id": "source.hra-v1-1.male.n177",
+            "source_name": "VH_M_internal_iliac_vein_R",
+            "ontology": "UBERON:0001317"
           }
         ],
         "bodyparts-male-complete": [
@@ -9815,11 +10274,23 @@
       "expert_review": "pending",
       "human_source_review": "pending",
       "geometry": {
-        "male": {
-          "id": "source.hra-v1-1.male.n252",
-          "source_name": "VH_M_brachiocephalic_vein",
-          "ontology": ""
-        },
+        "male": [
+          {
+            "id": "source.hra-v1-1.male.n252",
+            "source_name": "VH_M_brachiocephalic_vein",
+            "ontology": ""
+          },
+          {
+            "id": "source.hra-v1-1.male.n253",
+            "source_name": "VH_M_brachiocephalic_vein_L",
+            "ontology": "FMA:4761"
+          },
+          {
+            "id": "source.hra-v1-1.male.n254",
+            "source_name": "VH_M_brachiocephalic_vein_R",
+            "ontology": "FMA:4751"
+          }
+        ],
         "bodyparts-male-complete": [
           {
             "id": "source.bodyparts3d-v4-complete.FMA4761",
@@ -14779,6 +15250,36 @@
             "id": "source.hra-v1-1.male.n395",
             "source_name": "VH_M_transition_zone_of_prostate",
             "ontology": ""
+          },
+          {
+            "id": "source.hra-v1-1.male.n393",
+            "source_name": "VH_M_peripheral_zone_of_prostate_R",
+            "ontology": "UBERON:8410026"
+          },
+          {
+            "id": "source.hra-v1-1.male.n394",
+            "source_name": "VH_M_peripheral_zone_of_prostate_L",
+            "ontology": "UBERON:8410026"
+          },
+          {
+            "id": "source.hra-v1-1.male.n396",
+            "source_name": "VH_M_transition_zone__of_prostate_L",
+            "ontology": "UBERON:8410025"
+          },
+          {
+            "id": "source.hra-v1-1.male.n397",
+            "source_name": "VH_M_transition_zone_of_prostate_R",
+            "ontology": "UBERON:8410025"
+          },
+          {
+            "id": "source.hra-v1-1.male.n399",
+            "source_name": "VH_M_central_zone_of_prostate_R",
+            "ontology": "UBERON:8410027"
+          },
+          {
+            "id": "source.hra-v1-1.male.n400",
+            "source_name": "VH_M_central_zone_of_prostate_L",
+            "ontology": "UBERON:8410027"
           }
         ]
       }

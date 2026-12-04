@@ -13,6 +13,8 @@ to [revision 19](#revision-19-18-conditions-from-health-topic-and-nih-pages),
 bring them to 247 cards and 271 conditions.
 [Revision 20](#revision-20-encyclopedia-citations-replaced-where-possible) replaces 39
 encyclopedia citations with health-topic and NIH pages.
+[Revision 22](#revision-22-same-structure-parts-and-inherited-cards) attaches 95 more
+3D parts to cards that already described them.
 
 **Everything here is a private draft.** Every record keeps `review_status: draft`
 with human source review and expert review pending, and the app labels it that
@@ -31,9 +33,9 @@ heart ↔ lungs route already uses. The app uses a mapping only while the loaded
 structure still has that source name and ontology. If the catalogue changes, the
 card disappears rather than attaching to the wrong mesh.
 
-A card with a mapping for one body only stays in that body. Two such cases exist
-beyond the sex-specific organs: the female catalogue has no ureter mesh, so the
-ureter card is male only, and the bone study has no organ meshes at all.
+A card with a mapping for one body only stays in that body. Beyond the
+sex-specific organs, the bone study has no organ meshes at all. (Revision 1 also kept
+the ureter card male only; revision 6 found the female ureters and added them.)
 
 ## Cards
 
@@ -749,6 +751,36 @@ Added 2026-12-03 as `body-study-21-draft`, with the fifth tracing round
 - **IDs:** the male catalogue IDs from `n1171` on move by two; card mappings and
   coverage roots follow them. Female IDs are unchanged.
 
+## Revision 22: same-structure parts and inherited cards
+
+Added 2026-12-04 as `body-study-22-draft`.
+
+- **Existing cards on more parts:** 95 HRA parts (45 female, 50 male) that are the
+  same structure as a part a card already shows now show that card too. A part
+  qualified when its label, ignoring "left" or "right", matched a part of exactly one
+  card on the same body, or when it is a listed synonym of the card's subject (deferent
+  duct, urethra, ureter, superior and inferior pulmonary veins, cardiac vein). Each
+  mapping was appended, so every card keeps its focus part. The 22 cards:
+  - chest: pulmonary arteries and veins, lung hilum (including its lymph nodes),
+    bronchi, cardiac veins, brachiocephalic veins (male), inferior vena cava;
+  - voice box: arytenoid and corniculate cartilages on the larynx card;
+  - abdomen and pelvis: gallbladder, renal arteries and veins, ureters, urethra
+    (male), colic, sigmoid and rectal vessels, iliac and internal pudendal veins;
+  - reproductive: ovaries, ovarian and uterine ligaments, uterine vessels, deferent
+    ducts and the three prostate zones.
+  Several of these were the labelled group above meshes the card already showed, so
+  clicking the group in the structure tree now opens the card.
+- **Inherited cards in the app:** a selected part with no card of its own now shows the
+  card of its nearest ancestor in the source hierarchy, with a note saying so (for
+  example, the head of the pancreas shows the pancreas card). Its links, reader and
+  conditions are the ancestor's. The body itself never inherits a card.
+- **Related links by side:** a related-anatomy link to a paired structure now opens the
+  part on the same side as the selection; the left gluteus maximus links to the left
+  femur.
+- **Conditions:** no card reached a body it was not already on, so the bodies still
+  offer 110 female and 102 male conditions. No card or condition text changed.
+- **IDs:** no catalogue ID changed.
+
 ## Deliberate limits
 
 - **Sources (revision 1).** Claims come only from NIH pages: NHLBI, NIDDK, NICHD and NCI SEER
@@ -771,7 +803,8 @@ Added 2026-12-03 as `body-study-21-draft`, with the fifth tracing round
     text differs from the `52e90bb` one only in the gluteus-maximus card, which now
     lists its parts on the male body; no card or condition text changed.
   - Regenerate the packet with `tools/build_review_packet.py` after any later
-    content or geometry change.
+    content or geometry change. Revision 22 changes only which parts each card
+    lists, so the next verified build's packet will pick it up.
 
 ## Sources
 
