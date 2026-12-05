@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "revision": "body-study-23-draft",
+  "revision": "body-study-24-draft",
   "review_status": "draft",
   "expert_review": "pending",
   "scope": "Private draft explanations covering the chest, abdomen, pelvis, brain, eyes, knees and skin, including selected vessels, kidney interior, intestines, airways, bone tissue, the lymphatic system, deep brain nuclei and the vertebral regions. General anatomy is separate from completeness and accuracy of the supplied source meshes. No source illustrations or video are reused.",
@@ -1796,6 +1796,34 @@
     "tma-pelvic-floor": {
       "title": "TeachMeAnatomy: The pelvic floor",
       "url": "https://teachmeanatomy.info/pelvis/muscles/pelvic-floor/"
+    },
+    "tma-anterior-leg": {
+      "title": "TeachMeAnatomy: Muscles of the anterior leg",
+      "url": "https://teachmeanatomy.info/lower-limb/muscles/leg/anterior-compartment/"
+    },
+    "tma-lateral-leg": {
+      "title": "TeachMeAnatomy: Muscles of the lateral leg",
+      "url": "https://teachmeanatomy.info/lower-limb/muscles/leg/lateral-compartment/"
+    },
+    "tma-posterior-leg": {
+      "title": "TeachMeAnatomy: Muscles of the posterior leg",
+      "url": "https://teachmeanatomy.info/lower-limb/muscles/leg/posterior-compartment/"
+    },
+    "tma-foot-muscles": {
+      "title": "TeachMeAnatomy: Muscles of the foot",
+      "url": "https://teachmeanatomy.info/lower-limb/muscles/foot/"
+    },
+    "tma-hand-muscles": {
+      "title": "TeachMeAnatomy: Muscles of the hand",
+      "url": "https://teachmeanatomy.info/upper-limb/muscles/hand/"
+    },
+    "tma-intermediate-back": {
+      "title": "TeachMeAnatomy: The intermediate back muscles",
+      "url": "https://teachmeanatomy.info/back/muscles/intermediate/"
+    },
+    "tma-suboccipital": {
+      "title": "TeachMeAnatomy: The suboccipital muscles",
+      "url": "https://teachmeanatomy.info/neck/muscles/suboccipital/"
     }
   },
   "cards": {
@@ -13745,6 +13773,81 @@
             "id": "source.bodyparts3d-v4-complete.FJ1535",
             "source_name": "FJ1535",
             "ontology": "FMA22751"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ1547M",
+            "source_name": "FJ1547M",
+            "ontology": "FMA22850"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ1551M",
+            "source_name": "FJ1551M",
+            "ontology": "FMA22891"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ1538M",
+            "source_name": "FJ1538M",
+            "ontology": "FMA22877"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ1539M",
+            "source_name": "FJ1539M",
+            "ontology": "FMA22875"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ1540M",
+            "source_name": "FJ1540M",
+            "ontology": "FMA22873"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ1544M",
+            "source_name": "FJ1544M",
+            "ontology": "FMA22780"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ1548M",
+            "source_name": "FJ1548M",
+            "ontology": "FMA22851"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ1551",
+            "source_name": "FJ1551",
+            "ontology": "FMA22890"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ1538",
+            "source_name": "FJ1538",
+            "ontology": "FMA22876"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ1539",
+            "source_name": "FJ1539",
+            "ontology": "FMA22874"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ1540",
+            "source_name": "FJ1540",
+            "ontology": "FMA22872"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ1544",
+            "source_name": "FJ1544",
+            "ontology": "FMA22779"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ1549M",
+            "source_name": "FJ1549M",
+            "ontology": "FMA71442"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ1553M",
+            "source_name": "FJ1553M",
+            "ontology": "FMA71443"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ1543M",
+            "source_name": "FJ1543M",
+            "ontology": "FMA77179"
           }
         ]
       }
@@ -14487,6 +14590,53 @@
             "id": "source.hra-v1-1.male.n1242",
             "source_name": "VH_M_prevertebral_muscles_R",
             "ontology": ""
+          }
+        ],
+        "bodyparts-male-complete": [
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ1557",
+            "source_name": "FJ1557",
+            "ontology": "FMA46288"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ1561",
+            "source_name": "FJ1561",
+            "ontology": "FMA46310"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ1566",
+            "source_name": "FJ1566",
+            "ontology": "FMA46314"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ1569",
+            "source_name": "FJ1569",
+            "ontology": "FMA46318"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ1582",
+            "source_name": "FJ1582",
+            "ontology": "FMA46309"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ1588",
+            "source_name": "FJ1588",
+            "ontology": "FMA46313"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ1591",
+            "source_name": "FJ1591",
+            "ontology": "FMA46317"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ1600",
+            "source_name": "FJ1600",
+            "ontology": "FMA46284"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ1601",
+            "source_name": "FJ1601",
+            "ontology": "FMA46286"
           }
         ]
       }
@@ -17022,6 +17172,639 @@
             "id": "source.bodyparts3d-v4-complete.FJ2551",
             "source_name": "FJ2551",
             "ontology": "FMA45856"
+          }
+        ]
+      }
+    },
+    "anatomy.anterior-leg-muscles": {
+      "overview": "The front (anterior) compartment of each lower leg holds four muscles, all supplied by the deep fibular nerve: the tibialis anterior, which has its own card, the extensor digitorum longus, the extensor hallucis longus and the fibularis tertius. The extensor digitorum longus sends a tendon to each of the four lateral toes and the extensor hallucis longus one to the great toe; the fibularis tertius, absent in some people, ends on the fifth metatarsal.",
+      "function": "They lift the foot upward (dorsiflexion). The two long extensors also straighten the toes, and the fibularis tertius turns the sole outward (eversion).",
+      "related": [
+        "anatomy.tibialis-anterior",
+        "anatomy.tibia",
+        "anatomy.fibula",
+        "anatomy.foot-bones"
+      ],
+      "source_ids": [
+        "tma-anterior-leg"
+      ],
+      "review_status": "draft",
+      "expert_review": "pending",
+      "human_source_review": "pending",
+      "geometry": {
+        "bodyparts-male-complete": [
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ1406M",
+            "source_name": "FJ1406M",
+            "ontology": "FMA22549"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ1408M",
+            "source_name": "FJ1408M",
+            "ontology": "FMA22547"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ1411M",
+            "source_name": "FJ1411M",
+            "ontology": "FMA22551"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ1406",
+            "source_name": "FJ1406",
+            "ontology": "FMA22548"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ1408",
+            "source_name": "FJ1408",
+            "ontology": "FMA22546"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ1411",
+            "source_name": "FJ1411",
+            "ontology": "FMA22550"
+          }
+        ]
+      }
+    },
+    "anatomy.fibularis-muscles": {
+      "overview": "The side (lateral) compartment of each lower leg: the fibularis longus and fibularis brevis, also called the peroneus longus and brevis. Both arise from the fibula, and their tendons pass behind the lateral malleolus at the ankle. The longus crosses under the foot to the medial cuneiform and first metatarsal; the brevis ends on the fifth metatarsal.",
+      "function": "They turn the sole outward (eversion). The fibularis longus also points the foot down and helps support the arches of the foot. Both are supplied by the superficial fibular nerve.",
+      "related": [
+        "anatomy.fibula",
+        "anatomy.foot-bones",
+        "anatomy.anterior-leg-muscles"
+      ],
+      "source_ids": [
+        "tma-lateral-leg"
+      ],
+      "review_status": "draft",
+      "expert_review": "pending",
+      "human_source_review": "pending",
+      "geometry": {
+        "bodyparts-male-complete": [
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ1409M",
+            "source_name": "FJ1409M",
+            "ontology": "FMA22555"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ1410M",
+            "source_name": "FJ1410M",
+            "ontology": "FMA22553"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ1409",
+            "source_name": "FJ1409",
+            "ontology": "FMA22554"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ1410",
+            "source_name": "FJ1410",
+            "ontology": "FMA22552"
+          }
+        ]
+      }
+    },
+    "anatomy.deep-calf-muscles": {
+      "overview": "The deep layer of the back (posterior) compartment of each lower leg: the popliteus, flexor digitorum longus, flexor hallucis longus and tibialis posterior, all supplied by the tibial nerve. The popliteus, behind the knee, runs from the lateral condyle of the femur to the upper tibia. The other three run from the back of the tibia and fibula to the sole of the foot; the tibialis posterior, the deepest, passes behind the medial malleolus.",
+      "function": "The popliteus acts only on the knee: it rotates the femur on the tibia to unlock the straightened knee. The flexor digitorum longus bends the four lateral toes and the flexor hallucis longus the great toe. The tibialis posterior turns the sole inward (inversion), points the foot down and supports the inner arch.",
+      "related": [
+        "anatomy.calf-muscles",
+        "anatomy.tibia",
+        "anatomy.fibula",
+        "anatomy.foot-bones"
+      ],
+      "source_ids": [
+        "tma-posterior-leg"
+      ],
+      "review_status": "draft",
+      "expert_review": "pending",
+      "human_source_review": "pending",
+      "geometry": {
+        "bodyparts-male-complete": [
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ1414M",
+            "source_name": "FJ1414M",
+            "ontology": "FMA65017"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ1415M",
+            "source_name": "FJ1415M",
+            "ontology": "FMA65015"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ1430M",
+            "source_name": "FJ1430M",
+            "ontology": "FMA22592"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ1440M",
+            "source_name": "FJ1440M",
+            "ontology": "FMA65019"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ1414",
+            "source_name": "FJ1414",
+            "ontology": "FMA65016"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ1415",
+            "source_name": "FJ1415",
+            "ontology": "FMA65014"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ1430",
+            "source_name": "FJ1430",
+            "ontology": "FMA22591"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ1440",
+            "source_name": "FJ1440",
+            "ontology": "FMA65018"
+          }
+        ]
+      }
+    },
+    "anatomy.plantaris": {
+      "overview": "A small muscle in each calf, in the superficial layer of the back compartment with the gastrocnemius and soleus. It runs from the lateral supracondylar line of the femur; its long tendon passes between the gastrocnemius and soleus and joins the calcaneal (Achilles) tendon. It is absent in about one person in ten.",
+      "function": "Weakly points the foot down and bends the knee. It is supplied by the tibial nerve.",
+      "related": [
+        "anatomy.calf-muscles",
+        "anatomy.femur",
+        "anatomy.deep-calf-muscles"
+      ],
+      "source_ids": [
+        "tma-posterior-leg"
+      ],
+      "review_status": "draft",
+      "expert_review": "pending",
+      "human_source_review": "pending",
+      "geometry": {
+        "bodyparts-male-complete": [
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ1429M",
+            "source_name": "FJ1429M",
+            "ontology": "FMA22561"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ1429",
+            "source_name": "FJ1429",
+            "ontology": "FMA22560"
+          }
+        ]
+      }
+    },
+    "anatomy.foot-muscles": {
+      "overview": "The muscles that lie within each foot. Two are on its upper surface (the extensor digitorum brevis and extensor hallucis brevis), supplied by the deep fibular nerve. Ten are on the sole in four layers, supplied by the medial and lateral plantar nerves: the first layer holds the abductor hallucis, flexor digitorum brevis and abductor digiti minimi; the second the quadratus plantae (flexor accessorius) and four lumbricals; the third the flexor hallucis brevis and adductor hallucis.",
+      "function": "They give fine control of the toes and help hold up the arches of the foot.",
+      "related": [
+        "anatomy.foot-bones",
+        "anatomy.deep-calf-muscles",
+        "anatomy.anterior-leg-muscles"
+      ],
+      "source_ids": [
+        "tma-foot-muscles"
+      ],
+      "review_status": "draft",
+      "expert_review": "pending",
+      "human_source_review": "pending",
+      "geometry": {
+        "bodyparts-male-complete": [
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ1390M",
+            "source_name": "FJ1390M",
+            "ontology": "FMA37464"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ1390",
+            "source_name": "FJ1390",
+            "ontology": "FMA37463"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ1383M",
+            "source_name": "FJ1383M",
+            "ontology": "FMA37718"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ1383",
+            "source_name": "FJ1383",
+            "ontology": "FMA37717"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ1384M",
+            "source_name": "FJ1384M",
+            "ontology": "FMA37746"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ1384",
+            "source_name": "FJ1384",
+            "ontology": "FMA37745"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ1391M",
+            "source_name": "FJ1391M",
+            "ontology": "FMA37472"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ1391",
+            "source_name": "FJ1391",
+            "ontology": "FMA37471"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ1389M",
+            "source_name": "FJ1389M",
+            "ontology": "FMA37484"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ1389",
+            "source_name": "FJ1389",
+            "ontology": "FMA37483"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ1393M",
+            "source_name": "FJ1393M",
+            "ontology": "FMA45974"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ1393",
+            "source_name": "FJ1393",
+            "ontology": "FMA45973"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ1400M",
+            "source_name": "FJ1400M",
+            "ontology": "FMA37460"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ1407M",
+            "source_name": "FJ1407M",
+            "ontology": "FMA51145"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ1412M",
+            "source_name": "FJ1412M",
+            "ontology": "FMA37466"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ1413M",
+            "source_name": "FJ1413M",
+            "ontology": "FMA37462"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ1396M",
+            "source_name": "FJ1396M",
+            "ontology": "FMA45972"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ1396",
+            "source_name": "FJ1396",
+            "ontology": "FMA45971"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ1398M",
+            "source_name": "FJ1398M",
+            "ontology": "FMA46019"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ1398",
+            "source_name": "FJ1398",
+            "ontology": "FMA46018"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ1400",
+            "source_name": "FJ1400",
+            "ontology": "FMA37459"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ1407",
+            "source_name": "FJ1407",
+            "ontology": "FMA51144"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ1412",
+            "source_name": "FJ1412",
+            "ontology": "FMA37465"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ1413",
+            "source_name": "FJ1413",
+            "ontology": "FMA37461"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ1385M",
+            "source_name": "FJ1385M",
+            "ontology": "FMA37720"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ1385",
+            "source_name": "FJ1385",
+            "ontology": "FMA37719"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ1386M",
+            "source_name": "FJ1386M",
+            "ontology": "FMA37744"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ1386",
+            "source_name": "FJ1386",
+            "ontology": "FMA37743"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ1387M",
+            "source_name": "FJ1387M",
+            "ontology": "FMA37486"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ1387",
+            "source_name": "FJ1387",
+            "ontology": "FMA37485"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ1388M",
+            "source_name": "FJ1388M",
+            "ontology": "FMA37742"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ1388",
+            "source_name": "FJ1388",
+            "ontology": "FMA37741"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ1445M",
+            "source_name": "FJ1445M",
+            "ontology": "FMA46021"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ1445",
+            "source_name": "FJ1445",
+            "ontology": "FMA46020"
+          }
+        ]
+      }
+    },
+    "anatomy.hand-muscles": {
+      "overview": "The small muscles that lie within each hand: the thenar muscles at the base of the thumb (abductor pollicis brevis, flexor pollicis brevis and opponens pollicis), the hypothenar muscles at the base of the little finger (abductor digiti minimi, flexor digiti minimi brevis and opponens digiti minimi), the adductor pollicis, four lumbricals that arise from the tendons of the flexor digitorum profundus, and the palmar and dorsal interossei.",
+      "function": "They make the hand's fine movements. The thenar muscles move the thumb, including turning it to meet the fingers (opposition), and are supplied by the median nerve. The hypothenar muscles move the little finger and are supplied by the ulnar nerve. The lumbricals bend the knuckles while straightening the finger joints.",
+      "related": [
+        "anatomy.hand-bones",
+        "anatomy.forearm-flexors",
+        "anatomy.forearm-extensors"
+      ],
+      "source_ids": [
+        "tma-hand-muscles"
+      ],
+      "review_status": "draft",
+      "expert_review": "pending",
+      "human_source_review": "pending",
+      "geometry": {
+        "bodyparts-male-complete": [
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ1466M",
+            "source_name": "FJ1466M",
+            "ontology": "FMA37397"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ1466",
+            "source_name": "FJ1466",
+            "ontology": "FMA37396"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ1470M",
+            "source_name": "FJ1470M",
+            "ontology": "FMA37399"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ1470",
+            "source_name": "FJ1470",
+            "ontology": "FMA37398"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ1483M",
+            "source_name": "FJ1483M",
+            "ontology": "FMA37387"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ1469",
+            "source_name": "FJ1469",
+            "ontology": "FMA37389"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ1501M",
+            "source_name": "FJ1501M",
+            "ontology": "FMA37391"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ1481M",
+            "source_name": "FJ1481M",
+            "ontology": "FMA46122"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ1481",
+            "source_name": "FJ1481",
+            "ontology": "FMA46121"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ1482M",
+            "source_name": "FJ1482M",
+            "ontology": "FMA37401"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ1482",
+            "source_name": "FJ1482",
+            "ontology": "FMA37400"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ1483",
+            "source_name": "FJ1483",
+            "ontology": "FMA37386"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ1469M",
+            "source_name": "FJ1469M",
+            "ontology": "FMA37388"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ1501",
+            "source_name": "FJ1501",
+            "ontology": "FMA37390"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ1509M",
+            "source_name": "FJ1509M",
+            "ontology": "FMA42405"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ1509",
+            "source_name": "FJ1509",
+            "ontology": "FMA42404"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ1510M",
+            "source_name": "FJ1510M",
+            "ontology": "FMA42399"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ1510",
+            "source_name": "FJ1510",
+            "ontology": "FMA42398"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ1511M",
+            "source_name": "FJ1511M",
+            "ontology": "FMA42403"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ1511",
+            "source_name": "FJ1511",
+            "ontology": "FMA42402"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ1514M",
+            "source_name": "FJ1514M",
+            "ontology": "FMA65199"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ1514",
+            "source_name": "FJ1514",
+            "ontology": "FMA65198"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ1515M",
+            "source_name": "FJ1515M",
+            "ontology": "FMA46124"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ1515",
+            "source_name": "FJ1515",
+            "ontology": "FMA46123"
+          }
+        ]
+      }
+    },
+    "anatomy.serratus-posterior": {
+      "overview": "Two thin muscles on each side of the back, in its intermediate layer. The serratus posterior superior, beneath the rhomboids, runs from the spines of the vertebrae (usually C7 to T3) to the 2nd to 5th ribs. The serratus posterior inferior, beneath the latissimus dorsi, runs from those of T11 to L3 to the 9th to 12th ribs.",
+      "function": "The superior raises the 2nd to 5th ribs and the inferior lowers the 9th to 12th, a slight role in breathing. Both are supplied by intercostal nerves.",
+      "related": [
+        "anatomy.ribs",
+        "anatomy.rhomboids",
+        "anatomy.latissimus-dorsi"
+      ],
+      "source_ids": [
+        "tma-intermediate-back"
+      ],
+      "review_status": "draft",
+      "expert_review": "pending",
+      "human_source_review": "pending",
+      "geometry": {
+        "bodyparts-male-complete": [
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ1541M",
+            "source_name": "FJ1541M",
+            "ontology": "FMA13406"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ1542M",
+            "source_name": "FJ1542M",
+            "ontology": "FMA13404"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ1541",
+            "source_name": "FJ1541",
+            "ontology": "FMA13405"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ1542",
+            "source_name": "FJ1542",
+            "ontology": "FMA13403"
+          }
+        ]
+      }
+    },
+    "anatomy.suboccipital-muscles": {
+      "overview": "Four small muscles on each side beneath the back of the skull: the rectus capitis posterior major and minor and the obliquus capitis superior and inferior. They run between the first two cervical vertebrae (the atlas and axis) and the occipital bone; the obliquus capitis inferior is the only one not attached to the skull. Three of them border the suboccipital triangle.",
+      "function": "They extend the head, and the rectus capitis posterior major and obliquus capitis inferior also rotate it. All are supplied by the suboccipital nerve.",
+      "related": [
+        "anatomy.cervical-vertebrae",
+        "anatomy.skull",
+        "anatomy.deep-back-muscles"
+      ],
+      "source_ids": [
+        "tma-suboccipital"
+      ],
+      "review_status": "draft",
+      "expert_review": "pending",
+      "human_source_review": "pending",
+      "geometry": {
+        "bodyparts-male-complete": [
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ1563",
+            "source_name": "FJ1563",
+            "ontology": "FMA32537"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ1564",
+            "source_name": "FJ1564",
+            "ontology": "FMA32535"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ1567",
+            "source_name": "FJ1567",
+            "ontology": "FMA32531"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ1568",
+            "source_name": "FJ1568",
+            "ontology": "FMA32533"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ1584",
+            "source_name": "FJ1584",
+            "ontology": "FMA32536"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ1585",
+            "source_name": "FJ1585",
+            "ontology": "FMA32534"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ1589",
+            "source_name": "FJ1589",
+            "ontology": "FMA32530"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ1590",
+            "source_name": "FJ1590",
+            "ontology": "FMA32532"
+          }
+        ]
+      }
+    },
+    "anatomy.pectineus": {
+      "overview": "A flat, four-sided muscle at the top of each thigh, part of the floor of the femoral triangle. It runs from the pectineal line of the pubis to the back of the femur, just below the lesser trochanter.",
+      "function": "Pulls the thigh in and bends it forward at the hip. It is supplied by the femoral nerve, sometimes with a branch of the obturator nerve.",
+      "related": [
+        "anatomy.hip-adductors",
+        "anatomy.pelvis",
+        "anatomy.femur"
+      ],
+      "source_ids": [
+        "tma-anterior-thigh"
+      ],
+      "review_status": "draft",
+      "expert_review": "pending",
+      "human_source_review": "pending",
+      "geometry": {
+        "bodyparts-male-complete": [
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ1427M",
+            "source_name": "FJ1427M",
+            "ontology": "FMA22451"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ1427",
+            "source_name": "FJ1427",
+            "ontology": "FMA22450"
           }
         ]
       }
@@ -19704,7 +20487,8 @@
       ],
       "display_on": [
         "anatomy.hand-bones",
-        "anatomy.forearm-bones"
+        "anatomy.forearm-bones",
+        "anatomy.forearm-flexors"
       ],
       "geometry_mode": "reference_location_only",
       "source_ids": [
@@ -19812,7 +20596,8 @@
       ],
       "display_on": [
         "anatomy.humerus",
-        "anatomy.scapulae"
+        "anatomy.scapulae",
+        "anatomy.rotator-cuff"
       ],
       "geometry_mode": "reference_location_only",
       "source_ids": [
@@ -19822,7 +20607,7 @@
       "review_status": "draft",
       "expert_review": "pending",
       "human_source_review": "pending",
-      "not_depicted": "The rotator cuff and its injury are not depicted."
+      "not_depicted": "Only the complete male body shows the rotator cuff muscles; their tendons and the injury are not depicted."
     },
     "condition.oral-cancer": {
       "title": "Lip and oral cavity cancer",
@@ -21441,7 +22226,8 @@
         "anatomy.humerus"
       ],
       "display_on": [
-        "anatomy.humerus"
+        "anatomy.humerus",
+        "anatomy.forearm-extensors"
       ],
       "geometry_mode": "reference_location_only",
       "source_ids": [
@@ -21843,7 +22629,10 @@
         "anatomy.quadriceps"
       ],
       "display_on": [
-        "anatomy.quadriceps"
+        "anatomy.quadriceps",
+        "anatomy.hip-adductors",
+        "anatomy.foot-muscles",
+        "anatomy.hand-muscles"
       ],
       "geometry_mode": "reference_location_only",
       "source_ids": [

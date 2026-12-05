@@ -17,6 +17,8 @@ encyclopedia citations with health-topic and NIH pages.
 3D parts to cards that already described them.
 [Revision 23](#revision-23-the-complete-male-bodys-limb-shoulder-and-pelvic-floor-muscles)
 adds 13 muscle cards and brings the totals to 260 cards and 271 conditions.
+[Revision 24](#revision-24-leg-foot-hand-and-back-muscles-and-four-conditions-linked)
+adds 9 more, for 269 cards.
 
 **Everything here is a private draft.** Every record keeps `review_status: draft`
 with human source review and expert review pending, and the app labels it that
@@ -829,6 +831,37 @@ an ancestor.
 - **IDs:** no catalogue ID changed.
 - **Totals:** 260 cards, 271 conditions, one route, 448 sources.
 
+## Revision 24: leg, foot, hand and back muscles, and four conditions linked
+
+Added 2026-12-05 as `body-study-24-draft`, again on the complete male body only.
+
+- **New cards (9):** anterior leg muscles (extensor digitorum longus, extensor hallucis
+  longus, fibularis tertius), fibularis muscles, deep calf muscles (popliteus, tibialis
+  posterior and the long toe flexors), plantaris, foot muscles, hand muscles, serratus
+  posterior, suboccipital muscles and pectineus. They map 92 parts, each checked against
+  its TeachMeAnatomy page on 2026-12-05.
+  - The fetched foot and hand pages were cut short. The foot card describes only the
+    two upper-surface muscles and the first three layers of the sole; it names the
+    flexor digiti minimi brevis and interossei only by including them among the sole's
+    ten muscles. The hand card names the adductor pollicis and the interossei but
+    describes only the thenar, hypothenar and lumbrical muscles.
+  - BodyParts3D calls the quadratus plantae the flexor accessorius; the foot card gives
+    both names.
+- **Existing cards on more parts:** the prevertebral-muscle card now also shows the
+  complete male's longus capitis, longus colli, rectus capitis anterior and lateralis,
+  and the deep-back-muscle card its semispinalis, spinalis, interspinales and
+  intertransversarii (24 parts). Both cards already named these muscles or their group.
+- **Conditions shown on the new cards:** rotator cuff injuries on the rotator-cuff
+  card, tennis elbow on the forearm extensors, carpal tunnel syndrome on the forearm
+  flexors, and muscle cramps on the hip adductors, foot muscles and hand muscles. The
+  rotator-cuff condition's "not depicted" text now says that only the complete male
+  shows the muscles. No other condition text changed, and the bodies offer the same
+  conditions (246 female, 232 male, 202 complete male).
+- **Not linked:** the longitudinal muscles of the pharynx (the pharynx card describes
+  only the constrictors) and shin splints and muscle strain, whose texts name no muscle
+  these cards show.
+- **Totals:** 269 cards, 271 conditions, one route, 455 sources.
+
 ## Deliberate limits
 
 - **Sources (revision 1).** Claims come only from NIH pages: NHLBI, NIDDK, NICHD and NCI SEER
@@ -852,9 +885,21 @@ an ancestor.
     from the `2f22259` one only in the parts each card lists (revisions 22 and 23). No
     earlier card or condition text changed.
   - Regenerate the packet with `tools/build_review_packet.py` after any later
-    content or geometry change.
+    content or geometry change. Revision 24 is not yet in a packet.
 
 ## Sources
+
+Revision 24 adds:
+
+- `tma-anterior-leg`: [TeachMeAnatomy: Muscles of the anterior leg](https://teachmeanatomy.info/lower-limb/muscles/leg/anterior-compartment/)
+- `tma-lateral-leg`: [TeachMeAnatomy: Muscles of the lateral leg](https://teachmeanatomy.info/lower-limb/muscles/leg/lateral-compartment/)
+- `tma-posterior-leg`: [TeachMeAnatomy: Muscles of the posterior leg](https://teachmeanatomy.info/lower-limb/muscles/leg/posterior-compartment/)
+- `tma-foot-muscles`: [TeachMeAnatomy: Muscles of the foot](https://teachmeanatomy.info/lower-limb/muscles/foot/)
+- `tma-hand-muscles`: [TeachMeAnatomy: Muscles of the hand](https://teachmeanatomy.info/upper-limb/muscles/hand/)
+- `tma-intermediate-back`: [TeachMeAnatomy: The intermediate back muscles](https://teachmeanatomy.info/back/muscles/intermediate/)
+- `tma-suboccipital`: [TeachMeAnatomy: The suboccipital muscles](https://teachmeanatomy.info/neck/muscles/suboccipital/)
+
+The pectineus card cites `tma-anterior-thigh`.
 
 Revision 23 adds:
 
