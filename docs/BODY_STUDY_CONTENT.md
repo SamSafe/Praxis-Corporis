@@ -876,16 +876,16 @@ Added 2026-12-05 as `body-study-24-draft`, again on the complete male body only.
   samples, so they have no cards. (An earlier version of this note also listed
   the brain; the samples do include it, and revision 2 adds brain cards.)
 - **Review packet.** The [content-review packet](CONTENT_REVIEW_PACKET.md) now
-  covers build `ed60167` (revision `body-study-23-draft`, all 260 cards and 271
+  covers build `d416900` (revision `body-study-24-draft`, all 269 cards and 271
   conditions, with each card's parts listed for the female, male and complete
-  bodies, and a 532-row results template).
-  - The earlier `2f22259` (revision 21), `52e90bb` (revision 20), `57b1a1a`
-    (revision 19) and `853a6bb` (revision 17, 173 conditions) packets are kept in
-    `docs/reviews/`. This packet adds the 13 revision-23 cards; otherwise it differs
-    from the `2f22259` one only in the parts each card lists (revisions 22 and 23). No
-    earlier card or condition text changed.
+  bodies, and a 541-row results template).
+  - The earlier `ed60167` (revision 23), `2f22259` (revision 21), `52e90bb` (revision
+    20), `57b1a1a` (revision 19) and `853a6bb` (revision 17, 173 conditions) packets
+    are kept in `docs/reviews/`. This packet adds the 9 revision-24 cards. Its only
+    other changes from the `ed60167` packet are more parts on two cards, four condition
+    links, and the rotator-cuff condition's "not depicted" text.
   - Regenerate the packet with `tools/build_review_packet.py` after any later
-    content or geometry change. Revision 24 is not yet in a packet.
+    content or geometry change.
 
 ## Sources
 
