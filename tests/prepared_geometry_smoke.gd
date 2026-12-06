@@ -70,10 +70,12 @@ func run() -> void:
 			for index in model.meshes:
 				var mesh: MeshInstance3D = model.meshes[index]
 				var old_mesh: MeshInstance3D = before[index]
-				var shape := model.colliders[index].get_child(0) as CollisionShape3D
 				var old_shape := old_mesh.get_node("InspectionCollider").get_child(0) as CollisionShape3D
-				check(shape.shape is ConcavePolygonShape3D and shape.shape.get_faces() == old_shape.shape.get_faces(),
-					"Runtime picking faces match the prior cache exactly")
+				var joined := PackedVector3Array()
+				for piece in model.colliders[index].get_children():
+					check(piece is CollisionShape3D and piece.shape is ConcavePolygonShape3D, "Runtime picking pieces are triangle shapes")
+					joined.append_array(piece.shape.get_faces())
+				check(joined == old_shape.shape.get_faces(), "Runtime picking faces, joined across pieces, match the prior cache exactly")
 			# Exercise the fresh-import saving path as well as migration from a prior cache.
 			model.assign_cache_owners(model.source_scene)
 			var repacked := PackedScene.new()

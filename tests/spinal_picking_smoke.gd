@@ -38,9 +38,10 @@ func run() -> void:
 		check((await model.load_body(reference)).is_empty(), "Load normalized picking resources")
 		var maximum_error := 0.0
 		for index in model.meshes:
-			var holder: CollisionShape3D = model.colliders[index].get_child(0)
 			var faces: PackedVector3Array = model.meshes[index].mesh.get_faces()
-			var recovered: PackedVector3Array = holder.transform * holder.shape.get_faces()
+			var recovered := PackedVector3Array()
+			for holder in model.colliders[index].get_children():
+				recovered.append_array(holder.transform * holder.shape.get_faces())
 			check(recovered.size() == faces.size(), "Picking retains every source triangle")
 			for vertex in range(0, faces.size(), 97):
 				maximum_error = maxf(maximum_error, recovered[vertex].distance_to(faces[vertex]))

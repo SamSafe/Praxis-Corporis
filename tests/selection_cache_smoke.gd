@@ -27,6 +27,20 @@ func run() -> void:
 		model.free()
 		quit(1)
 		return
+	# Large source meshes arrive as several whole-triangle pieces that rejoin to the source faces.
+	var largest := 0
+	var split_meshes := 0
+	for index in model.colliders:
+		var pieces: Array = model.colliders[index].get_children()
+		var joined := PackedVector3Array()
+		for piece in pieces:
+			largest = maxi(largest, piece.shape.get_faces().size() / 3)
+			joined.append_array(piece.shape.get_faces())
+		if pieces.size() > 1:
+			split_meshes += 1
+			check(joined == model.meshes[index].mesh.get_faces(), "Split picking pieces rejoin to the exact source faces")
+	check(largest <= 40000, "No picking piece exceeds 40,000 triangles (largest %d)" % largest)
+	check(split_meshes > 0, "The largest source meshes are split into picking pieces")
 	model.select("anatomy.heart.valve.mitral")
 	model.checkpoint()
 	model.offset_selection(Vector3(0.02, 0.01, 0.0))
@@ -36,7 +50,7 @@ func run() -> void:
 	var original_undo := model.undo_stack.duplicate(true)
 	var original_selected := model.selected_id
 	var source_batch := load(ContentBundle.selection_batch_path(record.id, record.sha256, 0)) as PreparedSelection
-	for fault in ["missing_manifest", "missing_batch", "wrong_engine", "wrong_source", "unknown_node", "duplicate_node", "missing_meshes"]:
+	for fault in ["missing_manifest", "missing_batch", "wrong_engine", "wrong_source", "unknown_node", "duplicate_node", "missing_piece_counts", "missing_meshes"]:
 		var broken := record.duplicate(true)
 		broken.id = "qa-selection-%d-%s" % [Time.get_ticks_usec(), fault]
 		var geometry := ContentBundle.prepared_scene_path(broken.id, broken.sha256)
@@ -45,7 +59,7 @@ func run() -> void:
 		check(DirAccess.copy_absolute(ContentBundle.prepared_scene_path(record.id, record.sha256), geometry) == OK,
 			"Create an independent geometry fixture")
 		if fault != "missing_manifest":
-			var manifest := {"schema_version": 1, "reference_id": broken.id, "source_sha256": record.sha256,
+			var manifest := {"schema_version": ContentBundle.SELECTION_SCHEMA, "reference_id": broken.id, "source_sha256": record.sha256,
 				"engine": "wrong-engine" if fault == "wrong_engine" else Engine.get_version_info().string, "batch_count": 1}
 			var file := FileAccess.open(manifest_path, FileAccess.WRITE)
 			file.store_string(JSON.stringify(manifest))
@@ -55,11 +69,16 @@ func run() -> void:
 			batch.engine = Engine.get_version_info().string
 			batch.mesh_nodes = PackedInt32Array([source_batch.mesh_nodes[0]])
 			batch.shapes.append(source_batch.shapes[0])
+			batch.piece_counts = PackedInt32Array([1])
 			if fault == "unknown_node":
 				batch.mesh_nodes[0] = -777
 			elif fault == "duplicate_node":
+				# A whole (one-piece) mesh listed twice is more pieces than it declares.
 				batch.mesh_nodes.append(batch.mesh_nodes[0])
 				batch.shapes.append(batch.shapes[0])
+				batch.piece_counts.append(1)
+			elif fault == "missing_piece_counts":
+				batch.piece_counts = PackedInt32Array()
 			check(ResourceSaver.save(batch, batch_path) == OK, "Create an independent picking fixture")
 			if fault == "missing_batch":
 				check(DirAccess.remove_absolute(batch_path) == OK, "Remove only the independent picking fixture")

@@ -311,15 +311,17 @@ func prepare_body(record: Dictionary) -> String:
 			collider.collision_layer = 1
 			collider.collision_mask = 0
 			collider.set_meta("mesh_index", int(index))
-			var shape := CollisionShape3D.new()
-			shape.shape = mesh.mesh.create_trimesh_shape() if preparing_cache else next_shapes[int(index)]
-			if preparing_cache and picking_scale != 1.0:
-				# Normalize collision arithmetic for tiny source triangles, then invert the
-				# representation transform. Display meshes and source coordinates stay exact.
-				var faces: PackedVector3Array = shape.shape.get_faces()
-				shape.shape.set_faces(Transform3D(Basis.from_scale(Vector3.ONE * picking_scale), Vector3.ZERO) * faces)
-			shape.scale = Vector3.ONE / picking_scale
-			collider.add_child(shape)
+			var pieces: Array = [mesh.mesh.create_trimesh_shape()] if preparing_cache else next_shapes[int(index)]
+			for piece in pieces:
+				var shape := CollisionShape3D.new()
+				shape.shape = piece
+				if preparing_cache and picking_scale != 1.0:
+					# Normalize collision arithmetic for tiny source triangles, then invert the
+					# representation transform. Display meshes and source coordinates stay exact.
+					var faces: PackedVector3Array = shape.shape.get_faces()
+					shape.shape.set_faces(Transform3D(Basis.from_scale(Vector3.ONE * picking_scale), Vector3.ZERO) * faces)
+				shape.scale = Vector3.ONE / picking_scale
+				collider.add_child(shape)
 			mesh.add_child(collider)
 		next_colliders[int(index)] = collider
 		# Bound work between yields; one mesh remains an indivisible geometry operation.
@@ -380,6 +382,7 @@ func load_prepared_selection(record: Dictionary, root_record: Dictionary) -> Dic
 	for index in root_record.mesh_nodes:
 		expected[int(index)] = true
 	var shapes := {}
+	var piece_totals := {}
 	var yield_frames := 0
 	for batch_index in count:
 		if cancel_requested:
@@ -410,18 +413,25 @@ func load_prepared_selection(record: Dictionary, root_record: Dictionary) -> Dic
 		record_resource_operation("collect", started)
 		if cancel_requested:
 			return {"error": LOAD_CANCELED}
-		if batch == null or batch.source_sha256 != record.sha256 or batch.engine != Engine.get_version_info().string or batch.mesh_nodes.is_empty() or batch.mesh_nodes.size() != batch.shapes.size():
+		if batch == null or batch.source_sha256 != record.sha256 or batch.engine != Engine.get_version_info().string or batch.mesh_nodes.is_empty() or batch.mesh_nodes.size() != batch.shapes.size() or batch.piece_counts.size() != batch.mesh_nodes.size():
 			return {"error": "Prepared picking shapes do not match the source reference."}
 		if batch.coordinate_scale != float(record.get("picking_scale", 1.0)):
 			return {"error": "Prepared picking coordinates do not match this reference. Re-prepare the source or re-extract the complete build."}
 		for i in batch.mesh_nodes.size():
 			var index: int = batch.mesh_nodes[i]
-			if not expected.has(index) or shapes.has(index) or not batch.shapes[i] is ConcavePolygonShape3D:
+			var total: int = batch.piece_counts[i]
+			if not expected.has(index) or not batch.shapes[i] is ConcavePolygonShape3D or total < 1 or piece_totals.get(index, total) != total or shapes.get(index, []).size() >= total:
 				return {"error": "Prepared picking shapes do not match the source mesh catalogue."}
-			shapes[index] = batch.shapes[i]
+			piece_totals[index] = total
+			if not shapes.has(index):
+				shapes[index] = []
+			shapes[index].append(batch.shapes[i])
 		prepared_selection_batches += 1
 	if shapes.size() != expected.size():
 		return {"error": "Prepared picking shapes omit source meshes."}
+	for index in shapes:
+		if shapes[index].size() != piece_totals[index]:
+			return {"error": "Prepared picking shapes omit pieces of a source mesh."}
 	return {"shapes": shapes, "yield_frames": yield_frames}
 
 

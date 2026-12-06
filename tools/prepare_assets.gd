@@ -93,44 +93,73 @@ func migrate_geometry_cache(record: Dictionary, model: Node3D) -> String:
 	return ""
 
 
-func write_selection_batch(record: Dictionary, nodes: Array[int], shapes: Array[Shape3D], index: int) -> Error:
+## Largest picking piece; a larger source mesh is split so one shape never stalls a frame.
+const PIECE_TRIANGLES := 40000
+const TRIANGLE_BUDGET := 80000
+const MESH_LIMIT := 32
+
+
+func write_selection_batch(record: Dictionary, nodes: Array[int], shapes: Array[Shape3D], pieces: Array[int], index: int) -> Error:
 	var batch := PreparedSelection.new()
 	batch.source_sha256 = record.sha256
 	batch.engine = Engine.get_version_info().string
 	batch.mesh_nodes = PackedInt32Array(nodes)
 	batch.shapes = shapes.duplicate()
+	batch.piece_counts = PackedInt32Array(pieces)
 	batch.coordinate_scale = float(record.get("picking_scale", 1.0))
 	return ResourceSaver.save(batch, ContentBundle.selection_batch_path(record.id, record.sha256, index))
+
+
+## Split one picking shape into whole-triangle pieces of at most PIECE_TRIANGLES, in source order.
+static func split_shape(shape: ConcavePolygonShape3D) -> Array[ConcavePolygonShape3D]:
+	var faces := shape.get_faces()
+	var triangles := faces.size() / 3
+	var pieces: Array[ConcavePolygonShape3D] = [shape]
+	if triangles <= PIECE_TRIANGLES:
+		return pieces
+	pieces.clear()
+	var count := ceili(float(triangles) / PIECE_TRIANGLES)
+	var size := ceili(float(triangles) / count)
+	for start in range(0, triangles, size):
+		var piece := ConcavePolygonShape3D.new()
+		piece.backface_collision = shape.backface_collision
+		piece.set_faces(faces.slice(start * 3, mini(start + size, triangles) * 3))
+		pieces.append(piece)
+	return pieces
 
 
 func save_selection_batches(record: Dictionary, model: Node3D) -> String:
 	var nodes: Array[int] = []
 	var shapes: Array[Shape3D] = []
+	var pieces: Array[int] = []
 	var triangles := 0
 	var batch_count := 0
 	for index in model.meshes:
 		var collision: CollisionShape3D = model.colliders[index].get_child(0)
-		var shape := collision.shape as ConcavePolygonShape3D
-		var count := shape.get_faces().size() / 3
-		if not nodes.is_empty() and (triangles + count > 80000 or nodes.size() >= 32):
-			if write_selection_batch(record, nodes, shapes, batch_count) != OK:
-				return "Could not save prepared picking shapes."
-			batch_count += 1
-			nodes.clear()
-			shapes.clear()
-			triangles = 0
-		nodes.append(int(index))
-		shapes.append(shape)
-		triangles += count
+		var split := split_shape(collision.shape as ConcavePolygonShape3D)
+		for piece in split:
+			var count := piece.get_faces().size() / 3
+			if not nodes.is_empty() and (triangles + count > TRIANGLE_BUDGET or nodes.size() >= MESH_LIMIT):
+				if write_selection_batch(record, nodes, shapes, pieces, batch_count) != OK:
+					return "Could not save prepared picking shapes."
+				batch_count += 1
+				nodes.clear()
+				shapes.clear()
+				pieces.clear()
+				triangles = 0
+			nodes.append(int(index))
+			shapes.append(piece)
+			pieces.append(split.size())
+			triangles += count
 	if not nodes.is_empty():
-		if write_selection_batch(record, nodes, shapes, batch_count) != OK:
+		if write_selection_batch(record, nodes, shapes, pieces, batch_count) != OK:
 			return "Could not save prepared picking shapes."
 		batch_count += 1
-	var manifest := {"schema_version": 1, "reference_id": record.id, "source_sha256": record.sha256,
+	var manifest := {"schema_version": ContentBundle.SELECTION_SCHEMA, "reference_id": record.id, "source_sha256": record.sha256,
 		"engine": Engine.get_version_info().string, "batch_count": batch_count,
 		"coordinate_scale": float(record.get("picking_scale", 1.0)),
-		"triangle_budget": 80000, "mesh_limit": 32,
-		"limits": "A single source mesh may exceed the triangle budget; no geometry is split or simplified."}
+		"triangle_budget": TRIANGLE_BUDGET, "mesh_limit": MESH_LIMIT, "piece_triangles": PIECE_TRIANGLES,
+		"limits": "Source meshes over the piece size are split into whole-triangle pieces in source order; no geometry is simplified."}
 	var path := ContentBundle.selection_manifest_path(record.id, record.sha256)
 	var file := FileAccess.open(path + ".tmp", FileAccess.WRITE)
 	if file == null:

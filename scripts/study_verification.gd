@@ -624,6 +624,14 @@ static func verify_study_reader(viewer: Control, rendered: bool = false) -> bool
 	var valid := true
 	var captured := 0
 	if viewer.chest_supported(): # HRA bodies; the complete body has its own smoke test
+		# Every card is read at the default text size in the workspace. The larger text and
+		# the expanded layout repeat the same card-independent checks, so they read every
+		# eighth card plus the longest card and the two cards captured in native QA.
+		var longest := ""
+		for card_id in viewer.study_content.data.cards:
+			var id: String = viewer.study_content.structure_id(card_id, viewer.model.structures)
+			if not id.is_empty() and (longest.is_empty() or viewer.study_content.text(id, viewer.model.structures).length() > viewer.study_content.text(longest, viewer.model.structures).length()):
+				longest = id
 		for scale in [1.0, 1.3]:
 			var settings := preferences.duplicate(true)
 			settings.text_scale = scale
@@ -633,11 +641,15 @@ static func verify_study_reader(viewer: Control, rendered: bool = false) -> bool
 			for layout in [false, true]:
 				viewer.set_scene_expanded(layout)
 				var index := 0
+				var position := 0
 				for card_id in viewer.study_content.data.cards:
 					# Mapped cards resolve to this body's source structure; a
 					# sex-specific card has none in the other body.
 					var id: String = viewer.study_content.structure_id(card_id, viewer.model.structures)
 					if id.is_empty():
+						continue
+					position += 1
+					if (scale != 1.0 or layout) and position % 8 != 1 and id not in [longest, "anatomy.heart", "anatomy.heart.valve.mitral"]:
 						continue
 					viewer.select_structure(id, false)
 					await viewer.get_tree().process_frame

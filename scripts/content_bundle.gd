@@ -3,6 +3,8 @@ extends RefCounted
 
 const PACK_NAME := "anatomy.pck"
 const PREPARED_GEOMETRY_VERSION := 2
+## Schema 2 splits large picking meshes into pieces so no single shape stalls a frame.
+const SELECTION_SCHEMA := 2
 const DEVELOPER_DIRECTORIES := ["res://dist", "res://build", "res://tests", "res://tools", "res://docs", "res://addons"]
 
 
@@ -23,7 +25,7 @@ static func selection_batch_count(reference_id: String, digest: String) -> int:
 	if not FileAccess.file_exists(path):
 		return 0
 	var manifest = JSON.parse_string(FileAccess.get_file_as_string(path))
-	if not manifest is Dictionary or manifest.get("schema_version") != 1 or manifest.get("reference_id") != reference_id or manifest.get("source_sha256") != digest or manifest.get("engine") != Engine.get_version_info().string:
+	if not manifest is Dictionary or manifest.get("schema_version") != SELECTION_SCHEMA or manifest.get("reference_id") != reference_id or manifest.get("source_sha256") != digest or manifest.get("engine") != Engine.get_version_info().string:
 		return 0
 	var count = manifest.get("batch_count", 0)
 	if not (count is int or count is float) or not is_finite(float(count)) or count < 1 or count > 2000 or float(count) != int(count):

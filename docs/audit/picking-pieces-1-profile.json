@@ -1,0 +1,379 @@
+{
+  "engine_actual": "4.7.2.stable.official.ed1daf0bf",
+  "renderer": "OpenGL API 3.3.0 Core Profile Context 25.10.37.03.260407 - Compatibility - Using Device: ATI Technologies Inc. - AMD Radeon(TM) Graphics",
+  "process_memory_observations": {
+    "peak_working_set_bytes_observed": 2670858240,
+    "maximum_private_bytes_sampled": 2760564736,
+    "sampling_interval_ms": 500,
+    "scope": "Entire native process; not per-scene or GPU memory."
+  },
+  "schema_version": 1,
+  "result": "passed raw measurement/complete workload validation; native exit code 0",
+  "recorded_at_utc": "2026-12-06T06:10:40.537223+00:00",
+  "source_revision": "d1874a3927eb43efd123983b6832b1eaa5192cf7",
+  "artifact": {
+    "file": "PraxisCorporis-Windows-x64-private.zip",
+    "bytes": 670847262,
+    "sha256": "f63d6270d36d1b9d34ee1614e0cc489e4942cdd4bfffd3a222ce54728e8cc7d5",
+    "architectures": [
+      "x86_64"
+    ]
+  },
+  "host": {
+    "os_caption": "Microsoft Windows 11 Home",
+    "cpus": [
+      {
+        "Name": "AMD Ryzen 5 PRO 6650U with Radeon Graphics     ",
+        "NumberOfLogicalProcessors": 12
+      }
+    ],
+    "total_physical_ram_bytes": 15859003392,
+    "active_power_scheme": "Power Scheme GUID: 381b4222-f694-41f0-9685-ff5bb260df2e  (Balanced)",
+    "os_build": "26300",
+    "reported_graphics_adapters": [
+      {
+        "Name": "AMD Radeon(TM) Graphics",
+        "DriverVersion": "32.0.21037.3009"
+      }
+    ],
+    "os_version": "10.0.26300"
+  },
+  "configuration": {
+    "seconds": 5,
+    "warmup_seconds": 1,
+    "repetitions": 1,
+    "window_pixels": [
+      1440,
+      900
+    ],
+    "scene_view": "workspace",
+    "render_fraction": 1.0
+  },
+  "started_at_utc": "2026-12-06T06:08:22.050532+00:00",
+  "profiler_sha256": "0542a41c02e9d139311b24c24174fd2470bb700c1c1960a58cfacbabcd9e4abf",
+  "verifier_sha256": "fe6599f6d9b7d76af7a37e599fe0c241cb6675a553c2377cc6fd280d8b0d4080",
+  "validator_sha256": "bf85f5992659d0238370a5df4004961e6876db65bcd74a07744adfaef690165d",
+  "raw_profile": {
+    "file": "render-profile.json",
+    "sha256": "43c8a4477ce369e15423612787fb5dd13fe8cf50be7a5b036fdc38526e9a82d5"
+  },
+  "scene_summary": [
+    {
+      "reference": "female",
+      "scene": "whole-body orbit",
+      "frames": 300,
+      "seconds": 5.006138,
+      "fps": 59.92643430924198,
+      "p95_ms": 17.009,
+      "p99_ms": 17.267,
+      "maximum_ms": 17.389,
+      "repetition": 1,
+      "frames_over_100_ms": 0,
+      "slow_percent": 0.0
+    },
+    {
+      "reference": "female",
+      "scene": "chest orbit with faded lungs and local labels",
+      "frames": 300,
+      "seconds": 5.008437,
+      "fps": 59.898926551337276,
+      "p95_ms": 18.064,
+      "p99_ms": 18.806,
+      "maximum_ms": 22.832,
+      "repetition": 1,
+      "frames_over_100_ms": 0,
+      "slow_percent": 0.0
+    },
+    {
+      "reference": "female",
+      "scene": "isolated supplied-part orbit",
+      "frames": 300,
+      "seconds": 5.007798,
+      "fps": 59.90656971387424,
+      "p95_ms": 17.885,
+      "p99_ms": 18.182,
+      "maximum_ms": 18.365,
+      "repetition": 1,
+      "frames_over_100_ms": 0,
+      "slow_percent": 0.0
+    },
+    {
+      "reference": "male",
+      "scene": "whole-body orbit",
+      "frames": 300,
+      "seconds": 5.007439,
+      "fps": 59.910864615624874,
+      "p95_ms": 17.19,
+      "p99_ms": 17.42,
+      "maximum_ms": 17.931,
+      "repetition": 1,
+      "frames_over_100_ms": 0,
+      "slow_percent": 0.0
+    },
+    {
+      "reference": "male",
+      "scene": "chest orbit with faded lungs and local labels",
+      "frames": 300,
+      "seconds": 5.008984,
+      "fps": 59.892385361981596,
+      "p95_ms": 17.594,
+      "p99_ms": 18.445,
+      "maximum_ms": 18.705,
+      "repetition": 1,
+      "frames_over_100_ms": 0,
+      "slow_percent": 0.0
+    },
+    {
+      "reference": "male",
+      "scene": "isolated supplied-part orbit",
+      "frames": 300,
+      "seconds": 5.006193,
+      "fps": 59.92577593392824,
+      "p95_ms": 17.926,
+      "p99_ms": 18.307,
+      "maximum_ms": 18.695,
+      "repetition": 1,
+      "frames_over_100_ms": 0,
+      "slow_percent": 0.0
+    },
+    {
+      "reference": "bodyparts-male-complete",
+      "scene": "whole-body orbit",
+      "frames": 282,
+      "seconds": 5.016215,
+      "fps": 56.217686044158796,
+      "p95_ms": 20.542,
+      "p99_ms": 25.182,
+      "maximum_ms": 26.392,
+      "repetition": 1,
+      "frames_over_100_ms": 0,
+      "slow_percent": 0.0
+    },
+    {
+      "reference": "bodyparts-male-complete",
+      "scene": "chest orbit with faded lungs and local labels",
+      "frames": 300,
+      "seconds": 5.007949,
+      "fps": 59.904763407135334,
+      "p95_ms": 29.824,
+      "p99_ms": 30.754,
+      "maximum_ms": 35.422,
+      "repetition": 1,
+      "frames_over_100_ms": 0,
+      "slow_percent": 0.33333333333333337
+    },
+    {
+      "reference": "bodyparts-male-complete",
+      "scene": "isolated supplied-part orbit",
+      "frames": 300,
+      "seconds": 5.009027,
+      "fps": 59.89187121570717,
+      "p95_ms": 17.785,
+      "p99_ms": 18.431,
+      "maximum_ms": 19.208,
+      "repetition": 1,
+      "frames_over_100_ms": 0,
+      "slow_percent": 0.0
+    },
+    {
+      "reference": "bodyparts-male-bones-study",
+      "scene": "whole-body orbit",
+      "frames": 300,
+      "seconds": 5.007664,
+      "fps": 59.9081727528045,
+      "p95_ms": 17.543,
+      "p99_ms": 18.076,
+      "maximum_ms": 18.838,
+      "repetition": 1,
+      "frames_over_100_ms": 0,
+      "slow_percent": 0.0
+    },
+    {
+      "reference": "bodyparts-male-bones-study",
+      "scene": "isolated supplied-part orbit",
+      "frames": 300,
+      "seconds": 5.007203,
+      "fps": 59.91368834057657,
+      "p95_ms": 17.922,
+      "p99_ms": 18.336,
+      "maximum_ms": 18.47,
+      "repetition": 1,
+      "frames_over_100_ms": 0,
+      "slow_percent": 0.0
+    },
+    {
+      "reference": "hra-v1-2-female-cord-study",
+      "scene": "whole-body orbit",
+      "frames": 300,
+      "seconds": 5.007442,
+      "fps": 59.91082872252939,
+      "p95_ms": 17.744,
+      "p99_ms": 18.121,
+      "maximum_ms": 18.988,
+      "repetition": 1,
+      "frames_over_100_ms": 0,
+      "slow_percent": 0.0
+    },
+    {
+      "reference": "hra-v1-2-female-cord-study",
+      "scene": "isolated supplied-part orbit",
+      "frames": 300,
+      "seconds": 5.00806,
+      "fps": 59.90343566171331,
+      "p95_ms": 17.958,
+      "p99_ms": 18.379,
+      "maximum_ms": 19.331,
+      "repetition": 1,
+      "frames_over_100_ms": 0,
+      "slow_percent": 0.0
+    },
+    {
+      "reference": "hra-v1-2-female-vertebrae-study",
+      "scene": "whole-body orbit",
+      "frames": 300,
+      "seconds": 5.007476,
+      "fps": 59.91042193711962,
+      "p95_ms": 17.921,
+      "p99_ms": 18.193,
+      "maximum_ms": 18.575,
+      "repetition": 1,
+      "frames_over_100_ms": 0,
+      "slow_percent": 0.0
+    },
+    {
+      "reference": "hra-v1-2-female-vertebrae-study",
+      "scene": "isolated supplied-part orbit",
+      "frames": 300,
+      "seconds": 5.008162,
+      "fps": 59.90221562321667,
+      "p95_ms": 18.26,
+      "p99_ms": 18.779,
+      "maximum_ms": 19.078,
+      "repetition": 1,
+      "frames_over_100_ms": 0,
+      "slow_percent": 0.0
+    },
+    {
+      "reference": "hra-v1-2-male-cord-study",
+      "scene": "whole-body orbit",
+      "frames": 300,
+      "seconds": 5.008788,
+      "fps": 59.89472902426695,
+      "p95_ms": 18.145,
+      "p99_ms": 18.725,
+      "maximum_ms": 18.928,
+      "repetition": 1,
+      "frames_over_100_ms": 0,
+      "slow_percent": 0.0
+    },
+    {
+      "reference": "hra-v1-2-male-cord-study",
+      "scene": "isolated supplied-part orbit",
+      "frames": 300,
+      "seconds": 5.00709,
+      "fps": 59.91504047260984,
+      "p95_ms": 18.247,
+      "p99_ms": 18.604,
+      "maximum_ms": 18.964,
+      "repetition": 1,
+      "frames_over_100_ms": 0,
+      "slow_percent": 0.0
+    },
+    {
+      "reference": "hra-v1-2-male-vertebrae-study",
+      "scene": "whole-body orbit",
+      "frames": 300,
+      "seconds": 5.007984,
+      "fps": 59.904344742315466,
+      "p95_ms": 17.753,
+      "p99_ms": 18.103,
+      "maximum_ms": 18.339,
+      "repetition": 1,
+      "frames_over_100_ms": 0,
+      "slow_percent": 0.0
+    },
+    {
+      "reference": "hra-v1-2-male-vertebrae-study",
+      "scene": "isolated supplied-part orbit",
+      "frames": 300,
+      "seconds": 5.007423,
+      "fps": 59.91105604619382,
+      "p95_ms": 17.772,
+      "p99_ms": 18.13,
+      "maximum_ms": 18.551,
+      "repetition": 1,
+      "frames_over_100_ms": 0,
+      "slow_percent": 0.0
+    }
+  ],
+  "load_summary": [
+    {
+      "reference": "female",
+      "repetition": 1,
+      "wall_seconds": 4.266612,
+      "maximum_process_gap_ms": 93.767,
+      "intervals_over_100_ms": 0
+    },
+    {
+      "reference": "male",
+      "repetition": 1,
+      "wall_seconds": 3.413149,
+      "maximum_process_gap_ms": 71.628,
+      "intervals_over_100_ms": 0
+    },
+    {
+      "reference": "bodyparts-male-complete",
+      "repetition": 1,
+      "wall_seconds": 5.310505,
+      "maximum_process_gap_ms": 146.413,
+      "intervals_over_100_ms": 1
+    },
+    {
+      "reference": "bodyparts-male-bones-study",
+      "repetition": 1,
+      "wall_seconds": 0.454479,
+      "maximum_process_gap_ms": 44.251,
+      "intervals_over_100_ms": 0
+    },
+    {
+      "reference": "hra-v1-2-female-cord-study",
+      "repetition": 1,
+      "wall_seconds": 0.259968,
+      "maximum_process_gap_ms": 58.137,
+      "intervals_over_100_ms": 0
+    },
+    {
+      "reference": "hra-v1-2-female-vertebrae-study",
+      "repetition": 1,
+      "wall_seconds": 0.368342,
+      "maximum_process_gap_ms": 59.41,
+      "intervals_over_100_ms": 0
+    },
+    {
+      "reference": "hra-v1-2-male-cord-study",
+      "repetition": 1,
+      "wall_seconds": 0.092256,
+      "maximum_process_gap_ms": 21.852,
+      "intervals_over_100_ms": 0
+    },
+    {
+      "reference": "hra-v1-2-male-vertebrae-study",
+      "repetition": 1,
+      "wall_seconds": 0.309285,
+      "maximum_process_gap_ms": 53.539,
+      "intervals_over_100_ms": 0
+    }
+  ],
+  "context": "Plugged in, foreground, developer session idle; split picking pieces candidate run 1",
+  "limits": [
+    "Repeated runs in one process; later references/repetitions can reuse resources and OS file caches.",
+    "Process memory sampled every 500ms across the full run; not GPU or per-scene memory.",
+    "Workspace windows include side panels; expanded native scenes are checked against the full requested window pixels.",
+    "Frame-callback cadence and load gaps are observations, not GPU timestamps or presentation latency.",
+    "One Windows host does not close Mac, representative-hardware, human-input or anatomy-review gates."
+  ],
+  "session_cleanup": {
+    "status": "removed",
+    "path": "C:\\Users\\king-\\AppData\\Local\\Temp\\PraxisCorporis-QA-13def456c77c4eb3a77106d1f04ce6b3"
+  }
+}

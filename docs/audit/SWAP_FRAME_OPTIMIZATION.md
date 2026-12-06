@@ -67,3 +67,39 @@ part of this change.
 
 The profiler sample loop now stops on the same frame timestamp it reports. The first
 baseline run stopped one sample at 4.999954 s and failed validation.
+
+## Picking pieces (2026-12-06)
+
+The two remaining 300 ms frames came from setting up the two largest picking shapes.
+Picking data now uses a new prepared format (manifest schema 2):
+
+- Any source mesh over 40,000 triangles is split into whole-triangle pieces of at
+  most 40,000, in source order. Each piece is its own shape under the mesh's one
+  picking body.
+- The pieces load in separate groups, still at most 80,000 triangles and 32 entries
+  per group.
+- Each group entry records how many pieces its mesh has. Loading rejects a missing or
+  surplus piece, and joined pieces must give back the exact source faces.
+- Nothing is simplified. Older schema-1 picking data is re-prepared automatically:
+  `tools/prepare_assets.gd` took 40 s for every reference on this host. The female
+  body now loads in 82 picking groups instead of 75.
+
+Release measurements used the same host and settings as above. The candidate is the
+working tree on top of `d1874a3`. Each cell is the maximum process gap in ms and the
+number of frames over 100 ms:
+
+| Load | Swap-frame candidate | Picking pieces |
+|---|---|---|
+| Female (first load, no previous body) | 308 / 3, 314 / 3 | 94 / 0, 64 / 0 |
+| Male (replaces female) | 100 / 0, 142 / 1 | 72 / 0, 70 / 0 |
+| Complete male (replaces male) | 160 / 2, 246 / 2 | 146 / 1, 141 / 1 |
+| Bone study and spinal studies | 22–60 / 0 | 22–60 / 0 |
+
+The female load's wall time fell from 4.57 s to 4.27 and 4.23 s. Every HRA, bone and
+spinal orbit holds 59.9 fps. The complete male body's whole-body orbit measured 56.2
+and 59.9 fps, against 50.8 in the earlier first run.
+
+Raw files: [run 1](picking-pieces-1-profile.json), [run 2](picking-pieces-2-profile.json).
+The complete male body still has one frame of about 140 ms in its load. Its largest
+picking piece is now at most 40,000 triangles, so the frame is probably the swap frame
+measured above; this round did not time it.
