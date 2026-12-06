@@ -36,8 +36,9 @@ func run() -> void:
 	var stomach_conditions: Array = content.conditions_for("anatomy.stomach")
 	for condition in ["condition.gerd", "condition.peptic-ulcer", "condition.stomach-cancer", "condition.hiatal-hernia"]:
 		check(condition in stomach_conditions and content.condition_available(condition, viewer.model.structures), "Stomach offers " + condition)
-	# Revision 24: conditions shown on the complete body's own muscle cards.
-	for pair in [["anatomy.rotator-cuff", "condition.rotator-cuff"], ["anatomy.forearm-extensors", "condition.tennis-elbow"], ["anatomy.forearm-flexors", "condition.carpal-tunnel"], ["anatomy.hand-muscles", "condition.muscle-cramps"]]:
+	# Revisions 24 and 25: conditions shown on the complete body's own muscle, vessel and wrist cards.
+	for pair in [["anatomy.rotator-cuff", "condition.rotator-cuff"], ["anatomy.forearm-extensors", "condition.tennis-elbow"], ["anatomy.forearm-flexors", "condition.carpal-tunnel"], ["anatomy.hand-muscles", "condition.muscle-cramps"],
+			["anatomy.leg-veins", "condition.dvt"], ["anatomy.leg-veins", "condition.varicose-veins"], ["anatomy.arm-arteries", "condition.raynauds"], ["anatomy.flexor-retinaculum", "condition.carpal-tunnel"], ["anatomy.pelvic-floor", "condition.fecal-incontinence"]]:
 		check(not content.structure_id(pair[0], viewer.model.structures).is_empty() and pair[1] in content.conditions_for(pair[0]) and content.condition_available(pair[1], viewer.model.structures), pair[0] + " offers " + pair[1])
 	# A card mapped by name resolves to this body's own part, and back.
 	var adrenal: String = content.structure_id("anatomy.adrenal-glands", viewer.model.structures)

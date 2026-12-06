@@ -61,7 +61,7 @@ class StudyContentTests(unittest.TestCase):
     def test_conditions_are_sourced_reference_locations_with_explicit_associations(self):
         content = json.loads((ROOT / "content/study_content.json").read_text())
         catalogue = json.loads((ROOT / "content/sample_pack.json").read_text())
-        self.assertEqual(len(content["conditions"]), 271)
+        self.assertEqual(len(content["conditions"]), 274)
         for body in catalogue["bodies"]:
             available = {s["id"]: s for s in body["structures"]}
             offered = set()
@@ -98,8 +98,9 @@ class StudyContentTests(unittest.TestCase):
             # they need are only on the complete male body, and the tennis elbow, vaginitis and
             # breast-infection anatomy only on the female), and the 18 of revision 19 (16 on the
             # male body: period pain and primary ovarian insufficiency need the female organs);
-            # none is inferred from missing anatomy.
-            self.assertEqual(len(offered), 246 if body["id"] == "female" else 232)
+            # none is inferred from missing anatomy. Revision 25 adds bowel control problems
+            # (rectum) to both; its varicose veins and Raynaud's need complete-male limb vessels.
+            self.assertEqual(len(offered), 247 if body["id"] == "female" else 233)
             self.assertEqual("condition.bph" in offered, body["id"] == "male")
             self.assertEqual("condition.endometriosis" in offered, body["id"] == "female")
 
@@ -130,7 +131,7 @@ class StudyContentTests(unittest.TestCase):
         content = json.loads((ROOT / "content/study_content.json").read_text())
         catalogue = json.loads((ROOT / "content/sample_pack.json").read_text())
         self.assertEqual(content["expert_review"], "pending")
-        self.assertEqual(len(content["cards"]), 269)
+        self.assertEqual(len(content["cards"]), 278)
         mapped = {}
         for identity, card in content["cards"].items():
             self.assertEqual(card["review_status"], "draft")
@@ -215,7 +216,7 @@ class StudyContentTests(unittest.TestCase):
                 self.assertNotIn(mapping["id"], content["cards"])
         # Cards whose anatomy the complete male source supplies (no female or
         # source-absent parts); see docs/BODY_STUDY_CONTENT.md.
-        self.assertEqual(on_body, 188)
+        self.assertEqual(on_body, 201)
 
     def test_spinal_studies_preserve_ambiguous_source_identity(self):
         studies = json.loads((ROOT / "content/spinal_studies.json").read_text())["bodies"]

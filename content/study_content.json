@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "revision": "body-study-24-draft",
+  "revision": "body-study-25-draft",
   "review_status": "draft",
   "expert_review": "pending",
   "scope": "Private draft explanations covering the chest, abdomen, pelvis, brain, eyes, knees and skin, including selected vessels, kidney interior, intestines, airways, bone tissue, the lymphatic system, deep brain nuclei and the vertebral regions. General anatomy is separate from completeness and accuracy of the supplied source meshes. No source illustrations or video are reused.",
@@ -1824,6 +1824,62 @@
     "tma-suboccipital": {
       "title": "TeachMeAnatomy: The suboccipital muscles",
       "url": "https://teachmeanatomy.info/neck/muscles/suboccipital/"
+    },
+    "tma-upper-limb-veins": {
+      "title": "TeachMeAnatomy: Venous drainage of the upper limb",
+      "url": "https://teachmeanatomy.info/upper-limb/veins/"
+    },
+    "tma-lower-limb-arteries": {
+      "title": "TeachMeAnatomy: Arterial supply to the lower limb",
+      "url": "https://teachmeanatomy.info/lower-limb/vessels/arterial-supply/"
+    },
+    "tma-lower-limb-veins": {
+      "title": "TeachMeAnatomy: Venous drainage of the lower limb",
+      "url": "https://teachmeanatomy.info/lower-limb/vessels/venous-drainage/"
+    },
+    "tma-ophthalmic-nerve": {
+      "title": "TeachMeAnatomy: The ophthalmic division of the trigeminal nerve (CN V1)",
+      "url": "https://teachmeanatomy.info/head/nerves/ophthalmic-nerve/"
+    },
+    "tma-oculomotor": {
+      "title": "TeachMeAnatomy: The oculomotor nerve (CN III)",
+      "url": "https://teachmeanatomy.info/head/cranial-nerves/oculomotor/"
+    },
+    "tma-trochlear": {
+      "title": "TeachMeAnatomy: The trochlear nerve (CN IV)",
+      "url": "https://teachmeanatomy.info/head/cranial-nerves/trochlear-nerve/"
+    },
+    "tma-tongue-muscles": {
+      "title": "TeachMeAnatomy: Muscles of the tongue",
+      "url": "https://teachmeanatomy.info/head/muscles/tongue/"
+    },
+    "tma-pharynx": {
+      "title": "TeachMeAnatomy: The pharynx",
+      "url": "https://teachmeanatomy.info/neck/viscera/pharynx/"
+    },
+    "tma-carpal-tunnel": {
+      "title": "TeachMeAnatomy: The carpal tunnel",
+      "url": "https://teachmeanatomy.info/upper-limb/areas/carpal-tunnel/"
+    },
+    "tma-external-nose": {
+      "title": "TeachMeAnatomy: The external nose",
+      "url": "https://teachmeanatomy.info/head/organs/the-nose/external-nose/"
+    },
+    "nhlbi-varicose-veins": {
+      "title": "NHLBI: Varicose veins",
+      "url": "https://www.nhlbi.nih.gov/health/varicose-veins"
+    },
+    "niams-raynauds": {
+      "title": "NIAMS: Raynaud's phenomenon",
+      "url": "https://www.niams.nih.gov/health-topics/raynauds-phenomenon"
+    },
+    "niddk-fecal-incontinence": {
+      "title": "NIDDK: Bowel control problems (fecal incontinence)",
+      "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/bowel-control-problems-fecal-incontinence"
+    },
+    "niddk-fecal-incontinence-causes": {
+      "title": "NIDDK: Symptoms and causes of bowel control problems",
+      "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/bowel-control-problems-fecal-incontinence/symptoms-causes"
     }
   },
   "cards": {
@@ -3298,11 +3354,43 @@
             "ontology": "-"
           }
         ],
-        "bodyparts-male-complete": {
-          "id": "source.bodyparts3d-v4-complete.FMA79876",
-          "source_name": "FMA79876",
-          "ontology": "FMA79876"
-        }
+        "bodyparts-male-complete": [
+          {
+            "id": "source.bodyparts3d-v4-complete.FMA79876",
+            "source_name": "FMA79876",
+            "ontology": "FMA79876"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ1761",
+            "source_name": "FJ1761",
+            "ontology": "FMA73464"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ1735",
+            "source_name": "FJ1735",
+            "ontology": "FMA73462"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ1809",
+            "source_name": "FJ1809",
+            "ontology": "FMA73463"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ1736",
+            "source_name": "FJ1736",
+            "ontology": "FMA73461"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ1774",
+            "source_name": "FJ1774",
+            "ontology": "FMA62394"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ1821",
+            "source_name": "FJ1821",
+            "ontology": "FMA62394"
+          }
+        ]
       }
     },
     "anatomy.thalamus": {
@@ -5530,6 +5618,76 @@
             "id": "source.bodyparts3d-v4-complete.FJ2808",
             "source_name": "FJ2808",
             "ontology": "FMA55099"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ2774",
+            "source_name": "FJ2774",
+            "ontology": "FMA46605"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ2791",
+            "source_name": "FJ2791",
+            "ontology": "FMA46604"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ2771",
+            "source_name": "FJ2771",
+            "ontology": "FMA55227"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ2777",
+            "source_name": "FJ2777",
+            "ontology": "FMA55252"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ2773",
+            "source_name": "FJ2773",
+            "ontology": "FMA55118"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ2779",
+            "source_name": "FJ2779",
+            "ontology": "FMA55141"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ2786",
+            "source_name": "FJ2786",
+            "ontology": "FMA55134"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ2789",
+            "source_name": "FJ2789",
+            "ontology": "FMA55237"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ2790",
+            "source_name": "FJ2790",
+            "ontology": "FMA55138"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ2794",
+            "source_name": "FJ2794",
+            "ontology": "FMA55251"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ2795",
+            "source_name": "FJ2795",
+            "ontology": "FMA55117"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ2797",
+            "source_name": "FJ2797",
+            "ontology": "FMA55140"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ2804",
+            "source_name": "FJ2804",
+            "ontology": "FMA55133"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ2807",
+            "source_name": "FJ2807",
+            "ontology": "FMA55230"
           }
         ]
       }
@@ -7467,6 +7625,18 @@
             "source_name": "VH_M_ciliary_body_R",
             "ontology": "FMA:58296"
           }
+        ],
+        "bodyparts-male-complete": [
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ1287",
+            "source_name": "FJ1287",
+            "ontology": "FMA58484"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ1338",
+            "source_name": "FJ1338",
+            "ontology": "FMA58483"
+          }
         ]
       }
     },
@@ -8263,6 +8433,16 @@
             "id": "source.bodyparts3d-v4-complete.FMA78454",
             "source_name": "FMA78454",
             "ontology": "FMA78454"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ1755",
+            "source_name": "FJ1755",
+            "ontology": "FMA61934"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ1803",
+            "source_name": "FJ1803",
+            "ontology": "FMA61934"
           }
         ]
       }
@@ -8756,12 +8936,13 @@
       }
     },
     "anatomy.extraocular-muscles": {
-      "overview": "Six muscles around each eye that move the eyeball: the superior, inferior, medial and lateral rectus muscles and the superior and inferior oblique muscles. They lie in the orbit but are separate from the eyeball.",
+      "overview": "Six muscles around each eye that move the eyeball: the superior, inferior, medial and lateral rectus muscles and the superior and inferior oblique muscles. They lie in the orbit but are separate from the eyeball. The four recti arise from a fibrous ring, the common tendinous ring, around the optic canal at the back of the orbit, and the tendon of the superior oblique passes through a pulley, the trochlea.",
       "function": "The medial rectus turns the eye inward and the lateral rectus outward; the superior rectus mainly raises it and the inferior rectus mainly lowers it. The obliques also raise, lower and rotate the eye.",
       "related": [
         "anatomy.eyes",
         "anatomy.sclera",
-        "anatomy.levator-palpebrae"
+        "anatomy.levator-palpebrae",
+        "anatomy.orbital-nerves"
       ],
       "source_ids": [
         "tm-extraocular",
@@ -8955,6 +9136,26 @@
             "id": "source.bodyparts3d-v4-complete.FMA49044",
             "source_name": "FMA49044",
             "ontology": "FMA49044"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ1291",
+            "source_name": "FJ1291",
+            "ontology": "FMA49073"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ1342",
+            "source_name": "FJ1342",
+            "ontology": "FMA49072"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ1329",
+            "source_name": "FJ1329",
+            "ontology": "FMA49068"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ1380",
+            "source_name": "FJ1380",
+            "ontology": "FMA49067"
           }
         ]
       }
@@ -9356,6 +9557,16 @@
             "id": "source.bodyparts3d-v4-complete.FJ2803",
             "source_name": "FJ2803",
             "ontology": "FMA46589"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ2787",
+            "source_name": "FJ2787",
+            "ontology": "FMA55246"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ2805",
+            "source_name": "FJ2805",
+            "ontology": "FMA55245"
           }
         ]
       }
@@ -10430,7 +10641,8 @@
       "function": "The external iliac vein continues from the femoral vein and drains the leg; the internal iliac vein drains most of the pelvis. The two common iliac veins join to form the inferior vena cava.",
       "related": [
         "anatomy.vena-cava.inferior",
-        "anatomy.pelvis"
+        "anatomy.pelvis",
+        "anatomy.leg-veins"
       ],
       "source_ids": [
         "tm-pelvic-veins",
@@ -10834,7 +11046,8 @@
       "related": [
         "anatomy.teeth",
         "anatomy.soft-palate",
-        "anatomy.pharynx-muscles"
+        "anatomy.pharynx-muscles",
+        "anatomy.tongue-muscles"
       ],
       "source_ids": [
         "seer-mouth",
@@ -10870,7 +11083,21 @@
       ],
       "review_status": "draft",
       "expert_review": "pending",
-      "human_source_review": "pending"
+      "human_source_review": "pending",
+      "geometry": {
+        "bodyparts-male-complete": [
+          {
+            "id": "source.bodyparts3d-v4-complete.FMA52788",
+            "source_name": "FMA52788",
+            "ontology": "FMA52788"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FMA52789",
+            "source_name": "FMA52789",
+            "ontology": "FMA52789"
+          }
+        ]
+      }
     },
     "anatomy.vertebral-column": {
       "overview": "The spine's column of bones: usually 7 cervical, 12 thoracic and 5 lumbar vertebrae (the female body shown here has six lumbar vertebrae), the sacrum and the coccyx, reaching from the base of the skull to the tailbone.",
@@ -12083,7 +12310,7 @@
       }
     },
     "anatomy.pharynx-muscles": {
-      "overview": "The constrictor muscles of the pharynx, the hollow, muscular tube in the neck that runs from behind the nose to the larynx and esophagus.",
+      "overview": "The constrictor muscles of the pharynx, the hollow, muscular tube in the neck that runs from behind the nose to the larynx and esophagus. The complete male body also shows its three longitudinal muscles: the stylopharyngeus, salpingopharyngeus and palatopharyngeus.",
       "function": "When food reaches the pharynx, an involuntary swallowing reflex and wave-like muscle movements push it into the esophagus.",
       "related": [
         "anatomy.esophagus",
@@ -12092,7 +12319,8 @@
       ],
       "source_ids": [
         "nci-def-pharynx",
-        "seer-pharynx"
+        "seer-pharynx",
+        "tma-pharynx"
       ],
       "review_status": "draft",
       "expert_review": "pending",
@@ -12128,6 +12356,36 @@
             "id": "source.bodyparts3d-v4-complete.FJ2752",
             "source_name": "FJ2752",
             "ontology": "FMA46635"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ2743",
+            "source_name": "FJ2743",
+            "ontology": "FMA46672"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ2745",
+            "source_name": "FJ2745",
+            "ontology": "FMA46670"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ2746",
+            "source_name": "FJ2746",
+            "ontology": "FMA46668"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ2755",
+            "source_name": "FJ2755",
+            "ontology": "FMA46671"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ2757",
+            "source_name": "FJ2757",
+            "ontology": "FMA46669"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ2758",
+            "source_name": "FJ2758",
+            "ontology": "FMA46667"
           }
         ],
         "female": [
@@ -12222,7 +12480,8 @@
       "function": "The rest of the nose's framework is flexible cartilage.",
       "related": [
         "anatomy.maxillae",
-        "anatomy.skull"
+        "anatomy.skull",
+        "anatomy.nasal-cartilages"
       ],
       "source_ids": [
         "seer-nose"
@@ -12285,7 +12544,8 @@
       "function": "Supply blood to the arms.",
       "related": [
         "anatomy.aorta.arch",
-        "anatomy.humerus"
+        "anatomy.humerus",
+        "anatomy.arm-arteries"
       ],
       "source_ids": [
         "seer-pathways",
@@ -12315,15 +12575,19 @@
       }
     },
     "anatomy.leg-arteries": {
-      "overview": "The external iliac arteries, whose branches supply the legs.",
-      "function": "Branches of the external iliac artery supply the legs.",
+      "overview": "The arteries of the legs. On each side the external iliac artery passes under the inguinal ligament to become the femoral artery, the main artery of the leg. In the femoral triangle at the top of the thigh it gives off the deep femoral artery (profunda femoris), whose medial and lateral circumflex femoral branches wrap around the femur and whose perforating branches pierce the adductor magnus. The femoral artery then runs down the thigh through the adductor canal and, at the adductor hiatus above the knee, becomes the popliteal artery, which gives genicular branches to the knee. Below the knee it divides into the anterior tibial artery, which continues onto the foot as the dorsalis pedis artery, and a trunk that splits into the posterior tibial and fibular arteries; the posterior tibial artery enters the sole through the tarsal tunnel.",
+      "function": "They carry blood to the thigh, leg and foot. The medial circumflex femoral artery supplies the neck and head of the femur, so a fracture of the femoral neck can damage it and cut off blood to the head of the femur. The femoral artery lies near the surface in the femoral triangle, which makes it easy to reach, for example to pass a catheter up to the heart for coronary angiography.",
       "related": [
         "anatomy.iliac-veins",
-        "anatomy.pelvis"
+        "anatomy.pelvis",
+        "anatomy.leg-veins",
+        "anatomy.iliac-arteries",
+        "anatomy.femur"
       ],
       "source_ids": [
         "seer-pathways",
-        "nhlbi-pad"
+        "nhlbi-pad",
+        "tma-lower-limb-arteries"
       ],
       "review_status": "draft",
       "expert_review": "pending",
@@ -12344,6 +12608,111 @@
             "id": "source.bodyparts3d-v4-complete.FMA18805",
             "source_name": "FMA18805",
             "ontology": "FMA18805"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ2063",
+            "source_name": "FJ2063",
+            "ontology": "FMA21423"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ2057",
+            "source_name": "FJ2057",
+            "ontology": "FMA21422"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ2072",
+            "source_name": "FJ2072",
+            "ontology": "FMA44660"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ2141",
+            "source_name": "FJ2141",
+            "ontology": "FMA44660"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ2066",
+            "source_name": "FJ2066",
+            "ontology": "FMA43908"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ2068",
+            "source_name": "FJ2068",
+            "ontology": "FMA69515"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ2076",
+            "source_name": "FJ2076",
+            "ontology": "FMA43893"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ2077",
+            "source_name": "FJ2077",
+            "ontology": "FMA43891"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ2084",
+            "source_name": "FJ2084",
+            "ontology": "FMA22563"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ2131",
+            "source_name": "FJ2131",
+            "ontology": "FMA43907"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ2136",
+            "source_name": "FJ2136",
+            "ontology": "FMA69514"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ2150",
+            "source_name": "FJ2150",
+            "ontology": "FMA43892"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ2152",
+            "source_name": "FJ2152",
+            "ontology": "FMA43890"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ2167",
+            "source_name": "FJ2167",
+            "ontology": "FMA22562"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ2091",
+            "source_name": "FJ2091",
+            "ontology": "FMA71562"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ2195",
+            "source_name": "FJ2195",
+            "ontology": "FMA71562"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ2092",
+            "source_name": "FJ2092",
+            "ontology": "FMA70821"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ2196",
+            "source_name": "FJ2196",
+            "ontology": "FMA70821"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ2095",
+            "source_name": "FJ2095",
+            "ontology": "FMA71564"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ2204",
+            "source_name": "FJ2204",
+            "ontology": "FMA71564"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ2205",
+            "source_name": "FJ2205",
+            "ontology": "FMA71564"
           }
         ]
       }
@@ -12372,6 +12741,11 @@
             "id": "source.bodyparts3d-v4-complete.FJ1454M",
             "source_name": "FJ1454M",
             "ontology": "FMA9758"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ1455M",
+            "source_name": "FJ1455M",
+            "ontology": "FMA9757"
           }
         ]
       }
@@ -12846,15 +13220,18 @@
       }
     },
     "anatomy.calf-muscles": {
-      "overview": "The gastrocnemius and soleus muscles of each lower leg.",
+      "overview": "The gastrocnemius and soleus muscles of each lower leg. They join in the calcaneal (Achilles) tendon, which attaches to the heel bone (calcaneus).",
       "function": "Point the foot downward (plantar flexion), working against the tibialis anterior.",
       "related": [
         "anatomy.tibialis-anterior",
         "anatomy.tibia",
-        "anatomy.foot-bones"
+        "anatomy.foot-bones",
+        "anatomy.plantaris",
+        "anatomy.deep-calf-muscles"
       ],
       "source_ids": [
-        "seer-lower-muscles"
+        "seer-lower-muscles",
+        "tma-posterior-leg"
       ],
       "review_status": "draft",
       "expert_review": "pending",
@@ -12890,6 +13267,16 @@
             "id": "source.bodyparts3d-v4-complete.FJ1437",
             "source_name": "FJ1437",
             "ontology": "FMA22558"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ1405M",
+            "source_name": "FJ1405M",
+            "ontology": "FMA264844"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ1405",
+            "source_name": "FJ1405",
+            "ontology": "FMA258847"
           }
         ]
       }
@@ -13664,8 +14051,8 @@
       }
     },
     "anatomy.deep-back-muscles": {
-      "overview": "The deep (intrinsic) back muscles on each side of the vertebral column. They include the erector spinae group, a large muscle mass extending from the sacrum to the skull, and the deeper muscles between the spinous and transverse processes of the vertebrae.",
-      "function": "Extend the vertebral column to maintain erect posture, and help bend and turn the spine.",
+      "overview": "The deep (intrinsic) back muscles on each side of the vertebral column. They include the splenius capitis and splenius cervicis, which cover the deeper muscles at the back of the neck, the erector spinae group, a large muscle mass extending from the sacrum to the skull, and the deeper muscles between the spinous and transverse processes of the vertebrae.",
+      "function": "Extend the vertebral column to maintain erect posture, and help bend and turn the spine. The splenius muscles turn the head to the same side and, acting together, extend the head and neck.",
       "related": [
         "anatomy.vertebral-column",
         "anatomy.ribs",
@@ -13848,6 +14235,61 @@
             "id": "source.bodyparts3d-v4-complete.FJ1543M",
             "source_name": "FJ1543M",
             "ontology": "FMA77179"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ1524M",
+            "source_name": "FJ1524M",
+            "ontology": "FMA81753"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ1522M",
+            "source_name": "FJ1522M",
+            "ontology": "FMA23090"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ1545M",
+            "source_name": "FJ1545M",
+            "ontology": "FMA22729"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ1546M",
+            "source_name": "FJ1546M",
+            "ontology": "FMA22727"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ1524",
+            "source_name": "FJ1524",
+            "ontology": "FMA81752"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ1522",
+            "source_name": "FJ1522",
+            "ontology": "FMA23089"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ1545",
+            "source_name": "FJ1545",
+            "ontology": "FMA22728"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ1546",
+            "source_name": "FJ1546",
+            "ontology": "FMA22726"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ1552M",
+            "source_name": "FJ1552M",
+            "ontology": "FMA71309"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ1550M",
+            "source_name": "FJ1550M",
+            "ontology": "FMA71307"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ1525M",
+            "source_name": "FJ1525M",
+            "ontology": "FMA23083"
           }
         ]
       }
@@ -14539,6 +14981,26 @@
             "id": "source.bodyparts3d-v4-complete.FJ1599",
             "source_name": "FJ1599",
             "ontology": "FMA13352"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ1565",
+            "source_name": "FJ1565",
+            "ontology": "FMA13349"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ1574",
+            "source_name": "FJ1574",
+            "ontology": "FMA13347"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ1586",
+            "source_name": "FJ1586",
+            "ontology": "FMA13348"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ1596",
+            "source_name": "FJ1596",
+            "ontology": "FMA13346"
           }
         ]
       }
@@ -14647,7 +15109,8 @@
       "related": [
         "anatomy.mandible",
         "anatomy.hyoid",
-        "anatomy.tongue"
+        "anatomy.tongue",
+        "anatomy.suprahyoid-muscles"
       ],
       "source_ids": [
         "tma-suprahyoid"
@@ -14945,6 +15408,28 @@
             "id": "source.hra-v1-1.male.n824",
             "source_name": "Allen_transverse_temporal_gyrus_Heschls_gyrus_R",
             "ontology": "-"
+          }
+        ],
+        "bodyparts-male-complete": [
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ1837",
+            "source_name": "FJ1837",
+            "ontology": "FMA72801"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ1838",
+            "source_name": "FJ1838",
+            "ontology": "FMA72800"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ1839",
+            "source_name": "FJ1839",
+            "ontology": "FMA72805"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ1840",
+            "source_name": "FJ1840",
+            "ontology": "FMA72804"
           }
         ]
       }
@@ -15453,11 +15938,48 @@
             "ontology": "UBERON:0004616"
           }
         ],
-        "bodyparts-male-complete": {
-          "id": "source.bodyparts3d-v4-complete.FMA24138",
-          "source_name": "FMA24138",
-          "ontology": "FMA24138"
-        }
+        "bodyparts-male-complete": [
+          {
+            "id": "source.bodyparts3d-v4-complete.FMA24138",
+            "source_name": "FMA24138",
+            "ontology": "FMA24138"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FMA12519",
+            "source_name": "FMA12519",
+            "ontology": "FMA12519"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FMA12520",
+            "source_name": "FMA12520",
+            "ontology": "FMA12520"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FMA12523",
+            "source_name": "FMA12523",
+            "ontology": "FMA12523"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FMA12522",
+            "source_name": "FMA12522",
+            "ontology": "FMA12522"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FMA12525",
+            "source_name": "FMA12525",
+            "ontology": "FMA12525"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FMA12524",
+            "source_name": "FMA12524",
+            "ontology": "FMA12524"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FMA12521",
+            "source_name": "FMA12521",
+            "ontology": "FMA12521"
+          }
+        ]
       }
     },
     "anatomy.thoracic-vertebrae": {
@@ -15600,11 +16122,73 @@
             "ontology": "UBERON:0004636"
           }
         ],
-        "bodyparts-male-complete": {
-          "id": "source.bodyparts3d-v4-complete.FMA9140",
-          "source_name": "FMA9140",
-          "ontology": "FMA9140"
-        }
+        "bodyparts-male-complete": [
+          {
+            "id": "source.bodyparts3d-v4-complete.FMA9140",
+            "source_name": "FMA9140",
+            "ontology": "FMA9140"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FMA9991",
+            "source_name": "FMA9991",
+            "ontology": "FMA9991"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FMA10059",
+            "source_name": "FMA10059",
+            "ontology": "FMA10059"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FMA9922",
+            "source_name": "FMA9922",
+            "ontology": "FMA9922"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FMA9165",
+            "source_name": "FMA9165",
+            "ontology": "FMA9165"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FMA9248",
+            "source_name": "FMA9248",
+            "ontology": "FMA9248"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FMA10014",
+            "source_name": "FMA10014",
+            "ontology": "FMA10014"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FMA9187",
+            "source_name": "FMA9187",
+            "ontology": "FMA9187"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FMA9968",
+            "source_name": "FMA9968",
+            "ontology": "FMA9968"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FMA9945",
+            "source_name": "FMA9945",
+            "ontology": "FMA9945"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FMA10037",
+            "source_name": "FMA10037",
+            "ontology": "FMA10037"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FMA9209",
+            "source_name": "FMA9209",
+            "ontology": "FMA9209"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FMA10081",
+            "source_name": "FMA10081",
+            "ontology": "FMA10081"
+          }
+        ]
       }
     },
     "anatomy.lumbar-vertebrae": {
@@ -15809,6 +16393,18 @@
             "id": "source.hra-v1-1.male.n935",
             "source_name": "VH_M_aqueous_humor_R",
             "ontology": "FMA:58820"
+          }
+        ],
+        "bodyparts-male-complete": [
+          {
+            "id": "source.bodyparts3d-v4-complete.FMA58082",
+            "source_name": "FMA58082",
+            "ontology": "FMA58082"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ1332",
+            "source_name": "FJ1332",
+            "ontology": "FMA58081"
           }
         ]
       }
@@ -16079,6 +16675,11 @@
             "id": "source.bodyparts3d-v4-complete.FMA7262",
             "source_name": "FMA7262",
             "ontology": "FMA7262"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FMA7259",
+            "source_name": "FMA7259",
+            "ontology": "FMA7259"
           }
         ]
       }
@@ -16382,6 +16983,18 @@
             "id": "source.hra-v1-1.male.n764",
             "source_name": "Allen_posterior_cortical_nucleus_R",
             "ontology": "-"
+          }
+        ],
+        "bodyparts-male-complete": [
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ1753",
+            "source_name": "FJ1753",
+            "ontology": "FMA72833"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ1829",
+            "source_name": "FJ1829",
+            "ontology": "FMA72832"
           }
         ]
       }
@@ -17805,6 +18418,1241 @@
             "id": "source.bodyparts3d-v4-complete.FJ1427",
             "source_name": "FJ1427",
             "ontology": "FMA22450"
+          }
+        ]
+      }
+    },
+    "anatomy.arm-arteries": {
+      "overview": "The arteries of each arm and hand. The subclavian artery becomes the axillary artery at the outer border of the first rib. The axillary artery lies deep to the pectoralis minor; its branches include the anterior and posterior circumflex humeral arteries, which encircle the surgical neck of the humerus. At the lower border of the teres major it becomes the brachial artery, whose first branch, the deep brachial artery (profunda brachii), runs with the radial nerve to the back of the arm. In the cubital fossa at the elbow the brachial artery divides into the radial and ulnar arteries, which run down the forearm to the hand; the source also shows the palmar arches and the arteries of the fingers.",
+      "function": "They carry blood to the shoulder, arm, forearm and hand. The deep brachial artery supplies the back of the arm; the radial artery supplies the outer, back part of the forearm and the ulnar artery the inner, front part, giving off the interosseous arteries.",
+      "related": [
+        "anatomy.subclavian-arteries",
+        "anatomy.arm-veins",
+        "anatomy.humerus",
+        "anatomy.forearm-bones",
+        "anatomy.hand-bones"
+      ],
+      "source_ids": [
+        "tma-upper-limb-arteries"
+      ],
+      "review_status": "draft",
+      "expert_review": "pending",
+      "human_source_review": "pending",
+      "geometry": {
+        "bodyparts-male-complete": [
+          {
+            "id": "source.bodyparts3d-v4-complete.FMA22692",
+            "source_name": "FMA22692",
+            "ontology": "FMA22692"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FMA22691",
+            "source_name": "FMA22691",
+            "ontology": "FMA22691"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FMA22696",
+            "source_name": "FMA22696",
+            "ontology": "FMA22696"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FMA22712",
+            "source_name": "FMA22712",
+            "ontology": "FMA22712"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FMA22707",
+            "source_name": "FMA22707",
+            "ontology": "FMA22707"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FMA22682",
+            "source_name": "FMA22682",
+            "ontology": "FMA22682"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FMA22685",
+            "source_name": "FMA22685",
+            "ontology": "FMA22685"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FMA22733",
+            "source_name": "FMA22733",
+            "ontology": "FMA22733"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FMA22797",
+            "source_name": "FMA22797",
+            "ontology": "FMA22797"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FMA22683",
+            "source_name": "FMA22683",
+            "ontology": "FMA22683"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FMA22697",
+            "source_name": "FMA22697",
+            "ontology": "FMA22697"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FMA22713",
+            "source_name": "FMA22713",
+            "ontology": "FMA22713"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FMA22687",
+            "source_name": "FMA22687",
+            "ontology": "FMA22687"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FMA22734",
+            "source_name": "FMA22734",
+            "ontology": "FMA22734"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FMA22708",
+            "source_name": "FMA22708",
+            "ontology": "FMA22708"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FMA22798",
+            "source_name": "FMA22798",
+            "ontology": "FMA22798"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ2336",
+            "source_name": "FJ2336",
+            "ontology": "FMA23055"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ2334",
+            "source_name": "FJ2334",
+            "ontology": "FMA22860"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ2335",
+            "source_name": "FJ2335",
+            "ontology": "FMA85116"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ2368",
+            "source_name": "FJ2368",
+            "ontology": "FMA23054"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ2365",
+            "source_name": "FJ2365",
+            "ontology": "FMA22858"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ2366",
+            "source_name": "FJ2366",
+            "ontology": "FMA85115"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ2338",
+            "source_name": "FJ2338",
+            "ontology": "FMA22907"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ2339",
+            "source_name": "FJ2339",
+            "ontology": "FMA22907"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ2314",
+            "source_name": "FJ2314",
+            "ontology": "FMA22778"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ2332",
+            "source_name": "FJ2332",
+            "ontology": "FMA22778"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ2216",
+            "source_name": "FJ2216",
+            "ontology": "FMA22656"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ2227",
+            "source_name": "FJ2227",
+            "ontology": "FMA22840"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ2315",
+            "source_name": "FJ2315",
+            "ontology": "FMA85118"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ2337",
+            "source_name": "FJ2337",
+            "ontology": "FMA85124"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ2237",
+            "source_name": "FJ2237",
+            "ontology": "FMA22865"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ2245",
+            "source_name": "FJ2245",
+            "ontology": "FMA268669"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ2316",
+            "source_name": "FJ2316",
+            "ontology": "FMA85120"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ2248",
+            "source_name": "FJ2248",
+            "ontology": "FMA22837"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ2317",
+            "source_name": "FJ2317",
+            "ontology": "FMA85122"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ2333",
+            "source_name": "FJ2333",
+            "ontology": "FMA23051"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ2364",
+            "source_name": "FJ2364",
+            "ontology": "FMA23050"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ2367",
+            "source_name": "FJ2367",
+            "ontology": "FMA85112"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ2369",
+            "source_name": "FJ2369",
+            "ontology": "FMA23052"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ2331",
+            "source_name": "FJ2331",
+            "ontology": "FMA23125"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ2362",
+            "source_name": "FJ2362",
+            "ontology": "FMA23124"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ2261",
+            "source_name": "FJ2261",
+            "ontology": "FMA23127"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ2262",
+            "source_name": "FJ2262",
+            "ontology": "FMA23126"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ2371",
+            "source_name": "FJ2371",
+            "ontology": "FMA22905"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ2372",
+            "source_name": "FJ2372",
+            "ontology": "FMA22905"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ2342",
+            "source_name": "FJ2342",
+            "ontology": "FMA22777"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ2363",
+            "source_name": "FJ2363",
+            "ontology": "FMA22777"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ2268",
+            "source_name": "FJ2268",
+            "ontology": "FMA22655"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ2279",
+            "source_name": "FJ2279",
+            "ontology": "FMA22839"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ2343",
+            "source_name": "FJ2343",
+            "ontology": "FMA22856"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ2370",
+            "source_name": "FJ2370",
+            "ontology": "FMA85123"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ2289",
+            "source_name": "FJ2289",
+            "ontology": "FMA22864"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ2297",
+            "source_name": "FJ2297",
+            "ontology": "FMA268667"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ2344",
+            "source_name": "FJ2344",
+            "ontology": "FMA85119"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ2300",
+            "source_name": "FJ2300",
+            "ontology": "FMA22835"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ2345",
+            "source_name": "FJ2345",
+            "ontology": "FMA85121"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ2347",
+            "source_name": "FJ2347",
+            "ontology": "FMA70800"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ2348",
+            "source_name": "FJ2348",
+            "ontology": "FMA70800"
+          }
+        ]
+      }
+    },
+    "anatomy.arm-veins": {
+      "overview": "The veins of each arm and hand. The superficial veins run under the skin. The cephalic and basilic veins both begin in the network of veins on the back of the hand. The cephalic vein climbs the outer front of the arm, through the groove between the deltoid and pectoralis major, and empties into the axillary vein; the basilic vein climbs the inner side and, at the lower border of the teres major, joins the brachial veins to form the axillary vein. At the elbow the median cubital vein links the two. The deep veins lie beneath the deep fascia in pairs on either side of an artery and share its name, such as the brachial veins beside the brachial artery.",
+      "function": "They return blood from the arm and hand toward the heart; the pulse of the artery between a pair of deep veins helps push the blood along. Perforating veins connect the superficial and deep veins. The median cubital vein, near the surface at the front of the elbow and held in place by perforating veins, is a common site for taking blood samples and giving fluids or medicines into a vein.",
+      "related": [
+        "anatomy.arm-arteries",
+        "anatomy.humerus",
+        "anatomy.hand-bones"
+      ],
+      "source_ids": [
+        "tma-upper-limb-veins"
+      ],
+      "review_status": "draft",
+      "expert_review": "pending",
+      "human_source_review": "pending",
+      "geometry": {
+        "bodyparts-male-complete": [
+          {
+            "id": "source.bodyparts3d-v4-complete.FMA22910",
+            "source_name": "FMA22910",
+            "ontology": "FMA22910"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FMA13326",
+            "source_name": "FMA13326",
+            "ontology": "FMA13326"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FMA22909",
+            "source_name": "FMA22909",
+            "ontology": "FMA22909"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FMA13325",
+            "source_name": "FMA13325",
+            "ontology": "FMA13325"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FMA22935",
+            "source_name": "FMA22935",
+            "ontology": "FMA22935"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ2322",
+            "source_name": "FJ2322",
+            "ontology": "FMA22923"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ2352",
+            "source_name": "FJ2352",
+            "ontology": "FMA22923"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ2186",
+            "source_name": "FJ2186",
+            "ontology": "FMA22954"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ2199",
+            "source_name": "FJ2199",
+            "ontology": "FMA22954"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ2213",
+            "source_name": "FJ2213",
+            "ontology": "FMA77955"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ2217",
+            "source_name": "FJ2217",
+            "ontology": "FMA13331"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ2229",
+            "source_name": "FJ2229",
+            "ontology": "FMA22913"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ2313",
+            "source_name": "FJ2313",
+            "ontology": "FMA22936"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ2234",
+            "source_name": "FJ2234",
+            "ontology": "FMA22969"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ2235",
+            "source_name": "FJ2235",
+            "ontology": "FMA22965"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ2238",
+            "source_name": "FJ2238",
+            "ontology": "FMA22921"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ2320",
+            "source_name": "FJ2320",
+            "ontology": "FMA22921"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ2323",
+            "source_name": "FJ2323",
+            "ontology": "FMA22921"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ2244",
+            "source_name": "FJ2244",
+            "ontology": "FMA22949"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ2249",
+            "source_name": "FJ2249",
+            "ontology": "FMA22916"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ2260",
+            "source_name": "FJ2260",
+            "ontology": "FMA22952"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ2324",
+            "source_name": "FJ2324",
+            "ontology": "FMA85097"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ2325",
+            "source_name": "FJ2325",
+            "ontology": "FMA85097"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ2319",
+            "source_name": "FJ2319",
+            "ontology": "FMA85103"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ2321",
+            "source_name": "FJ2321",
+            "ontology": "FMA85103"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ2329",
+            "source_name": "FJ2329",
+            "ontology": "FMA85103"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ2326",
+            "source_name": "FJ2326",
+            "ontology": "FMA85099"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ2340",
+            "source_name": "FJ2340",
+            "ontology": "FMA85099"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ2327",
+            "source_name": "FJ2327",
+            "ontology": "FMA85101"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ2328",
+            "source_name": "FJ2328",
+            "ontology": "FMA85101"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ2354",
+            "source_name": "FJ2354",
+            "ontology": "FMA85096"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ2355",
+            "source_name": "FJ2355",
+            "ontology": "FMA85096"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ2349",
+            "source_name": "FJ2349",
+            "ontology": "FMA85102"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ2351",
+            "source_name": "FJ2351",
+            "ontology": "FMA85102"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ2360",
+            "source_name": "FJ2360",
+            "ontology": "FMA85102"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ2356",
+            "source_name": "FJ2356",
+            "ontology": "FMA85098"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ2357",
+            "source_name": "FJ2357",
+            "ontology": "FMA85098"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ2358",
+            "source_name": "FJ2358",
+            "ontology": "FMA85100"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ2359",
+            "source_name": "FJ2359",
+            "ontology": "FMA85100"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ2265",
+            "source_name": "FJ2265",
+            "ontology": "FMA77954"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ2269",
+            "source_name": "FJ2269",
+            "ontology": "FMA13330"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ2281",
+            "source_name": "FJ2281",
+            "ontology": "FMA22912"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ2286",
+            "source_name": "FJ2286",
+            "ontology": "FMA22968"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ2287",
+            "source_name": "FJ2287",
+            "ontology": "FMA22964"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ2290",
+            "source_name": "FJ2290",
+            "ontology": "FMA22920"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ2350",
+            "source_name": "FJ2350",
+            "ontology": "FMA22920"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ2353",
+            "source_name": "FJ2353",
+            "ontology": "FMA22920"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ2296",
+            "source_name": "FJ2296",
+            "ontology": "FMA22948"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ2301",
+            "source_name": "FJ2301",
+            "ontology": "FMA22915"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ2312",
+            "source_name": "FJ2312",
+            "ontology": "FMA22951"
+          }
+        ]
+      }
+    },
+    "anatomy.iliac-arteries": {
+      "overview": "The common iliac arteries, one on each side, and their internal iliac branches. Each common iliac artery comes from the aorta and divides into the external iliac artery, which continues to the leg as the femoral artery, and the internal iliac artery.",
+      "function": "The internal iliac artery gives off the obturator artery, which runs through the obturator canal to the inner thigh, and the superior and inferior gluteal arteries, which leave the pelvis through the greater sciatic foramen to supply the buttock.",
+      "related": [
+        "anatomy.aorta",
+        "anatomy.leg-arteries",
+        "anatomy.iliac-veins",
+        "anatomy.pelvis"
+      ],
+      "source_ids": [
+        "tma-lower-limb-arteries"
+      ],
+      "review_status": "draft",
+      "expert_review": "pending",
+      "human_source_review": "pending",
+      "geometry": {
+        "bodyparts-male-complete": [
+          {
+            "id": "source.bodyparts3d-v4-complete.FMA14764",
+            "source_name": "FMA14764",
+            "ontology": "FMA14764"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FMA14766",
+            "source_name": "FMA14766",
+            "ontology": "FMA14766"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FMA14765",
+            "source_name": "FMA14765",
+            "ontology": "FMA14765"
+          }
+        ]
+      }
+    },
+    "anatomy.leg-veins": {
+      "overview": "The veins of each leg. Two large superficial veins run under the skin, both starting from the dorsal venous arch of the foot. The great saphenous vein climbs the inner side of the leg, in front of the medial malleolus and behind the knee, to join the femoral vein just below the inguinal ligament; the small saphenous vein runs up the back of the calf, behind the lateral malleolus, to join the popliteal vein behind the knee. The deep veins lie beneath the deep fascia beside the arteries and share their names. The plantar veins of the sole form the posterior tibial veins, which with the anterior tibial and fibular veins form the popliteal vein behind the knee. This continues up the thigh as the femoral vein, which receives the deep femoral vein and becomes the external iliac vein under the inguinal ligament.",
+      "function": "They return blood from the legs to the heart. The superficial veins drain into the deep veins, and valves stop blood flowing back; the superior and inferior gluteal veins drain the buttock into the internal iliac vein. The great saphenous vein can be taken out and used as a graft in coronary artery bypass surgery.",
+      "related": [
+        "anatomy.leg-arteries",
+        "anatomy.iliac-veins",
+        "anatomy.femur",
+        "anatomy.tibia"
+      ],
+      "source_ids": [
+        "tma-lower-limb-veins"
+      ],
+      "review_status": "draft",
+      "expert_review": "pending",
+      "human_source_review": "pending",
+      "geometry": {
+        "bodyparts-male-complete": [
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ2059",
+            "source_name": "FJ2059",
+            "ontology": "FMA44882"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ2060",
+            "source_name": "FJ2060",
+            "ontology": "FMA44882"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ2061",
+            "source_name": "FJ2061",
+            "ontology": "FMA44881"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ2062",
+            "source_name": "FJ2062",
+            "ontology": "FMA44881"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ2097",
+            "source_name": "FJ2097",
+            "ontology": "FMA44337"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ2183",
+            "source_name": "FJ2183",
+            "ontology": "FMA44337"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ2099",
+            "source_name": "FJ2099",
+            "ontology": "FMA51043"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ2102",
+            "source_name": "FJ2102",
+            "ontology": "FMA21189"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ2184",
+            "source_name": "FJ2184",
+            "ontology": "FMA44886"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ2187",
+            "source_name": "FJ2187",
+            "ontology": "FMA44886"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ2107",
+            "source_name": "FJ2107",
+            "ontology": "FMA44888"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ2108",
+            "source_name": "FJ2108",
+            "ontology": "FMA44888"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ2124",
+            "source_name": "FJ2124",
+            "ontology": "FMA44888"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ2125",
+            "source_name": "FJ2125",
+            "ontology": "FMA44888"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ2103",
+            "source_name": "FJ2103",
+            "ontology": "FMA21380"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ3513",
+            "source_name": "FJ3513",
+            "ontology": "FMA18913"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ2188",
+            "source_name": "FJ2188",
+            "ontology": "FMA44922"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ2189",
+            "source_name": "FJ2189",
+            "ontology": "FMA44919"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ2117",
+            "source_name": "FJ2117",
+            "ontology": "FMA44329"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ2118",
+            "source_name": "FJ2118",
+            "ontology": "FMA44339"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ2121",
+            "source_name": "FJ2121",
+            "ontology": "FMA44335"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ3531",
+            "source_name": "FJ3531",
+            "ontology": "FMA18910"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ2191",
+            "source_name": "FJ2191",
+            "ontology": "FMA44504"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ2207",
+            "source_name": "FJ2207",
+            "ontology": "FMA44504"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ2128",
+            "source_name": "FJ2128",
+            "ontology": "FMA44884"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ2129",
+            "source_name": "FJ2129",
+            "ontology": "FMA44883"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ2132",
+            "source_name": "FJ2132",
+            "ontology": "FMA44336"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ2193",
+            "source_name": "FJ2193",
+            "ontology": "FMA44336"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ2135",
+            "source_name": "FJ2135",
+            "ontology": "FMA51042"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ2144",
+            "source_name": "FJ2144",
+            "ontology": "FMA21188"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ2190",
+            "source_name": "FJ2190",
+            "ontology": "FMA44885"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ2194",
+            "source_name": "FJ2194",
+            "ontology": "FMA44885"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ2200",
+            "source_name": "FJ2200",
+            "ontology": "FMA44885"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ2151",
+            "source_name": "FJ2151",
+            "ontology": "FMA44887"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ2153",
+            "source_name": "FJ2153",
+            "ontology": "FMA44887"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ2181",
+            "source_name": "FJ2181",
+            "ontology": "FMA44887"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ2182",
+            "source_name": "FJ2182",
+            "ontology": "FMA44887"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ2145",
+            "source_name": "FJ2145",
+            "ontology": "FMA21379"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ3606",
+            "source_name": "FJ3606",
+            "ontology": "FMA18912"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ2201",
+            "source_name": "FJ2201",
+            "ontology": "FMA44920"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ2202",
+            "source_name": "FJ2202",
+            "ontology": "FMA44918"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ2171",
+            "source_name": "FJ2171",
+            "ontology": "FMA44328"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ2173",
+            "source_name": "FJ2173",
+            "ontology": "FMA44338"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ2176",
+            "source_name": "FJ2176",
+            "ontology": "FMA44334"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ3616",
+            "source_name": "FJ3616",
+            "ontology": "FMA18909"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ2120",
+            "source_name": "FJ2120",
+            "ontology": "FMA70919"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ2175",
+            "source_name": "FJ2175",
+            "ontology": "FMA70919"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ2113",
+            "source_name": "FJ2113",
+            "ontology": "FMA44499"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ2115",
+            "source_name": "FJ2115",
+            "ontology": "FMA44499"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ2160",
+            "source_name": "FJ2160",
+            "ontology": "FMA44499"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ2165",
+            "source_name": "FJ2165",
+            "ontology": "FMA44499"
+          }
+        ]
+      }
+    },
+    "anatomy.orbital-nerves": {
+      "overview": "The nerves in each eye socket (orbit). The ophthalmic nerve, the first division of the trigeminal nerve, enters the orbit through the superior orbital fissure and divides into three: the frontal nerve, which gives the supra-orbital and supratrochlear nerves; the lacrimal nerve; and the nasociliary nerve, which gives the long ciliary, anterior and posterior ethmoidal and infratrochlear nerves. The oculomotor nerve also enters through the fissure and divides into a superior and an inferior branch. The trochlear nerve runs to the superior oblique. The ciliary ganglion, with the short ciliary nerves that leave it for the eyeball, lies in the orbit too.",
+      "function": "The ophthalmic nerve has no motor role: its branches carry sensation from the forehead, scalp, upper eyelid, cornea, side of the nose, lacrimal gland and sinuses, and it is the sensory half of the corneal (blink) reflex. The superior branch of the oculomotor nerve supplies the superior rectus and levator palpebrae superioris, and the inferior branch the inferior and medial rectus and inferior oblique. Oculomotor fibres relay in the ciliary ganglion and reach the eye in the short ciliary nerves, supplying the muscles that narrow the pupil and focus the lens. The trochlear nerve supplies only the superior oblique.",
+      "related": [
+        "anatomy.extraocular-muscles",
+        "anatomy.levator-palpebrae",
+        "anatomy.eyes",
+        "anatomy.optic-nerves"
+      ],
+      "source_ids": [
+        "tma-ophthalmic-nerve",
+        "tma-oculomotor",
+        "tma-trochlear"
+      ],
+      "review_status": "draft",
+      "expert_review": "pending",
+      "human_source_review": "pending",
+      "geometry": {
+        "bodyparts-male-complete": [
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ1311",
+            "source_name": "FJ1311",
+            "ontology": "FMA52674"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ1362",
+            "source_name": "FJ1362",
+            "ontology": "FMA52673"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ1293",
+            "source_name": "FJ1293",
+            "ontology": "FMA52577"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ1344",
+            "source_name": "FJ1344",
+            "ontology": "FMA52576"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ1283",
+            "source_name": "FJ1283",
+            "ontology": "FMA52677"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ1288",
+            "source_name": "FJ1288",
+            "ontology": "FMA53550"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ1290",
+            "source_name": "FJ1290",
+            "ontology": "FMA52640"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ1296",
+            "source_name": "FJ1296",
+            "ontology": "FMA52699"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ1300",
+            "source_name": "FJ1300",
+            "ontology": "FMA52630"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ1318",
+            "source_name": "FJ1318",
+            "ontology": "FMA82735"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ1310",
+            "source_name": "FJ1310",
+            "ontology": "FMA52670"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ1312",
+            "source_name": "FJ1312",
+            "ontology": "FMA52623"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ1315",
+            "source_name": "FJ1315",
+            "ontology": "FMA52716"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ1325",
+            "source_name": "FJ1325",
+            "ontology": "FMA52657"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ1326",
+            "source_name": "FJ1326",
+            "ontology": "FMA52644"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ1330",
+            "source_name": "FJ1330",
+            "ontology": "FMA50882"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ1333",
+            "source_name": "FJ1333",
+            "ontology": "FMA52676"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ1339",
+            "source_name": "FJ1339",
+            "ontology": "FMA53549"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ1341",
+            "source_name": "FJ1341",
+            "ontology": "FMA52639"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ1347",
+            "source_name": "FJ1347",
+            "ontology": "FMA52698"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ1351",
+            "source_name": "FJ1351",
+            "ontology": "FMA52629"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ1369",
+            "source_name": "FJ1369",
+            "ontology": "FMA82734"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ1361",
+            "source_name": "FJ1361",
+            "ontology": "FMA52669"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ1363",
+            "source_name": "FJ1363",
+            "ontology": "FMA52622"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ1366",
+            "source_name": "FJ1366",
+            "ontology": "FMA52715"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ1376",
+            "source_name": "FJ1376",
+            "ontology": "FMA52656"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ1377",
+            "source_name": "FJ1377",
+            "ontology": "FMA52643"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ1381",
+            "source_name": "FJ1381",
+            "ontology": "FMA50881"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ1319",
+            "source_name": "FJ1319",
+            "ontology": "FMA7041"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ1370",
+            "source_name": "FJ1370",
+            "ontology": "FMA7041"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ1321",
+            "source_name": "FJ1321",
+            "ontology": "FMA52575"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ1372",
+            "source_name": "FJ1372",
+            "ontology": "FMA52574"
+          }
+        ]
+      }
+    },
+    "anatomy.suprahyoid-muscles": {
+      "overview": "Three of the muscles above the hyoid bone on each side (the digastric has its own card). The mylohyoid, a broad triangular muscle from the mylohyoid line of the mandible to the hyoid, forms the floor of the mouth. The geniohyoid runs from the inferior mental spine of the mandible to the hyoid, and the stylohyoid from the styloid process of the temporal bone to the side of the hyoid.",
+      "function": "The mylohyoid raises the hyoid and the floor of the mouth; the geniohyoid raises the hyoid and lowers the mandible; the stylohyoid draws the hyoid up and back to start swallowing. Their nerves differ: the mylohyoid is supplied by a branch of the mandibular nerve, the geniohyoid by C1 fibres that travel with the hypoglossal nerve, and the stylohyoid by the facial nerve.",
+      "related": [
+        "anatomy.digastric",
+        "anatomy.hyoid",
+        "anatomy.mandible",
+        "anatomy.tongue-muscles"
+      ],
+      "source_ids": [
+        "tma-suprahyoid"
+      ],
+      "review_status": "draft",
+      "expert_review": "pending",
+      "human_source_review": "pending",
+      "geometry": {
+        "bodyparts-male-complete": [
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ1559",
+            "source_name": "FJ1559",
+            "ontology": "FMA46327"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ1562",
+            "source_name": "FJ1562",
+            "ontology": "FMA46322"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ1576",
+            "source_name": "FJ1576",
+            "ontology": "FMA45827"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ1580",
+            "source_name": "FJ1580",
+            "ontology": "FMA46326"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ1583",
+            "source_name": "FJ1583",
+            "ontology": "FMA46321"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ1598",
+            "source_name": "FJ1598",
+            "ontology": "FMA45826"
+          }
+        ]
+      }
+    },
+    "anatomy.tongue-muscles": {
+      "overview": "The extrinsic muscles of the tongue, which run to it from outside: the genioglossus from the mandible, the hyoglossus from the hyoid bone, the styloglossus from the styloid process of the temporal bone and the palatoglossus from the palatine aponeurosis of the soft palate. The complete male body shows the genioglossus and hyoglossus.",
+      "function": "They move the tongue as a whole. The genioglossus pushes it out and down, the hyoglossus pulls it down and back, the styloglossus pulls it back and up, and the palatoglossus raises its back part. All are supplied by the hypoglossal nerve except the palatoglossus, which is supplied by the vagus nerve.",
+      "related": [
+        "anatomy.tongue",
+        "anatomy.hyoid",
+        "anatomy.mandible",
+        "anatomy.soft-palate"
+      ],
+      "source_ids": [
+        "tma-tongue-muscles"
+      ],
+      "review_status": "draft",
+      "expert_review": "pending",
+      "human_source_review": "pending",
+      "geometry": {
+        "bodyparts-male-complete": [
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ2738",
+            "source_name": "FJ2738",
+            "ontology": "FMA46702"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ2739",
+            "source_name": "FJ2739",
+            "ontology": "FMA46704"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ2750",
+            "source_name": "FJ2750",
+            "ontology": "FMA46698"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FJ2751",
+            "source_name": "FJ2751",
+            "ontology": "FMA46703"
+          }
+        ]
+      }
+    },
+    "anatomy.flexor-retinaculum": {
+      "overview": "A thick band of connective tissue across the front of each wrist, also called the transverse carpal ligament. It attaches to the pisiform and the hook of the hamate on the inner side and to the scaphoid and trapezium on the outer side, and forms the roof of the carpal tunnel.",
+      "function": "It turns the arch of the carpal bones into a tunnel. Through the tunnel pass the median nerve and nine flexor tendons: the flexor pollicis longus and four each of the flexor digitorum superficialis and profundus.",
+      "related": [
+        "anatomy.hand-bones",
+        "anatomy.forearm-flexors",
+        "anatomy.hand-muscles"
+      ],
+      "source_ids": [
+        "tma-carpal-tunnel"
+      ],
+      "review_status": "draft",
+      "expert_review": "pending",
+      "human_source_review": "pending",
+      "geometry": {
+        "bodyparts-male-complete": [
+          {
+            "id": "source.bodyparts3d-v4-complete.FMA40121",
+            "source_name": "FMA40121",
+            "ontology": "FMA40121"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FMA40120",
+            "source_name": "FMA40120",
+            "ontology": "FMA40120"
+          }
+        ]
+      }
+    },
+    "anatomy.nasal-cartilages": {
+      "overview": "The cartilages that shape the lower part of the external nose: two lateral cartilages, two major alar cartilages around the nostrils and the septal cartilage between them, with some smaller alar cartilages. The upper, bony part of the nose is formed by the nasal bones, the maxillae and the frontal bone.",
+      "function": "They give the lower nose its shape. The alar part of the nasalis muscle attaches to the major alar cartilage, and the skin over the cartilages is thicker than over the bony part, with many sebaceous glands.",
+      "related": [
+        "anatomy.nasal-bones",
+        "anatomy.maxillae",
+        "anatomy.sinuses"
+      ],
+      "source_ids": [
+        "tma-external-nose"
+      ],
+      "review_status": "draft",
+      "expert_review": "pending",
+      "human_source_review": "pending",
+      "geometry": {
+        "bodyparts-male-complete": [
+          {
+            "id": "source.bodyparts3d-v4-complete.FMA59513",
+            "source_name": "FMA59513",
+            "ontology": "FMA59513"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FMA59506",
+            "source_name": "FMA59506",
+            "ontology": "FMA59506"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FMA59512",
+            "source_name": "FMA59512",
+            "ontology": "FMA59512"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FMA59505",
+            "source_name": "FMA59505",
+            "ontology": "FMA59505"
+          },
+          {
+            "id": "source.bodyparts3d-v4-complete.FMA59503",
+            "source_name": "FMA59503",
+            "ontology": "FMA59503"
           }
         ]
       }
@@ -19899,7 +21747,7 @@
     "condition.dvt": {
       "title": "Deep vein thrombosis (DVT)",
       "summary": "A blood clot in a vein deep in the body. A DVT can break loose and cause a pulmonary embolism in the lung. Sitting still for a long time makes it more likely.",
-      "location": "Most deep vein clots occur in the lower leg or thigh, which these models do not include. The iliac veins shown carry blood from the legs towards the heart.",
+      "location": "Most deep vein clots occur in the deep veins of the lower leg or thigh. Only the complete male body shows those leg veins; on the other bodies, the iliac veins shown carry blood from the legs towards the heart.",
       "focus_id": "anatomy.iliac-veins",
       "related_anatomy": [
         "anatomy.iliac-veins",
@@ -19907,17 +21755,19 @@
       ],
       "display_on": [
         "anatomy.iliac-veins",
-        "anatomy.vena-cava.inferior"
+        "anatomy.vena-cava.inferior",
+        "anatomy.leg-veins"
       ],
       "geometry_mode": "reference_location_only",
       "source_ids": [
         "mlp-dvt",
-        "tm-pelvic-veins"
+        "tm-pelvic-veins",
+        "tma-lower-limb-veins"
       ],
       "review_status": "draft",
       "expert_review": "pending",
       "human_source_review": "pending",
-      "not_depicted": "Clots and the leg veins are not depicted."
+      "not_depicted": "Clots are not depicted."
     },
     "condition.multiple-sclerosis": {
       "title": "Multiple sclerosis (MS)",
@@ -20488,12 +22338,14 @@
       "display_on": [
         "anatomy.hand-bones",
         "anatomy.forearm-bones",
-        "anatomy.forearm-flexors"
+        "anatomy.forearm-flexors",
+        "anatomy.flexor-retinaculum"
       ],
       "geometry_mode": "reference_location_only",
       "source_ids": [
         "mlp-carpal-tunnel",
-        "seer-appendicular"
+        "seer-appendicular",
+        "tma-carpal-tunnel"
       ],
       "review_status": "draft",
       "expert_review": "pending",
@@ -24251,6 +26103,71 @@
       "expert_review": "pending",
       "human_source_review": "pending",
       "not_depicted": "Bladder muscle activity is not depicted."
+    },
+    "condition.varicose-veins": {
+      "title": "Varicose veins",
+      "summary": "Swollen, twisted veins just under the skin, usually in the legs, which can look blue or purple. Weak or damaged valves and vein walls let blood pool and flow backward, so the veins enlarge. Aching, heaviness, itching and swelling are common. Age, pregnancy, overweight, long periods of sitting or standing, inactivity, smoking and family history raise the risk.",
+      "location": "In the legs they form in the superficial veins under the skin, which include the great and small saphenous veins; these drain into the deep veins.",
+      "focus_id": "anatomy.leg-veins",
+      "related_anatomy": [
+        "anatomy.leg-veins"
+      ],
+      "display_on": [
+        "anatomy.leg-veins"
+      ],
+      "geometry_mode": "reference_location_only",
+      "source_ids": [
+        "nhlbi-varicose-veins",
+        "tma-lower-limb-veins"
+      ],
+      "review_status": "draft",
+      "expert_review": "pending",
+      "human_source_review": "pending",
+      "not_depicted": "The swollen veins and their valves are not depicted."
+    },
+    "condition.raynauds": {
+      "title": "Raynaud's phenomenon",
+      "summary": "Blood vessels in the fingers and toes narrow, usually in response to cold or emotional stress, and limit blood flow. In an attack the skin turns white, then blue and numb, then red with tingling or throbbing as blood returns. Primary Raynaud's has no known cause and is usually mild; secondary Raynaud's is linked to another condition, such as lupus or scleroderma, and is usually more serious.",
+      "location": "The radial and ulnar arteries carry blood down the forearm to the hand, where the source shows the palmar arches and the arteries of the fingers.",
+      "focus_id": "anatomy.arm-arteries",
+      "related_anatomy": [
+        "anatomy.arm-arteries"
+      ],
+      "display_on": [
+        "anatomy.arm-arteries"
+      ],
+      "geometry_mode": "reference_location_only",
+      "source_ids": [
+        "niams-raynauds",
+        "tma-upper-limb-arteries"
+      ],
+      "review_status": "draft",
+      "expert_review": "pending",
+      "human_source_review": "pending",
+      "not_depicted": "The narrowed vessels and colour changes are not depicted."
+    },
+    "condition.fecal-incontinence": {
+      "title": "Bowel control problems (fecal incontinence)",
+      "summary": "The accidental passing of solid or liquid stool from the anus, also called accidental bowel leakage. It can come from injury or weakness of the muscles of the anus, rectum and pelvic floor, for example after vaginal childbirth or surgery, or from damage to the nerves that control them. Diarrhea, constipation and some long-term diseases can also cause it.",
+      "location": "The rectum is the end of the large intestine. The pelvic floor muscles close the bottom of the pelvis, and the anal canal passes through a gap in them.",
+      "focus_id": "anatomy.rectum",
+      "related_anatomy": [
+        "anatomy.rectum"
+      ],
+      "display_on": [
+        "anatomy.rectum",
+        "anatomy.pelvic-floor"
+      ],
+      "geometry_mode": "reference_location_only",
+      "source_ids": [
+        "niddk-fecal-incontinence",
+        "niddk-fecal-incontinence-causes",
+        "tma-pelvic-floor"
+      ],
+      "review_status": "draft",
+      "expert_review": "pending",
+      "human_source_review": "pending",
+      "not_depicted": "The anal sphincters and any muscle or nerve damage are not depicted."
     }
   },
   "assistant_checks": {

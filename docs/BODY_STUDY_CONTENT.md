@@ -19,6 +19,9 @@ encyclopedia citations with health-topic and NIH pages.
 adds 13 muscle cards and brings the totals to 260 cards and 271 conditions.
 [Revision 24](#revision-24-leg-foot-hand-and-back-muscles-and-four-conditions-linked)
 adds 9 more, for 269 cards.
+[Revision 25](#revision-25-limb-vessels-orbital-nerves-and-three-conditions)
+adds 9 cards for vessels, nerves, neck, nose and wrist and 3 conditions, for 278 cards
+and 274 conditions.
 
 **Everything here is a private draft.** Every record keeps `review_status: draft`
 with human source review and expert review pending, and the app labels it that
@@ -862,6 +865,80 @@ Added 2026-12-05 as `body-study-24-draft`, again on the complete male body only.
   these cards show.
 - **Totals:** 269 cards, 271 conditions, one route, 455 sources.
 
+## Revision 25: limb vessels, orbital nerves and three conditions
+
+Added 2026-12-05 as `body-study-25-draft`. Every new part is on the complete male body;
+the female and male bodies have none of these parts.
+
+- **New cards (9), mapping 211 parts:**
+  - arm arteries: axillary, brachial and deep brachial arteries and their branches,
+    radial, ulnar and interosseous arteries, palmar arches and finger arteries. Eleven
+    of these parts showed the subclavian-artery card before;
+  - arm veins: cephalic, basilic, median cubital, axillary and the deep veins of the arm
+    and hand;
+  - iliac arteries (common and internal);
+  - leg veins: great and small saphenous, the deep veins from the foot to the femoral
+    vein, and the gluteal veins;
+  - nerves of the orbit: the ophthalmic nerve and its branches, the oculomotor branches,
+    the trochlear nerve and the ciliary ganglion;
+  - suprahyoid muscles (mylohyoid, geniohyoid, stylohyoid) and extrinsic tongue muscles.
+    The complete body has the genioglossus and hyoglossus but no styloglossus or
+    palatoglossus; the card says which it shows;
+  - the flexor retinaculum of the wrist, and the cartilages of the external nose.
+- **Existing cards on more parts (105):**
+  - the leg-artery card's genicular, calcaneal, plantar and toe branches;
+  - the pharynx card's three longitudinal muscles;
+  - the atlas, axis and the other cervical and thoracic vertebrae the source lists
+    singly;
+  - the amygdala;
+  - the papillary muscles;
+  - the sternohyoid and omohyoid;
+  - the choroid plexus (brain ventricles);
+  - the superior temporal gyrus (auditory cortex);
+  - the splenius muscles, rotatores and interspinales (deep back muscles);
+  - the common tendinous ring and trochlea (eye muscles);
+  - the corona ciliaris (ciliary body);
+  - the anterior chamber (aqueous humor);
+  - the calcaneal tendon (calf muscles);
+  - an internal intercostal muscle;
+  - laryngeal ligaments and membranes, the cuneiform cartilage and the aryepiglotticus
+    (larynx);
+  - the vocal ligament;
+  - the cerebral peduncles and colliculus brachia (brainstem);
+  - the parietal bone (skull).
+- **Card text changed:**
+  - The leg-artery card, which described only the external iliac arteries, now
+    traces the femoral, popliteal and tibial arteries.
+  - The pharynx, deep-back-muscle, eye-muscle and calf-muscle overviews each gain a
+    sentence for their new parts.
+- **Pages read only in part:**
+  - The fetched upper-limb artery, lower-limb artery, pharynx and intrinsic back
+    muscle pages were cut short. The arm-artery card describes nothing past the
+    brachial artery's division. It only names the palmar arches and finger arteries
+    as parts the source shows.
+  - The pharynx card names the longitudinal muscles without describing them.
+  - The deep-back card's splenius text comes from the part that was read.
+- **Conditions:**
+  - New: varicose veins (NHLBI) on the leg veins, Raynaud's phenomenon (NIAMS) on the
+    arm arteries, and bowel control problems (fecal incontinence, NIDDK) on the rectum
+    and pelvic floor.
+  - Deep vein thrombosis also shows on the leg veins. Its location text no longer says
+    the models lack leg veins, and its "not depicted" text is now "Clots are not
+    depicted."
+  - Carpal tunnel syndrome also shows on the flexor retinaculum.
+  - Varicose veins and Raynaud's phenomenon need parts only the complete male has, so
+    only that body offers them. Bowel control problems need only the rectum, so every
+    adult body offers them.
+  - Uveitis is now offered on the complete male too. Its parts are the iris, ciliary
+    body and choroid, and the corona ciliaris now gives that body a ciliary body.
+  - The bodies offer 247 female, 233 male and 206 complete-male conditions (246, 232
+    and 202 before).
+- **Not mapped:** the subclavian vein and the dorsal digital and perforating vessel
+  sets. The source does not say whether those sets belong to the arm or the leg.
+  The tentorium cerebelli was not mapped either, because the dura-mater card says these
+  models give dura mater only the nerves of each eye.
+- **Totals:** 278 cards, 274 conditions, one route, 469 sources.
+
 ## Deliberate limits
 
 - **Sources (revision 1).** Claims come only from NIH pages: NHLBI, NIDDK, NICHD and NCI SEER
@@ -888,6 +965,27 @@ Added 2026-12-05 as `body-study-24-draft`, again on the complete male body only.
     content or geometry change.
 
 ## Sources
+
+Revision 25 adds:
+
+- `tma-upper-limb-veins`: [TeachMeAnatomy: Venous drainage of the upper limb](https://teachmeanatomy.info/upper-limb/veins/)
+- `tma-lower-limb-arteries`: [TeachMeAnatomy: Arterial supply to the lower limb](https://teachmeanatomy.info/lower-limb/vessels/arterial-supply/)
+- `tma-lower-limb-veins`: [TeachMeAnatomy: Venous drainage of the lower limb](https://teachmeanatomy.info/lower-limb/vessels/venous-drainage/)
+- `tma-ophthalmic-nerve`: [TeachMeAnatomy: The ophthalmic division of the trigeminal nerve (CN V1)](https://teachmeanatomy.info/head/nerves/ophthalmic-nerve/)
+- `tma-oculomotor`: [TeachMeAnatomy: The oculomotor nerve (CN III)](https://teachmeanatomy.info/head/cranial-nerves/oculomotor/)
+- `tma-trochlear`: [TeachMeAnatomy: The trochlear nerve (CN IV)](https://teachmeanatomy.info/head/cranial-nerves/trochlear-nerve/)
+- `tma-tongue-muscles`: [TeachMeAnatomy: Muscles of the tongue](https://teachmeanatomy.info/head/muscles/tongue/)
+- `tma-pharynx`: [TeachMeAnatomy: The pharynx](https://teachmeanatomy.info/neck/viscera/pharynx/)
+- `tma-carpal-tunnel`: [TeachMeAnatomy: The carpal tunnel](https://teachmeanatomy.info/upper-limb/areas/carpal-tunnel/)
+- `tma-external-nose`: [TeachMeAnatomy: The external nose](https://teachmeanatomy.info/head/organs/the-nose/external-nose/)
+- `nhlbi-varicose-veins`: [NHLBI: Varicose veins](https://www.nhlbi.nih.gov/health/varicose-veins)
+- `niams-raynauds`: [NIAMS: Raynaud's phenomenon](https://www.niams.nih.gov/health-topics/raynauds-phenomenon)
+- `niddk-fecal-incontinence`: [NIDDK: Bowel control problems (fecal incontinence)](https://www.niddk.nih.gov/health-information/digestive-diseases/bowel-control-problems-fecal-incontinence)
+- `niddk-fecal-incontinence-causes`: [NIDDK: Symptoms and causes of bowel control problems](https://www.niddk.nih.gov/health-information/digestive-diseases/bowel-control-problems-fecal-incontinence/symptoms-causes)
+
+The arm-artery and Raynaud's texts cite `tma-upper-limb-arteries`, the suprahyoid card
+`tma-suprahyoid`, the calf card now also `tma-posterior-leg`, and the fecal-incontinence
+condition also `tma-pelvic-floor`.
 
 Revision 24 adds:
 
