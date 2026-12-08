@@ -36,8 +36,9 @@ for distributed adaptations; neither licence is inherently a prohibition on char
 [CC BY-SA](https://creativecommons.org/licenses/by-sa/4.0/).
 
 Keep application and content licence decisions explicit. Separation of files alone
-does not answer every licensing question. Application licensing is unresolved and
-must be chosen before distributing code.
+does not answer every licensing question. Application code is proprietary, all
+rights reserved ([ADR 0002](decisions/0002-application-licensing.md)); public builds
+still need an end-user licence.
 
 Maintain [ATTRIBUTIONS.md](../ATTRIBUTIONS.md) and a per-asset record; carry applicable
 credits with screenshots and other exported material.

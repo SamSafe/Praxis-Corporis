@@ -231,7 +231,7 @@ implementation. Local commits preserve progress; no remote publication is implie
 | Baseline hardware | One Windows AMD host passes the proposed 30-FPS baseline for eight measured scenes: 24 focused one-minute samples at an actual 1920 × 1080 3D buffer. No representative-device matrix. | Test representative Windows/Mac devices and remaining workloads; retain single-host and loading-pause limits. |
 | Pathway content | Grouping is not verified connectivity. | Source/author and review explicit routes. |
 | Medical review | No access. | Arrange review before the planned public content release. |
-| Application licence | Undecided; private prototype code now exists. | Decide before implementation distribution. |
+| Application licence | Decided 2026-12-08: proprietary, all rights reserved ([ADR 0002](decisions/0002-application-licensing.md)). | Write an end-user licence for public builds. |
 | Name | Existing working name: Praxis Corporis. | Confirm later. |
 | Distribution | Private Windows x64 and Mac Universal ZIPs generated locally. | Test on target devices and arrange public signing/notarization and distribution. |
 

@@ -46,7 +46,7 @@ Local evidence: [current page](../../third_party/BodyParts3D-CURRENT-LICENSE.htm
 [README](../../third_party/BodyParts3D-README.html),
 [original mesh notice](../../third_party/BodyParts3D-LEGACY-OBJ-NOTICE.txt).
 The private study uses the current grant, retains legacy notices and identifies its
-coordinate/display changes. App code licensing remains independent and undecided.
+coordinate/display changes. App code licensing is independent (proprietary, all rights reserved).
 Public-release rights and medical review remain separate gates.
 
 ## Reproduce the study

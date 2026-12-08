@@ -53,8 +53,8 @@ excluded from Git. The exact engine [licence](third_party/Godot-LICENSE.txt) and
 [third-party notices](third_party/Godot-COPYRIGHT.txt) are retained and copied into
 each archive's NOTICES/ folder. [toolchain_manifest.json](content/toolchain_manifest.json)
 pins their source versions/hashes and the official export templates.
-Application code licensing remains separate and undecided; no third-party content
-licence is applied to app code. No public distribution has been performed.
+Application code is proprietary, all rights reserved ([LICENSE](LICENSE)); no third-party
+content licence is applied to app code. No public distribution has been performed.
 
 ## Review evidence
 
