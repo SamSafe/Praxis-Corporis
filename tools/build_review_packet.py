@@ -135,11 +135,24 @@ def write(args):
         groups.setdefault(card_system(content, pack, cid), []).append(cid)
     ordered = [g for g in SYSTEM_ORDER if g in groups] + sorted(g for g in groups if g not in SYSTEM_ORDER)
 
+    # Items citing any source the recorded assistant cross-check does not list.
+    checks = content["assistant_checks"]
+    checked = set(checks["source_ids"])
+    unchecked = {i for sec in ("cards", "conditions", "routes") for i, item in content.get(sec, {}).items()
+                 if any(s not in checked for s in item["source_ids"])}
+
+    def check_line(ids):
+        missing = [s for s in ids if s not in checked]
+        return ["- **Assistant cross-check: not on record** for " + ", ".join(f"`{s}`" for s in missing)] if missing else []
+
     # Reviewer-readable text
     text = [f"# Study text for review: build `{short}`", "",
             f"Every card, condition and route in study revision `{content['revision']}`, as shipped in private build "
             f"`{identity['build_id']}`. The [frozen JSON]({frozen.name}) is the authoritative copy. "
-            "All items are drafts: an assistant compared each statement with its cited page, which is not reviewer evidence.", "",
+            "All items are drafts. An assistant compared statements with their cited pages, which is not reviewer evidence. "
+            f"The recorded assistant cross-check (dated {checks['checked_on']}) lists {len(checked)} of the "
+            f"{len(content['sources'])} sources; {len(unchecked)} items cite a source outside that record and are marked "
+            "**Assistant cross-check: not on record**.", "",
             "**What to check for each item:** whether each statement is correct and supported by the cited source, whether "
             "anything important is missing or misleading, whether the related anatomy is right, and whether the named "
             "3D parts are the right structures.", ""]
@@ -159,6 +172,7 @@ def write(args):
                 text.append("- **Related:** " + ", ".join(f"`{r}`" for r in card["related"]))
             text.append("- **Sources:**")
             text += source_lines(content, card["source_ids"])
+            text += check_line(card["source_ids"])
             text.append("")
     text += ["## Conditions", "",
              "Conditions only locate the healthy reference anatomy; no disease geometry is shown. Check the summary, "
@@ -169,14 +183,14 @@ def write(args):
                  "- **Requires:** " + ", ".join(f"`{a}`" for a in cond["related_anatomy"]),
                  "- **Listed on:** " + ", ".join(f"`{a}`" for a in cond["display_on"]),
                  f"- **Not depicted:** {cond.get('not_depicted', 'Disease-related tissue changes, motion and flow are not depicted.')}",
-                 "- **Sources:**", *source_lines(content, cond["source_ids"]), ""]
+                 "- **Sources:**", *source_lines(content, cond["source_ids"]), *check_line(cond["source_ids"]), ""]
     text += ["## Routes", ""]
     for rid, route in content.get("routes", {}).items():
         text += [f"### {route['title']} (`{rid}`)", "", route["scope"], ""]
         for nid, node in route["nodes"].items():
             gap = f" Gap: {node['gap']}" if node.get("gap") else ""
             text.append(f"- `{nid}` — **{node['title']}**: {node['text']}{gap} Next: {', '.join(node['next'])}.")
-        text += ["", "- **Sources:**", *source_lines(content, route["source_ids"]), ""]
+        text += ["", "- **Sources:**", *source_lines(content, route["source_ids"]), *check_line(route["source_ids"]), ""]
     (reviews / f"{short}-reviewer-text.md").write_text("\n".join(text), encoding="utf-8", newline="\n")
 
     # Blank results template
@@ -267,8 +281,12 @@ matches before reviewing. Use [native setup](NATIVE_BUILDS.md) and the
 
 The build contains **{cards} cards, {conditions} condition summaries and
 {len(content.get('routes', {}))} route**, all marked draft with human source review
-and expert review pending. The female body offers {counts.get('female')} conditions
-and the male body {counts.get('male')}; the rest need anatomy only one body has.
+and expert review pending. The female body offers {counts.get('female')} conditions,
+the male body {counts.get('male')} and the complete male body
+{counts.get('bodyparts-male-complete')}; the rest need anatomy a body does not have.
+The recorded assistant cross-check (dated {checks['checked_on']}) lists
+{len(checked)} of the {len(content['sources'])} sources; the reviewer text marks the
+{len(unchecked)} items that cite a source outside it. Check those first.
 
 For each card, check every statement against its cited source, the related-anatomy
 links, and that the named 3D parts are the structures the card describes. For each

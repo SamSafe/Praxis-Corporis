@@ -39,8 +39,12 @@ matches before reviewing. Use [native setup](NATIVE_BUILDS.md) and the
 
 The build contains **278 cards, 274 condition summaries and
 1 route**, all marked draft with human source review
-and expert review pending. The female body offers 247 conditions
-and the male body 233; the rest need anatomy only one body has.
+and expert review pending. The female body offers 247 conditions,
+the male body 233 and the complete male body
+206; the rest need anatomy a body does not have.
+The recorded assistant cross-check (dated 2026-11-30) lists
+442 of the 469 sources; the reviewer text marks the
+30 items that cite a source outside it. Check those first.
 
 For each card, check every statement against its cited source, the related-anatomy
 links, and that the named 3D parts are the structures the card describes. For each

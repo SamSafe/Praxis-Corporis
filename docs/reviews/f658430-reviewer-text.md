@@ -1,6 +1,6 @@
 # Study text for review: build `f658430`
 
-Every card, condition and route in study revision `body-study-25-draft`, as shipped in private build `daf62285a1fb462e99d5b32ba9eecfd4`. The [frozen JSON](f658430-study-content.json) is the authoritative copy. All items are drafts: an assistant compared each statement with its cited page, which is not reviewer evidence.
+Every card, condition and route in study revision `body-study-25-draft`, as shipped in private build `daf62285a1fb462e99d5b32ba9eecfd4`. The [frozen JSON](f658430-study-content.json) is the authoritative copy. All items are drafts. An assistant compared statements with their cited pages, which is not reviewer evidence. The recorded assistant cross-check (dated 2026-11-30) lists 442 of the 469 sources; 30 items cite a source outside that record and are marked **Assistant cross-check: not on record**.
 
 **What to check for each item:** whether each statement is correct and supported by the cited source, whether anything important is missing or misleading, whether the related anatomy is right, and whether the named 3D parts are the right structures.
 
@@ -570,6 +570,7 @@ Every card, condition and route in study revision `body-study-25-draft`, as ship
   - `seer-pathways`: [NCI SEER Training: Circulatory pathways](https://training.seer.cancer.gov/anatomy/cardiovascular/blood/pathways.html)
   - `nhlbi-pad`: [NHLBI: Peripheral artery disease](https://www.nhlbi.nih.gov/health/peripheral-artery-disease)
   - `tma-lower-limb-arteries`: [TeachMeAnatomy: Arterial supply to the lower limb](https://teachmeanatomy.info/lower-limb/vessels/arterial-supply/)
+- **Assistant cross-check: not on record** for `tma-lower-limb-arteries`
 
 #### `anatomy.internal-jugular-veins`
 
@@ -614,6 +615,7 @@ Every card, condition and route in study revision `body-study-25-draft`, as ship
 - **Related:** `anatomy.aorta`, `anatomy.leg-arteries`, `anatomy.iliac-veins`, `anatomy.pelvis`
 - **Sources:**
   - `tma-lower-limb-arteries`: [TeachMeAnatomy: Arterial supply to the lower limb](https://teachmeanatomy.info/lower-limb/vessels/arterial-supply/)
+- **Assistant cross-check: not on record** for `tma-lower-limb-arteries`
 
 #### `anatomy.leg-veins`
 
@@ -625,6 +627,7 @@ Every card, condition and route in study revision `body-study-25-draft`, as ship
 - **Related:** `anatomy.leg-arteries`, `anatomy.iliac-veins`, `anatomy.femur`, `anatomy.tibia`
 - **Sources:**
   - `tma-lower-limb-veins`: [TeachMeAnatomy: Venous drainage of the lower limb](https://teachmeanatomy.info/lower-limb/vessels/venous-drainage/)
+- **Assistant cross-check: not on record** for `tma-lower-limb-veins`
 
 ### Respiratory
 
@@ -1220,6 +1223,7 @@ Every card, condition and route in study revision `body-study-25-draft`, as ship
   - `tma-ophthalmic-nerve`: [TeachMeAnatomy: The ophthalmic division of the trigeminal nerve (CN V1)](https://teachmeanatomy.info/head/nerves/ophthalmic-nerve/)
   - `tma-oculomotor`: [TeachMeAnatomy: The oculomotor nerve (CN III)](https://teachmeanatomy.info/head/cranial-nerves/oculomotor/)
   - `tma-trochlear`: [TeachMeAnatomy: The trochlear nerve (CN IV)](https://teachmeanatomy.info/head/cranial-nerves/trochlear-nerve/)
+- **Assistant cross-check: not on record** for `tma-ophthalmic-nerve`, `tma-oculomotor`, `tma-trochlear`
 
 ### Digestive
 
@@ -2508,6 +2512,7 @@ Every card, condition and route in study revision `body-study-25-draft`, as ship
   - `nci-def-pharynx`: [NCI Dictionary of Cancer Terms: pharynx](https://www.cancer.gov/publications/dictionaries/cancer-terms/def/pharynx)
   - `seer-pharynx`: [NCI SEER Training: Pharynx and esophagus](https://training.seer.cancer.gov/anatomy/digestive/regions/pharynx.html)
   - `tma-pharynx`: [TeachMeAnatomy: The pharynx](https://teachmeanatomy.info/neck/viscera/pharynx/)
+- **Assistant cross-check: not on record** for `tma-pharynx`
 
 #### `anatomy.intercostal-muscles`
 
@@ -2622,6 +2627,7 @@ Every card, condition and route in study revision `body-study-25-draft`, as ship
 - **Sources:**
   - `seer-lower-muscles`: [NCI SEER Training: Muscles of the lower extremity](https://training.seer.cancer.gov/anatomy/muscular/groups/lower.html)
   - `tma-posterior-leg`: [TeachMeAnatomy: Muscles of the posterior leg](https://teachmeanatomy.info/lower-limb/muscles/leg/posterior-compartment/)
+- **Assistant cross-check: not on record** for `tma-posterior-leg`
 
 #### `anatomy.tibialis-anterior`
 
@@ -2737,6 +2743,7 @@ Every card, condition and route in study revision `body-study-25-draft`, as ship
 - **Related:** `anatomy.scapulae`, `anatomy.humerus`, `anatomy.deltoids`
 - **Sources:**
   - `tma-shoulder-intrinsic`: [TeachMeAnatomy: The intrinsic muscles of the shoulder](https://teachmeanatomy.info/upper-limb/muscles/shoulder/intrinsic/)
+- **Assistant cross-check: not on record** for `tma-shoulder-intrinsic`
 
 #### `anatomy.teres-major`
 
@@ -2748,6 +2755,7 @@ Every card, condition and route in study revision `body-study-25-draft`, as ship
 - **Related:** `anatomy.scapulae`, `anatomy.humerus`, `anatomy.rotator-cuff`
 - **Sources:**
   - `tma-shoulder-intrinsic`: [TeachMeAnatomy: The intrinsic muscles of the shoulder](https://teachmeanatomy.info/upper-limb/muscles/shoulder/intrinsic/)
+- **Assistant cross-check: not on record** for `tma-shoulder-intrinsic`
 
 #### `anatomy.forearm-flexors`
 
@@ -2759,6 +2767,7 @@ Every card, condition and route in study revision `body-study-25-draft`, as ship
 - **Related:** `anatomy.forearm-bones`, `anatomy.humerus`, `anatomy.hand-bones`
 - **Sources:**
   - `tma-anterior-forearm`: [TeachMeAnatomy: Muscles of the anterior forearm](https://teachmeanatomy.info/upper-limb/muscles/anterior-forearm/)
+- **Assistant cross-check: not on record** for `tma-anterior-forearm`
 
 #### `anatomy.hip-adductors`
 
@@ -2770,6 +2779,7 @@ Every card, condition and route in study revision `body-study-25-draft`, as ship
 - **Related:** `anatomy.femur`, `anatomy.pelvis`, `anatomy.tibia`
 - **Sources:**
   - `tma-medial-thigh`: [TeachMeAnatomy: Muscles of the medial thigh](https://teachmeanatomy.info/lower-limb/muscles/thigh/medial-compartment/)
+- **Assistant cross-check: not on record** for `tma-medial-thigh`
 
 #### `anatomy.sartorius`
 
@@ -2792,6 +2802,7 @@ Every card, condition and route in study revision `body-study-25-draft`, as ship
 - **Related:** `anatomy.pelvis`, `anatomy.bladder`, `anatomy.rectum`, `anatomy.coccyx`
 - **Sources:**
   - `tma-pelvic-floor`: [TeachMeAnatomy: The pelvic floor](https://teachmeanatomy.info/pelvis/muscles/pelvic-floor/)
+- **Assistant cross-check: not on record** for `tma-pelvic-floor`
 
 #### `anatomy.anterior-leg-muscles`
 
@@ -2803,6 +2814,7 @@ Every card, condition and route in study revision `body-study-25-draft`, as ship
 - **Related:** `anatomy.tibialis-anterior`, `anatomy.tibia`, `anatomy.fibula`, `anatomy.foot-bones`
 - **Sources:**
   - `tma-anterior-leg`: [TeachMeAnatomy: Muscles of the anterior leg](https://teachmeanatomy.info/lower-limb/muscles/leg/anterior-compartment/)
+- **Assistant cross-check: not on record** for `tma-anterior-leg`
 
 #### `anatomy.fibularis-muscles`
 
@@ -2814,6 +2826,7 @@ Every card, condition and route in study revision `body-study-25-draft`, as ship
 - **Related:** `anatomy.fibula`, `anatomy.foot-bones`, `anatomy.anterior-leg-muscles`
 - **Sources:**
   - `tma-lateral-leg`: [TeachMeAnatomy: Muscles of the lateral leg](https://teachmeanatomy.info/lower-limb/muscles/leg/lateral-compartment/)
+- **Assistant cross-check: not on record** for `tma-lateral-leg`
 
 #### `anatomy.deep-calf-muscles`
 
@@ -2825,6 +2838,7 @@ Every card, condition and route in study revision `body-study-25-draft`, as ship
 - **Related:** `anatomy.calf-muscles`, `anatomy.tibia`, `anatomy.fibula`, `anatomy.foot-bones`
 - **Sources:**
   - `tma-posterior-leg`: [TeachMeAnatomy: Muscles of the posterior leg](https://teachmeanatomy.info/lower-limb/muscles/leg/posterior-compartment/)
+- **Assistant cross-check: not on record** for `tma-posterior-leg`
 
 #### `anatomy.plantaris`
 
@@ -2836,6 +2850,7 @@ Every card, condition and route in study revision `body-study-25-draft`, as ship
 - **Related:** `anatomy.calf-muscles`, `anatomy.femur`, `anatomy.deep-calf-muscles`
 - **Sources:**
   - `tma-posterior-leg`: [TeachMeAnatomy: Muscles of the posterior leg](https://teachmeanatomy.info/lower-limb/muscles/leg/posterior-compartment/)
+- **Assistant cross-check: not on record** for `tma-posterior-leg`
 
 #### `anatomy.foot-muscles`
 
@@ -2847,6 +2862,7 @@ Every card, condition and route in study revision `body-study-25-draft`, as ship
 - **Related:** `anatomy.foot-bones`, `anatomy.deep-calf-muscles`, `anatomy.anterior-leg-muscles`
 - **Sources:**
   - `tma-foot-muscles`: [TeachMeAnatomy: Muscles of the foot](https://teachmeanatomy.info/lower-limb/muscles/foot/)
+- **Assistant cross-check: not on record** for `tma-foot-muscles`
 
 #### `anatomy.hand-muscles`
 
@@ -2858,6 +2874,7 @@ Every card, condition and route in study revision `body-study-25-draft`, as ship
 - **Related:** `anatomy.hand-bones`, `anatomy.forearm-flexors`, `anatomy.forearm-extensors`
 - **Sources:**
   - `tma-hand-muscles`: [TeachMeAnatomy: Muscles of the hand](https://teachmeanatomy.info/upper-limb/muscles/hand/)
+- **Assistant cross-check: not on record** for `tma-hand-muscles`
 
 #### `anatomy.serratus-posterior`
 
@@ -2869,6 +2886,7 @@ Every card, condition and route in study revision `body-study-25-draft`, as ship
 - **Related:** `anatomy.ribs`, `anatomy.rhomboids`, `anatomy.latissimus-dorsi`
 - **Sources:**
   - `tma-intermediate-back`: [TeachMeAnatomy: The intermediate back muscles](https://teachmeanatomy.info/back/muscles/intermediate/)
+- **Assistant cross-check: not on record** for `tma-intermediate-back`
 
 #### `anatomy.suboccipital-muscles`
 
@@ -2880,6 +2898,7 @@ Every card, condition and route in study revision `body-study-25-draft`, as ship
 - **Related:** `anatomy.cervical-vertebrae`, `anatomy.skull`, `anatomy.deep-back-muscles`
 - **Sources:**
   - `tma-suboccipital`: [TeachMeAnatomy: The suboccipital muscles](https://teachmeanatomy.info/neck/muscles/suboccipital/)
+- **Assistant cross-check: not on record** for `tma-suboccipital`
 
 #### `anatomy.pectineus`
 
@@ -2913,6 +2932,7 @@ Every card, condition and route in study revision `body-study-25-draft`, as ship
 - **Related:** `anatomy.tongue`, `anatomy.hyoid`, `anatomy.mandible`, `anatomy.soft-palate`
 - **Sources:**
   - `tma-tongue-muscles`: [TeachMeAnatomy: Muscles of the tongue](https://teachmeanatomy.info/head/muscles/tongue/)
+- **Assistant cross-check: not on record** for `tma-tongue-muscles`
 
 ### Integumentary
 
@@ -3158,6 +3178,7 @@ Every card, condition and route in study revision `body-study-25-draft`, as ship
 - **Related:** `anatomy.biceps-brachii`, `anatomy.humerus`, `anatomy.forearm-bones`, `anatomy.scapulae`
 - **Sources:**
   - `tma-upper-arm`: [TeachMeAnatomy: Muscles of the upper arm](https://teachmeanatomy.info/upper-limb/muscles/upper-arm/)
+- **Assistant cross-check: not on record** for `tma-upper-arm`
 
 #### `anatomy.forearm-extensors`
 
@@ -3169,6 +3190,7 @@ Every card, condition and route in study revision `body-study-25-draft`, as ship
 - **Related:** `anatomy.forearm-bones`, `anatomy.humerus`, `anatomy.hand-bones`
 - **Sources:**
   - `tma-posterior-forearm`: [TeachMeAnatomy: Muscles of the posterior forearm](https://teachmeanatomy.info/upper-limb/muscles/posterior-forearm/)
+- **Assistant cross-check: not on record** for `tma-posterior-forearm`
 
 #### `anatomy.deep-hip-rotators`
 
@@ -3213,6 +3235,7 @@ Every card, condition and route in study revision `body-study-25-draft`, as ship
 - **Related:** `anatomy.arm-arteries`, `anatomy.humerus`, `anatomy.hand-bones`
 - **Sources:**
   - `tma-upper-limb-veins`: [TeachMeAnatomy: Venous drainage of the upper limb](https://teachmeanatomy.info/upper-limb/veins/)
+- **Assistant cross-check: not on record** for `tma-upper-limb-veins`
 
 #### `anatomy.flexor-retinaculum`
 
@@ -3224,6 +3247,7 @@ Every card, condition and route in study revision `body-study-25-draft`, as ship
 - **Related:** `anatomy.hand-bones`, `anatomy.forearm-flexors`, `anatomy.hand-muscles`
 - **Sources:**
   - `tma-carpal-tunnel`: [TeachMeAnatomy: The carpal tunnel](https://teachmeanatomy.info/upper-limb/areas/carpal-tunnel/)
+- **Assistant cross-check: not on record** for `tma-carpal-tunnel`
 
 #### `anatomy.nasal-cartilages`
 
@@ -3235,6 +3259,7 @@ Every card, condition and route in study revision `body-study-25-draft`, as ship
 - **Related:** `anatomy.nasal-bones`, `anatomy.maxillae`, `anatomy.sinuses`
 - **Sources:**
   - `tma-external-nose`: [TeachMeAnatomy: The external nose](https://teachmeanatomy.info/head/organs/the-nose/external-nose/)
+- **Assistant cross-check: not on record** for `tma-external-nose`
 
 ## Conditions
 
@@ -4119,6 +4144,7 @@ Conditions only locate the healthy reference anatomy; no disease geometry is sho
   - `mlp-dvt`: [MedlinePlus: Deep vein thrombosis](https://medlineplus.gov/deepveinthrombosis.html)
   - `tm-pelvic-veins`: [TeachMeAnatomy: The pelvic veins](https://teachmeanatomy.info/pelvis/vasculature/venous-drainage/)
   - `tma-lower-limb-veins`: [TeachMeAnatomy: Venous drainage of the lower limb](https://teachmeanatomy.info/lower-limb/vessels/venous-drainage/)
+- **Assistant cross-check: not on record** for `tma-lower-limb-veins`
 
 ### Multiple sclerosis (MS) (`condition.multiple-sclerosis`)
 
@@ -4429,6 +4455,7 @@ Conditions only locate the healthy reference anatomy; no disease geometry is sho
   - `mlp-carpal-tunnel`: [MedlinePlus: Carpal tunnel syndrome](https://medlineplus.gov/carpaltunnelsyndrome.html)
   - `seer-appendicular`: [NCI SEER Training: Appendicular skeleton](https://training.seer.cancer.gov/anatomy/skeletal/divisions/appendicular.html)
   - `tma-carpal-tunnel`: [TeachMeAnatomy: The carpal tunnel](https://teachmeanatomy.info/upper-limb/areas/carpal-tunnel/)
+- **Assistant cross-check: not on record** for `tma-carpal-tunnel`
 
 ### Gout (`condition.gout`)
 
@@ -6522,6 +6549,7 @@ Conditions only locate the healthy reference anatomy; no disease geometry is sho
 - **Sources:**
   - `nhlbi-varicose-veins`: [NHLBI: Varicose veins](https://www.nhlbi.nih.gov/health/varicose-veins)
   - `tma-lower-limb-veins`: [TeachMeAnatomy: Venous drainage of the lower limb](https://teachmeanatomy.info/lower-limb/vessels/venous-drainage/)
+- **Assistant cross-check: not on record** for `nhlbi-varicose-veins`, `tma-lower-limb-veins`
 
 ### Raynaud's phenomenon (`condition.raynauds`)
 
@@ -6534,6 +6562,7 @@ Conditions only locate the healthy reference anatomy; no disease geometry is sho
 - **Sources:**
   - `niams-raynauds`: [NIAMS: Raynaud's phenomenon](https://www.niams.nih.gov/health-topics/raynauds-phenomenon)
   - `tma-upper-limb-arteries`: [TeachMeAnatomy: Arterial supply to the upper limb](https://teachmeanatomy.info/upper-limb/vessels/arteries/)
+- **Assistant cross-check: not on record** for `niams-raynauds`
 
 ### Bowel control problems (fecal incontinence) (`condition.fecal-incontinence`)
 
@@ -6547,6 +6576,7 @@ Conditions only locate the healthy reference anatomy; no disease geometry is sho
   - `niddk-fecal-incontinence`: [NIDDK: Bowel control problems (fecal incontinence)](https://www.niddk.nih.gov/health-information/digestive-diseases/bowel-control-problems-fecal-incontinence)
   - `niddk-fecal-incontinence-causes`: [NIDDK: Symptoms and causes of bowel control problems](https://www.niddk.nih.gov/health-information/digestive-diseases/bowel-control-problems-fecal-incontinence/symptoms-causes)
   - `tma-pelvic-floor`: [TeachMeAnatomy: The pelvic floor](https://teachmeanatomy.info/pelvis/muscles/pelvic-floor/)
+- **Assistant cross-check: not on record** for `niddk-fecal-incontinence`, `niddk-fecal-incontinence-causes`, `tma-pelvic-floor`
 
 ## Routes
 
