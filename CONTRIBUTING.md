@@ -42,8 +42,10 @@ prepared scenes and engine caches are reproducible local artifacts, excluded fro
 Git. Preserve the pinned source manifest and draft-review status when regenerating
 the sample catalogue. Keep documentation about actual capabilities current.
 
-Application code licensing remains open. A public source repository or free app does
-not automatically grant reuse rights. Resolve licensing before distributing code.
+Application code is proprietary, all rights reserved ([LICENSE](LICENSE),
+[ADR 0002](docs/decisions/0002-application-licensing.md)). A public source repository or
+free app does not grant reuse rights. Outside contributions need a written agreement
+with Sam before they are accepted.
 
 ## Review and release
 

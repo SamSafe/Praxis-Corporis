@@ -1,0 +1,21 @@
+Copyright (c) 2026 Sam Safe. All rights reserved.
+
+This licence notice covers the Praxis Corporis application code, tools, scripts,
+build configuration, documentation and original study text in this repository.
+
+No licence is granted to copy, modify, merge, publish, distribute, sublicense or
+sell any part of it, in source or binary form, without prior written permission
+from the copyright holder. Public access to this repository grants only the rights
+that the hosting service's terms of service require, such as viewing and forking
+on that service, and no other rights.
+
+Third-party material keeps its own terms and is not covered by this notice:
+
+- Anatomy models and data derived from the Human Reference Atlas, the Visible Human
+  Project and BodyParts3D, under the licences and terms listed in ATTRIBUTIONS.md.
+- The Godot Engine and its third-party components, under the notices in
+  third_party/Godot-LICENSE.txt and third_party/Godot-COPYRIGHT.txt.
+- Other notices retained in third_party/.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND. It is an educational
+tool, not a medical device, and is not intended for diagnosis or clinical use.

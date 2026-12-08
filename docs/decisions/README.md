@@ -1,6 +1,6 @@
 # Decision Records
 
-Updated: 2026-10-11.
+Updated: 2026-12-08.
 
 Accepted records capture user-established product choices. Proposed records capture
 technical defaults or unresolved policy choices. No record implies implementation
@@ -9,7 +9,7 @@ or completed asset/performance/medical validation.
 | Record | Status | Subject |
 |---|---|---|
 | [0001](0001-content-sourcing.md) | Accepted policy; candidates pending | Free assets with future commercial use. |
-| [0002](0002-application-licensing.md) | Proposed / unresolved | Application licensing is separate and undecided. |
+| [0002](0002-application-licensing.md) | Accepted | Application code is proprietary, all rights reserved. |
 | [0003](0003-native-engine.md) | Proposed | Godot as initial native engine candidate. |
 | [0004](0004-anatomical-identity.md) | Proposed | Stable anatomical IDs with representation mappings. |
 | [0005](0005-exploration-platform.md) | Accepted | Windows/macOS, exploration first, continuous body context. |

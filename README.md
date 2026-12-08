@@ -36,6 +36,6 @@ On Windows, use `python` if that is your Python command. The [prototype guide](d
 
 Praxis Corporis is an educational prototype in private desktop trials. Coverage varies by reference, and the anatomy and draft condition summaries await medical review. The condition summaries identify the relevant anatomy. Windows trial builds have been tested. Acceptance testing on Mac hardware remains open. See the [production readiness report](docs/PRODUCTION_READINESS.md).
 
-The models draw on the Human Reference Atlas, the Visible Human Project, and BodyParts3D. Each source retains its own terms, and the application code licence is undecided. See [asset credits and licences](ATTRIBUTIONS.md).
+The models draw on the Human Reference Atlas, the Visible Human Project, and BodyParts3D. Each source retains its own terms. The application code is proprietary, all rights reserved; see [LICENSE](LICENSE). See [asset credits and licences](ATTRIBUTIONS.md).
 
 [Study workspace guide](docs/STUDY_WORKSPACE.md) · [Anatomy and study content](docs/BODY_STUDY_CONTENT.md) · [Roadmap](docs/ROADMAP.md) · [Contributing](CONTRIBUTING.md)
