@@ -1,7 +1,7 @@
 extends RefCounted
 ## Device preferences are separate from anatomy snapshots and portable libraries.
 
-const DEFAULTS := {"text_scale": 1.0, "resolution": 1.0, "explorer": true,
+const DEFAULTS := {"text_scale": 1.0, "resolution": 1.0, "explorer": false,
 	"details": true, "selection_labels": true, "local_labels": false, "label_density": 8,
 	"smooth_motion": true}
 # Keys added after the first release; files written before them stay valid.

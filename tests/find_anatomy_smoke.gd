@@ -49,6 +49,8 @@ func run() -> void:
 	var redo: Array = viewer.model.redo_stack.duplicate(true)
 	var back: Array = viewer.back_views.duplicate(true)
 	var forward: Array = viewer.forward_views.duplicate(true)
+	# The anatomy list starts hidden; begin with both panels shown, then hide both.
+	viewer.set_panel_visible(0, true)
 	viewer.on_panel_action(0)
 	viewer.on_panel_action(1)
 	viewer.scene_container.grab_focus()

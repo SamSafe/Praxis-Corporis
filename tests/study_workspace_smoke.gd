@@ -119,6 +119,8 @@ func run() -> void:
 	var snapshot: Dictionary = viewer.export_view_state().duplicate(true)
 	var preference_path := "user://workspace-preferences-" + Crypto.new().generate_random_bytes(8).hex_encode() + ".json"
 	viewer.preferences.path = preference_path
+	# Start from a shown anatomy list (it opens hidden) so the toggle below hides it.
+	viewer.set_panel_visible(0, true)
 	viewer.preferences_active = true
 	viewer.on_panel_action(0)
 	viewer.set_scene_resolution(0.75)

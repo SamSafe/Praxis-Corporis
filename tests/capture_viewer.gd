@@ -55,7 +55,9 @@ func click_point(point: Vector2) -> void:
 func capture_part_flow(viewer: Control, body: String) -> bool:
 	viewer.chest_view()
 	var previous: Dictionary = viewer.current_view()
-	var scroll: ScrollContainer = viewer.parts_tree.get_parent().get_parent().get_parent()
+	var scroll: Node = viewer.parts_tree
+	while not scroll is ScrollContainer:
+		scroll = scroll.get_parent()
 	await process_frame
 	scroll.ensure_control_visible(viewer.inspect_button)
 	await process_frame

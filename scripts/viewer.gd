@@ -140,6 +140,14 @@ var route_button: Button
 var route_supported := false
 var guide_home: VBoxContainer
 var guide_home_index := 0
+var scene_stage: Control
+var browse_button: Button
+var study_button: Button
+var study_popup: PopupPanel
+var study_links_heading: Label
+var more_toggle: Button
+var more_options: VBoxContainer
+var selection_actions: VBoxContainer
 
 
 func _ready() -> void:
@@ -654,23 +662,28 @@ func verify_keyboard_workspace() -> bool:
 		push_error("Bundled keyboard camera navigation failed")
 		return false
 	apply_view(before)
+	var panels := [explorer_panel.visible, details_panel.visible]
+	set_panel_visible(0, true)
+	set_panel_visible(1, true)
+	await get_tree().process_frame
+	await get_tree().process_frame
 	var original_width := viewport.size.x
-	on_panel_action(0)
-	on_panel_action(1)
+	set_panel_visible(0, false)
+	set_panel_visible(1, false)
 	await get_tree().process_frame
 	await get_tree().process_frame
 	if viewport.size.x <= original_width or current_view() != before or model.export_state() != anatomy:
 		push_error("Bundled panel collapse changed the anatomy view")
 		return false
-	on_panel_action(0)
-	on_panel_action(1)
+	set_panel_visible(0, panels[0])
+	set_panel_visible(1, panels[1])
 	await get_tree().process_frame
 	await get_tree().process_frame
 	print("PASS bundled keyboard workspace: ", model.body.id)
 	return true
 
 
-func make_label(text: String, size: int = 15, color: Color = Color("c6d2df")) -> Label:
+func make_label(text: String, size: int = 15, color: Color = UI_BODY) -> Label:
 	var label := Label.new()
 	label.text = text
 	label.set_meta("base_font_size", size)
@@ -960,15 +973,31 @@ func verify_part_check(condition: bool, stage: String) -> bool:
 	return condition
 
 
+# Interface palette: one calm surface family and one accent, so the anatomy carries the colour.
+const UI_BACKGROUND := Color("0a0f15")
+const UI_SURFACE := Color("111821")
+const UI_RAISED := Color("19232e")
+const UI_HOVER := Color("233140")
+const UI_LINE := Color("1f2a36")
+const UI_TEXT := Color("e6edf3")
+const UI_BODY := Color("c3ced9")
+const UI_MUTED := Color("9aa9b8")
+const UI_FAINT := Color("8193a5")
+const UI_DISABLED := Color("5f7080")
+const UI_ACCENT := Color("5ec2bb")
+const UI_ACCENT_SOFT := Color("1a4144")
+const UI_ACCENT_INK := Color("071716")
+
+
 func toolbar_divider() -> Control:
 	var divider := ColorRect.new()
-	divider.color = Color("223246")
-	divider.custom_minimum_size = Vector2(1, 26)
+	divider.color = UI_LINE.lightened(0.15)
+	divider.custom_minimum_size = Vector2(1, 20)
 	divider.size_flags_vertical = Control.SIZE_SHRINK_CENTER
 	divider.mouse_filter = Control.MOUSE_FILTER_IGNORE
 	var holder := MarginContainer.new()
-	holder.add_theme_constant_override("margin_left", 4)
-	holder.add_theme_constant_override("margin_right", 4)
+	holder.add_theme_constant_override("margin_left", 2)
+	holder.add_theme_constant_override("margin_right", 2)
 	holder.mouse_filter = Control.MOUSE_FILTER_IGNORE
 	holder.add_child(divider)
 	return holder
@@ -978,7 +1007,7 @@ func make_button(text: String, callback: Callable, parent: Node, hint: String = 
 	var button := Button.new()
 	button.text = text
 	button.tooltip_text = hint
-	button.custom_minimum_size.y = 38
+	button.custom_minimum_size.y = 36
 	button.pressed.connect(callback)
 	parent.add_child(button)
 	return button
@@ -997,197 +1026,349 @@ func panel_style(background: Color, border: Color, radius: int = 8) -> StyleBoxF
 	return style
 
 
-func build_interface() -> void:
+## A flat shape with optional per-side borders; margins are horizontal, vertical.
+func ui_box(background: Color, radius: int = 8, margins := Vector2(12, 7), border := Color(0, 0, 0, 0), borders := [0, 0, 0, 0]) -> StyleBoxFlat:
+	var style := StyleBoxFlat.new()
+	style.bg_color = background
+	style.border_color = border
+	style.border_width_left = borders[0]
+	style.border_width_top = borders[1]
+	style.border_width_right = borders[2]
+	style.border_width_bottom = borders[3]
+	style.set_corner_radius_all(radius)
+	style.content_margin_left = margins.x
+	style.content_margin_right = margins.x
+	style.content_margin_top = margins.y
+	style.content_margin_bottom = margins.y
+	return style
+
+
+## Small upper-case heading that groups the controls below it.
+func section_label(text: String) -> Label:
+	var label := make_label(text.to_upper(), 12, UI_FAINT)
+	label.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
+	return label
+
+
+func build_theme() -> Theme:
 	var palette := Theme.new()
 	palette.default_font_size = 15
+	var clear := Color(0, 0, 0, 0)
+	var ring := ui_box(clear, 8, Vector2(12, 7), UI_ACCENT, [2, 2, 2, 2])
+	# Buttons: quiet filled shapes without outlines; pressed toggles take the accent tint.
 	for type in ["Button", "OptionButton", "CheckButton", "MenuButton", "CheckBox"]:
-		palette.set_stylebox("normal", type, panel_style(Color("172433"), Color("2b3c50")))
-		palette.set_stylebox("hover", type, panel_style(Color("23394a"), Color("6db9c2")))
-		palette.set_stylebox("pressed", type, panel_style(Color("26535b"), Color("78c8c8")))
-		palette.set_stylebox("disabled", type, panel_style(Color("101c2a"), Color("223448")))
-		palette.set_stylebox("focus", type, panel_style(Color(0, 0, 0, 0), Color("83d9d2")))
-		palette.set_color("font_color", type, Color("e3edf5"))
-		palette.set_color("font_disabled_color", type, Color("8298ab"))
+		palette.set_stylebox("normal", type, ui_box(UI_RAISED))
+		palette.set_stylebox("hover", type, ui_box(UI_HOVER))
+		palette.set_stylebox("pressed", type, ui_box(UI_ACCENT_SOFT))
+		palette.set_stylebox("hover_pressed", type, ui_box(UI_ACCENT_SOFT.lightened(0.08)))
+		palette.set_stylebox("disabled", type, ui_box(UI_RAISED.darkened(0.3)))
+		palette.set_stylebox("focus", type, ring)
+		palette.set_color("font_color", type, UI_TEXT)
+		palette.set_color("font_disabled_color", type, UI_DISABLED)
 		for state in ["font_hover_color", "font_focus_color", "font_pressed_color", "font_hover_pressed_color"]:
-			palette.set_color(state, type, Color("e3edf5"))
-	var focus := panel_style(Color(0, 0, 0, 0), Color("83d9d2"), 4)
-	var reading_padding := StyleBoxEmpty.new()
-	focus.set_border_width_all(2)
-	for side in ["left", "right", "top", "bottom"]:
-		focus.set("content_margin_" + side, 0.0)
-		reading_padding.set("content_margin_" + side, 4.0)
-	palette.set_stylebox("normal", "RichTextLabel", reading_padding)
-	for type in ["LineEdit", "TextEdit", "Tree", "ItemList", "RichTextLabel"]:
-		palette.set_stylebox("focus", type, focus)
-	var link_focus := focus.duplicate() as StyleBoxFlat
-	link_focus.set_expand_margin_all(2.0)
-	palette.set_stylebox("focus", "LinkButton", link_focus)
-	palette.set_color("font_color", "LinkButton", Color("b5dce4"))
-	palette.set_color("font_disabled_color", "LinkButton", Color("8298ab"))
-	for state in ["font_hover_color", "font_focus_color", "font_pressed_color"]:
-		palette.set_color(state, "LinkButton", Color("e4f8fb"))
-	palette.set_stylebox("panel", "PanelContainer", panel_style(Color("0e1926"), Color("263447")))
+			palette.set_color(state, type, UI_TEXT)
+	# Switch rows read as settings, not buttons: the switch carries the state.
+	for state in ["normal", "pressed", "disabled"]:
+		palette.set_stylebox(state, "CheckButton", ui_box(clear, 8, Vector2(8, 6)))
+	for state in ["hover", "hover_pressed"]:
+		palette.set_stylebox(state, "CheckButton", ui_box(UI_HOVER, 8, Vector2(8, 6)))
+	palette.set_stylebox("focus", "CheckButton", ui_box(clear, 8, Vector2(8, 6), UI_ACCENT, [2, 2, 2, 2]))
+	palette.set_color("font_color", "CheckButton", UI_BODY)
+	# Ghost controls sit in bars and menus: no shape until hovered.
+	for pair in [["GhostButton", "Button"], ["GhostMenu", "MenuButton"], ["GhostOption", "OptionButton"]]:
+		palette.set_type_variation(pair[0], pair[1])
+		palette.set_stylebox("normal", pair[0], ui_box(clear))
+		palette.set_stylebox("disabled", pair[0], ui_box(clear))
+		palette.set_color("font_color", pair[0], UI_BODY)
+	palette.set_type_variation("PrimaryButton", "Button")
+	palette.set_stylebox("normal", "PrimaryButton", ui_box(UI_ACCENT))
+	palette.set_stylebox("hover", "PrimaryButton", ui_box(UI_ACCENT.lightened(0.12)))
+	palette.set_stylebox("pressed", "PrimaryButton", ui_box(UI_ACCENT.darkened(0.15)))
+	palette.set_stylebox("hover_pressed", "PrimaryButton", ui_box(UI_ACCENT.darkened(0.1)))
+	palette.set_stylebox("focus", "PrimaryButton", ui_box(clear, 8, Vector2(12, 7), UI_TEXT, [2, 2, 2, 2]))
+	for state in ["font_color", "font_hover_color", "font_focus_color", "font_pressed_color", "font_hover_pressed_color"]:
+		palette.set_color(state, "PrimaryButton", UI_ACCENT_INK)
+	# Surfaces. Cards float; bars and side panels are flat and separated by a hairline.
+	palette.set_stylebox("panel", "PanelContainer", ui_box(UI_SURFACE, 12, Vector2(16, 12), UI_LINE, [1, 1, 1, 1]))
+	var surfaces := {
+		"TopBar": ui_box(UI_SURFACE, 0, Vector2(14, 8), UI_LINE, [0, 0, 0, 1]),
+		"StatusBar": ui_box(UI_SURFACE, 0, Vector2(14, 5), UI_LINE, [0, 1, 0, 0]),
+		"ExplorerPanel": ui_box(UI_SURFACE, 0, Vector2(12, 12), UI_LINE, [0, 0, 1, 0]),
+		"DetailsPanel": ui_box(UI_SURFACE, 0, Vector2(0, 0), UI_LINE, [1, 0, 0, 0]),
+		"Banner": ui_box(UI_SURFACE, 0, Vector2(16, 10), UI_LINE, [0, 0, 0, 1]),
+		"FloatingBar": ui_box(Color(UI_SURFACE, 0.94), 12, Vector2(6, 6), UI_LINE, [1, 1, 1, 1]),
+		# The stage keeps a constant 2 px edge so focus never resizes the 3D view.
+		"Stage": ui_box(clear, 0, Vector2(2, 2), clear, [2, 2, 2, 2]),
+		"StageFocused": ui_box(clear, 0, Vector2(2, 2), UI_ACCENT, [2, 2, 2, 2])}
+	for name in surfaces:
+		palette.set_type_variation(name, "PanelContainer")
+		palette.set_stylebox("panel", name, surfaces[name])
 	# Dialog bodies and embedded window chrome in the app palette, not the engine grey.
-	var dialog_panel := panel_style(Color("0e1926"), Color("0e1926"), 0)
 	for type in ["AcceptDialog", "ConfirmationDialog", "FileDialog", "Window"]:
-		palette.set_stylebox("panel", type, dialog_panel)
-	var chrome := panel_style(Color("0e1926"), Color("2b3c50"), 10)
-	chrome.set_border_width_all(1)
+		palette.set_stylebox("panel", type, ui_box(UI_SURFACE, 0))
+	palette.set_stylebox("panel", "PopupPanel", ui_box(UI_RAISED, 12, Vector2(8, 8), UI_LINE, [1, 1, 1, 1]))
+	var chrome := ui_box(UI_SURFACE, 12, Vector2.ZERO, UI_LINE.lightened(0.1), [1, 1, 1, 1])
 	chrome.expand_margin_top = 34
 	chrome.expand_margin_left = 1
 	chrome.expand_margin_right = 1
 	chrome.expand_margin_bottom = 1
-	chrome.content_margin_left = 0
-	chrome.content_margin_right = 0
-	chrome.content_margin_top = 0
-	chrome.content_margin_bottom = 0
 	palette.set_stylebox("embedded_border", "Window", chrome)
 	palette.set_stylebox("embedded_unfocused_border", "Window", chrome)
-	palette.set_color("title_color", "Window", Color("e3edf5"))
-	palette.set_stylebox("panel", "Tree", panel_style(Color("0e1926"), Color("263447")))
-	palette.set_color("font_color", "Tree", Color("c8d6e3"))
-	# Rows and scrollbars in the app's palette instead of the engine's grey defaults.
+	palette.set_color("title_color", "Window", UI_TEXT)
+	# Lists blend into their panel; selection takes the accent tint.
+	var focus := ui_box(clear, 6, Vector2.ZERO, UI_ACCENT, [2, 2, 2, 2])
 	for type in ["Tree", "ItemList"]:
-		palette.set_stylebox("selected", type, panel_style(Color("1f4250"), Color("1f4250"), 6))
-		palette.set_stylebox("selected_focus", type, panel_style(Color("26535b"), Color("83d9d2"), 6))
-		palette.set_stylebox("hovered", type, panel_style(Color("16283a"), Color("16283a"), 6))
-		palette.set_color("font_selected_color", type, Color("f2fbfc"))
-		palette.set_color("font_hovered_color", type, Color("e3edf5"))
-	palette.set_stylebox("hover_pressed", "Button", panel_style(Color("2c6068"), Color("8fd6d4")))
-	for bar in ["VScrollBar", "HScrollBar"]:
-		var track := StyleBoxFlat.new()
-		track.bg_color = Color("0b1520")
-		track.set_corner_radius_all(4)
-		var grabber := StyleBoxFlat.new()
-		grabber.bg_color = Color("2f4459")
-		grabber.set_corner_radius_all(4)
-		var grabber_hover := grabber.duplicate() as StyleBoxFlat
-		grabber_hover.bg_color = Color("4d6f85")
-		var grabber_drag := grabber.duplicate() as StyleBoxFlat
-		grabber_drag.bg_color = Color("6db9c2")
-		palette.set_stylebox("scroll", bar, track)
-		palette.set_stylebox("grabber", bar, grabber)
-		palette.set_stylebox("grabber_highlight", bar, grabber_hover)
-		palette.set_stylebox("grabber_pressed", bar, grabber_drag)
-	palette.set_stylebox("panel", "ItemList", panel_style(Color("0e1926"), Color("263447")))
-	palette.set_color("font_color", "ItemList", Color("c8d6e3"))
-	palette.set_stylebox("panel", "PopupMenu", panel_style(Color("0e1926"), Color("6db9c2")))
-	palette.set_stylebox("hover", "PopupMenu", panel_style(Color("23394a"), Color("6db9c2"), 4))
-	palette.set_color("font_color", "PopupMenu", Color("e3edf5"))
-	palette.set_color("font_disabled_color", "PopupMenu", Color("758ca2"))
-	palette.set_color("font_hover_color", "PopupMenu", Color("e3edf5"))
-	palette.set_color("font_separator_color", "PopupMenu", Color("83cfc9"))
-	palette.set_constant("v_separation", "PopupMenu", 6)
-	palette.set_constant("v_separation", "Tree", 8)
-	palette.set_stylebox("normal", "LineEdit", panel_style(Color("172433"), Color("2b3c50")))
-	palette.set_color("font_color", "LineEdit", Color("e3edf5"))
-	palette.set_stylebox("read_only", "LineEdit", panel_style(Color("101c2a"), Color("223448")))
-	palette.set_color("font_uneditable_color", "LineEdit", Color("8298ab"))
-	for state in ["normal", "read_only"]:
-		palette.set_stylebox(state, "TextEdit", panel_style(Color("172433"), Color("2b3c50")))
-	palette.set_color("font_color", "TextEdit", Color("e3edf5"))
-	palette.set_color("font_readonly_color", "TextEdit", Color("8298ab"))
+		palette.set_stylebox("panel", type, ui_box(clear, 0, Vector2(2, 2)))
+		palette.set_stylebox("focus", type, focus)
+		palette.set_stylebox("selected", type, ui_box(UI_ACCENT_SOFT, 6))
+		palette.set_stylebox("selected_focus", type, ui_box(UI_ACCENT_SOFT, 6, Vector2(12, 7), UI_ACCENT, [1, 1, 1, 1]))
+		palette.set_stylebox("hovered", type, ui_box(UI_HOVER, 6))
+		palette.set_color("font_color", type, UI_BODY)
+		palette.set_color("font_selected_color", type, UI_TEXT)
+		palette.set_color("font_hovered_color", type, UI_TEXT)
+	palette.set_constant("v_separation", "Tree", 6)
+	# Reading text keeps clear of the focus outline that dialogs draw around it.
+	palette.set_stylebox("normal", "RichTextLabel", ui_box(clear, 0, Vector2(12, 10)))
 	for type in ["LineEdit", "TextEdit", "RichTextLabel"]:
-		palette.set_color("font_selected_color", type, Color("f1f6fa"))
-		palette.set_color("selection_color", type, Color("26535b"))
+		palette.set_stylebox("focus", type, focus)
+	palette.set_stylebox("focus", "LinkButton", ui_box(clear, 4, Vector2.ZERO, UI_ACCENT, [2, 2, 2, 2]))
+	palette.get_stylebox("focus", "LinkButton").set_expand_margin_all(2.0)
+	palette.set_color("font_color", "LinkButton", Color("8fd3ce"))
+	palette.set_color("font_disabled_color", "LinkButton", UI_DISABLED)
+	for state in ["font_hover_color", "font_focus_color", "font_pressed_color"]:
+		palette.set_color(state, "LinkButton", UI_TEXT)
+	for bar in ["VScrollBar", "HScrollBar"]:
+		# A flat style box has no size of its own; margins give every bar its thickness.
+		palette.set_stylebox("scroll", bar, ui_box(clear, 4, Vector2(3, 3)))
+		palette.set_stylebox("grabber", bar, ui_box(UI_HOVER, 4, Vector2(3, 3)))
+		palette.set_stylebox("grabber_highlight", bar, ui_box(UI_HOVER.lightened(0.15), 4, Vector2(3, 3)))
+		palette.set_stylebox("grabber_pressed", bar, ui_box(UI_ACCENT, 4, Vector2(3, 3)))
+	# Keep scrolled text from running into the bar beside it.
+	palette.set_constant("scrollbar_h_separation", "ScrollContainer", 8)
+	palette.set_stylebox("panel", "PopupMenu", ui_box(UI_RAISED, 10, Vector2(6, 6), UI_LINE, [1, 1, 1, 1]))
+	palette.set_stylebox("hover", "PopupMenu", ui_box(UI_HOVER, 6))
+	palette.set_color("font_color", "PopupMenu", UI_TEXT)
+	palette.set_color("font_disabled_color", "PopupMenu", UI_DISABLED)
+	palette.set_color("font_hover_color", "PopupMenu", UI_TEXT)
+	palette.set_color("font_separator_color", "PopupMenu", UI_FAINT)
+	palette.set_constant("v_separation", "PopupMenu", 8)
+	palette.set_stylebox("normal", "LineEdit", ui_box(UI_RAISED, 10, Vector2(14, 8)))
+	palette.set_stylebox("read_only", "LineEdit", ui_box(UI_RAISED.darkened(0.3), 10, Vector2(14, 8)))
+	palette.set_color("font_color", "LineEdit", UI_TEXT)
+	palette.set_color("font_placeholder_color", "LineEdit", UI_FAINT)
+	palette.set_color("font_uneditable_color", "LineEdit", UI_DISABLED)
+	for state in ["normal", "read_only"]:
+		palette.set_stylebox(state, "TextEdit", ui_box(UI_RAISED, 10, Vector2(12, 8)))
+	palette.set_color("font_color", "TextEdit", UI_TEXT)
+	palette.set_color("font_readonly_color", "TextEdit", UI_DISABLED)
+	for type in ["LineEdit", "TextEdit", "RichTextLabel"]:
+		palette.set_color("font_selected_color", type, UI_TEXT)
+		palette.set_color("selection_color", type, UI_ACCENT_SOFT)
 	for type in ["LineEdit", "TextEdit"]:
-		palette.set_color("caret_color", type, Color("e3edf5"))
-	theme = palette
+		palette.set_color("caret_color", type, UI_TEXT)
+	palette.set_stylebox("background", "ProgressBar", ui_box(UI_RAISED, 4, Vector2.ZERO))
+	palette.set_stylebox("fill", "ProgressBar", ui_box(UI_ACCENT, 4, Vector2.ZERO))
+	palette.set_stylebox("slider", "HSlider", ui_box(UI_RAISED, 3, Vector2(0, 3)))
+	palette.set_stylebox("grabber_area", "HSlider", ui_box(UI_ACCENT_SOFT, 3, Vector2(0, 3)))
+	palette.set_stylebox("grabber_area_highlight", "HSlider", ui_box(UI_ACCENT, 3, Vector2(0, 3)))
+	palette.set_color("font_color", "Label", UI_BODY)
+	return palette
+
+
+func build_interface() -> void:
+	theme = build_theme()
 	var background := ColorRect.new()
-	background.color = Color("080f19")
+	background.color = UI_BACKGROUND
 	background.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
 	background.mouse_filter = Control.MOUSE_FILTER_IGNORE
 	add_child(background)
-	var margin := MarginContainer.new()
-	workspace = margin
-	margin.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
-	for side in ["left", "right", "top", "bottom"]:
-		margin.add_theme_constant_override("margin_" + side, 18)
-	add_child(margin)
 	var layout := VBoxContainer.new()
-	layout.add_theme_constant_override("separation", 14)
-	margin.add_child(layout)
-	var top := HFlowContainer.new()
-	top.add_theme_constant_override("h_separation", 10)
-	top.add_theme_constant_override("v_separation", 8)
-	layout.add_child(top)
-	var brand := VBoxContainer.new()
-	brand.add_child(make_label("PRAXIS CORPORIS", 22, Color("f1f6fa")))
-	brand.add_child(make_label("Anatomy exploration · private prototype", 13, Color("7d97ac")))
-	top.add_child(brand)
+	workspace = layout
+	layout.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
+	layout.add_theme_constant_override("separation", 0)
+	add_child(layout)
+	build_top_bar(layout)
+	var columns := HBoxContainer.new()
+	columns.add_theme_constant_override("separation", 0)
+	columns.size_flags_vertical = Control.SIZE_EXPAND_FILL
+	layout.add_child(columns)
+	build_explorer(columns)
+	build_stage(columns)
+	build_details(columns)
+	build_expanded_view()
+	for control in [labels_button, local_labels_button]:
+		control.toggled.connect(func(_enabled: bool): save_preferences())
+	label_density.value_changed.connect(func(_value: float): save_preferences())
+	sync_panel_controls()
+	refresh_details()
+
+
+## One quiet bar: name, the anatomy list toggle, search, reference, study and the app menu.
+func build_top_bar(layout: Container) -> void:
+	var bar := PanelContainer.new()
+	bar.theme_type_variation = "TopBar"
+	layout.add_child(bar)
+	var row := HBoxContainer.new()
+	row.add_theme_constant_override("separation", 6)
+	bar.add_child(row)
+	var brand := make_label("Praxis Corporis", 17, UI_TEXT)
+	brand.tooltip_text = "Anatomy exploration · private prototype"
+	brand.mouse_filter = Control.MOUSE_FILTER_PASS
+	brand.size_flags_vertical = Control.SIZE_SHRINK_CENTER
+	row.add_child(brand)
+	var badge := make_label("PROTOTYPE", 11, UI_ACCENT)
+	badge.size_flags_vertical = Control.SIZE_SHRINK_CENTER
+	row.add_child(badge)
+	row.add_child(toolbar_divider())
+	browse_button = make_button("Browse", func(): on_panel_action(0), row, "Show or hide the anatomy list: body systems, every catalogue record and search results.")
+	browse_button.theme_type_variation = "GhostButton"
+	browse_button.toggle_mode = true
+	UiAccessibility.describe(browse_button, "Browse anatomy")
+	search = UiAccessibility.ValueInput.new()
+	search.placeholder_text = "Search anatomy, conditions or source IDs"
+	search.max_length = 256
+	search.tooltip_text = "Find structures in this reference by name, source name, ontology ID or catalogue ID. Ctrl/Cmd+F opens search; Enter selects the first result. Escape clears search, then returns to anatomy."
+	search.clear_button_enabled = true
+	search.custom_minimum_size = Vector2(200, 38)
+	search.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+	search.size_flags_stretch_ratio = 3.0
+	search.text_changed.connect(func(text: String):
+		# Typing shows the results list; clearing leaves the list as it is.
+		if not text.is_empty() and not explorer_panel.visible:
+			set_panel_visible(0, true, false)
+		rebuild_tree())
+	search.text_submitted.connect(func(_text: String): activate_first_search_result())
+	search.gui_input.connect(on_search_input)
+	UiAccessibility.describe(search, "Find anatomy")
+	row.add_child(search)
+	var gap := Control.new()
+	gap.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+	gap.mouse_filter = Control.MOUSE_FILTER_IGNORE
+	row.add_child(gap)
 	body_choice = OptionButton.new()
+	body_choice.theme_type_variation = "GhostOption"
 	body_choice.fit_to_longest_item = false
 	body_choice.alignment = HORIZONTAL_ALIGNMENT_LEFT
 	body_choice.text_overrun_behavior = TextServer.OVERRUN_TRIM_ELLIPSIS
+	body_choice.tooltip_text = "Choose the reference body or source study."
 	for body in pack.bodies:
 		body_choice.add_item(str(body.get("short_label", str(body.id).capitalize() + " reference")))
 		body_choice.set_item_metadata(body_choice.item_count - 1, str(body.id))
 		body_choice.set_item_tooltip(body_choice.item_count - 1, str(body.label))
-	body_choice.custom_minimum_size.x = 250
+	body_choice.custom_minimum_size = Vector2(190, 38)
 	body_choice.item_selected.connect(func(index: int): switch_body(str(body_choice.get_item_metadata(index))))
-	top.add_child(body_choice)
-	reference_buttons.append(make_button("Saved views", show_saved_views, top, "Keep multiple named exploration setups on this computer."))
-	# Thin dividers group the bar by purpose: reference and views, guided study,
-	# reference information, then view and export.
-	top.add_child(toolbar_divider())
-	guide_button = make_button("Guided chest", start_guided_chest, top)
-	route_button = make_button("Heart ↔ lungs", start_circulation_route, top, "Follow a sourced circulation sequence, choose either lung branch and see coverage gaps.")
-	top.add_child(toolbar_divider())
-	reference_buttons.append(make_button("Coverage", show_coverage, top))
-	make_button("Sources", show_sources, top)
-	top.add_child(toolbar_divider())
+	row.add_child(body_choice)
+	study_button = make_button("Study", open_study_menu, row, "Guided tours, quick views of the chest and skin, and prepared cut-aways.")
+	study_button.theme_type_variation = "GhostButton"
+	UiAccessibility.describe(study_button, "Study tools")
+	build_study_menu()
 	panels_menu = MenuButton.new()
-	panels_menu.text = "View"
+	panels_menu.text = "Menu"
+	panels_menu.theme_type_variation = "GhostMenu"
 	panels_menu.flat = false
 	panels_menu.focus_mode = Control.FOCUS_ALL
 	panels_menu.custom_minimum_size.y = 38
-	panels_menu.tooltip_text = "Expand anatomy, choose its resolution, or show and hide side panels."
-	panels_menu.get_popup().add_check_item("Anatomy explorer", 0)
-	panels_menu.get_popup().add_check_item("Structure details", 1)
-	panels_menu.get_popup().add_check_item("Expand anatomy · F11", 3)
-	panels_menu.get_popup().add_separator()
-	panels_menu.get_popup().add_item("Keyboard controls…", 2)
-	panels_menu.get_popup().add_item("Preferences…", 4)
-	panels_menu.get_popup().add_item("Find anatomy… · Ctrl/Cmd+F", 5)
-	panels_menu.get_popup().add_separator("3D resolution")
-	panels_menu.get_popup().add_radio_check_item("Native · sharpest", 100)
-	panels_menu.get_popup().add_radio_check_item("75% · balanced", 101)
-	panels_menu.get_popup().add_radio_check_item("50% · lower graphics load", 102)
-	panels_menu.get_popup().set_item_checked(panels_menu.get_popup().get_item_index(100), true)
-	panels_menu.get_popup().set_item_checked(0, true)
-	panels_menu.get_popup().set_item_checked(1, true)
-	panels_menu.get_popup().id_pressed.connect(on_panel_action)
-	top.add_child(panels_menu)
-	reference_buttons.append(make_button("Screenshot", export_screenshot, top, "Save the current workspace as a PNG with source credits and prototype status."))
-	var columns := HBoxContainer.new()
-	columns.add_theme_constant_override("separation", 14)
-	columns.size_flags_vertical = Control.SIZE_EXPAND_FILL
-	layout.add_child(columns)
+	panels_menu.tooltip_text = "Panels, saved views, screenshots, coverage, sources, preferences and 3D resolution."
+	var popup := panels_menu.get_popup()
+	# The two panel switches stay first: menu checks are read by index.
+	popup.add_check_item("Anatomy list", 0)
+	popup.add_check_item("Structure panel", 1)
+	popup.add_check_item("Expand anatomy · F11", 3)
+	popup.add_separator()
+	popup.add_item("Find anatomy… · Ctrl/Cmd+F", 5)
+	popup.add_item("Saved views…", 6)
+	popup.add_item("Screenshot…", 7)
+	popup.add_separator()
+	popup.add_item("Coverage…", 8)
+	popup.add_item("Sources and licences…", 9)
+	popup.add_separator()
+	popup.add_item("Keyboard controls…", 2)
+	popup.add_item("Preferences…", 4)
+	popup.add_separator("3D resolution")
+	popup.add_radio_check_item("Native · sharpest", 100)
+	popup.add_radio_check_item("75% · balanced", 101)
+	popup.add_radio_check_item("50% · lower graphics load", 102)
+	popup.set_item_checked(popup.get_item_index(100), true)
+	popup.set_item_tooltip(popup.get_item_index(6), "Keep multiple named exploration setups on this computer.")
+	popup.set_item_tooltip(popup.get_item_index(7), "Save the current workspace as a PNG with source credits and prototype status.")
+	popup.id_pressed.connect(on_panel_action)
+	row.add_child(panels_menu)
+
+
+## Study tools open from the bar as one small panel of real buttons.
+func build_study_menu() -> void:
+	study_popup = PopupPanel.new()
+	study_popup.theme = theme
+	var list := VBoxContainer.new()
+	list.add_theme_constant_override("separation", 2)
+	list.custom_minimum_size.x = 270
+	study_popup.add_child(list)
+	list.add_child(section_label("Guided study"))
+	guide_button = make_button("Guided chest", study_action.bind(start_guided_chest), list, "A six-step tour of the heart and lungs. Finish restores your starting setup.")
+	route_button = make_button("Heart ↔ lungs", study_action.bind(start_circulation_route), list, "Follow a sourced circulation sequence, choose either lung branch and see coverage gaps.")
+	list.add_child(section_label("Quick views"))
+	chest_button = make_button("Show chest", study_action.bind(chest_view), list)
+	peel_button = make_button("Peel away skin", study_action.bind(peel_skin), list)
+	cuts_menu = MenuButton.new()
+	cuts_menu.text = "Prepared cut-aways…"
+	cuts_menu.flat = false
+	cuts_menu.focus_mode = Control.FOCUS_ALL
+	cuts_menu.custom_minimum_size.y = 36
+	cuts_menu.tooltip_text = "Open a structure with a ready-made cut: its selection, a body-direction camera view and the cut-away depth. Display only; cut faces stay open."
+	UiAccessibility.describe(cuts_menu, "Prepared cut-aways", "Open a structure with a ready-made cut-away view.")
+	for index in PreparedCuts.CUTS.size():
+		cuts_menu.get_popup().add_item(PreparedCuts.CUTS[index].title, index)
+	cuts_menu.about_to_popup.connect(refresh_cuts_menu)
+	cuts_menu.get_popup().id_pressed.connect(func(_id: int): study_popup.hide())
+	cuts_menu.get_popup().id_pressed.connect(open_prepared_cut)
+	list.add_child(cuts_menu)
+	for button in [guide_button, route_button, chest_button, peel_button, cuts_menu]:
+		button.theme_type_variation = "GhostMenu" if button is MenuButton else "GhostButton"
+		button.alignment = HORIZONTAL_ALIGNMENT_LEFT
+	add_child(study_popup)
+
+
+func open_study_menu() -> void:
+	var width := 290
+	var origin := study_button.get_screen_position() + Vector2(study_button.size.x - width, study_button.size.y + 6)
+	study_popup.popup(Rect2i(Vector2i(origin.round()), Vector2i(width, 0)))
+	if not guide_button.disabled:
+		guide_button.grab_focus()
+
+
+func study_action(callback: Callable) -> void:
+	study_popup.hide()
+	callback.call()
+
+
+## The anatomy list: body systems, every record in pages, and search results. Hidden until wanted.
+func build_explorer(columns: Container) -> void:
+	var panel := PanelContainer.new()
+	panel.theme_type_variation = "ExplorerPanel"
+	panel.custom_minimum_size.x = 280
+	panel.visible = false
+	explorer_panel = panel
+	columns.add_child(panel)
 	var left := VBoxContainer.new()
-	explorer_panel = left
-	left.custom_minimum_size.x = 255
-	left.add_theme_constant_override("separation", 10)
-	columns.add_child(left)
-	search = UiAccessibility.ValueInput.new()
-	search.placeholder_text = "Name or source ID…"
-	search.max_length = 256
-	search.tooltip_text = "Find structures in this reference by name, source name, ontology ID or catalogue ID. Ctrl/Cmd+F opens search; Enter selects the first result. Escape clears search, then returns to anatomy."
-	search.clear_button_enabled = true
-	search.custom_minimum_size.y = 40
-	search.text_changed.connect(func(_text: String): rebuild_tree())
-	search.text_submitted.connect(func(_text: String): activate_first_search_result())
-	search.gui_input.connect(on_search_input)
-	UiAccessibility.describe(search, "Find anatomy")
-	left.add_child(search)
+	left.add_theme_constant_override("separation", 8)
+	panel.add_child(left)
+	var header := HBoxContainer.new()
+	left.add_child(header)
+	var title := section_label("Anatomy")
+	title.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+	title.size_flags_vertical = Control.SIZE_SHRINK_CENTER
+	header.add_child(title)
 	list_view_button = CheckButton.new()
-	list_view_button.text = "List view"
-	list_view_button.tooltip_text = "Browse every catalogue record in pages of 100. Search still finds names and source IDs. Uncheck for the hierarchy."
+	list_view_button.text = "All records"
+	list_view_button.tooltip_text = "Browse every catalogue record in pages of 100. Search still finds names and source IDs. Switch off for the body systems."
 	UiAccessibility.describe(list_view_button, "List view")
-	list_view_button.toggled.connect(func(_enabled: bool):
+	list_view_button.toggled.connect(func(enabled: bool):
 		browse_page = 0
+		if enabled and not explorer_panel.visible:
+			set_panel_visible(0, true, false)
 		rebuild_tree())
-	left.add_child(list_view_button)
-	search_summary = make_label("", 12, Color("83cfc9"))
+	header.add_child(list_view_button)
+	search_summary = make_label("", 12, UI_ACCENT)
 	search_summary.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
 	search_summary.visible = false
 	left.add_child(search_summary)
@@ -1196,7 +1377,7 @@ func build_interface() -> void:
 	search_results.gui_input.connect(on_search_input)
 	search_results.visible = false
 	search_results.size_flags_vertical = Control.SIZE_EXPAND_FILL
-	search_results.custom_minimum_size = Vector2(255, 160)
+	search_results.custom_minimum_size = Vector2(240, 160)
 	# Each row is a label line and a source line; ItemList only honours
 	# max_text_lines in ICON_MODE_TOP (in ICON_MODE_LEFT the lines run together).
 	search_results.icon_mode = ItemList.ICON_MODE_TOP
@@ -1225,36 +1406,26 @@ func build_interface() -> void:
 	UiAccessibility.describe(tree, "Anatomy hierarchy", "Use arrow keys to browse supplied source groups. Search finds names and source IDs.")
 	tree.hide_root = true
 	tree.size_flags_vertical = Control.SIZE_EXPAND_FILL
-	tree.custom_minimum_size.x = 255
+	tree.custom_minimum_size.x = 240
 	tree.item_selected.connect(on_tree_selected)
 	tree.item_collapsed.connect(on_tree_item_collapsed)
 	tree.focus_entered.connect(queue_selection_scroll)
 	left.add_child(tree)
-	peel_button = make_button("Peel away skin", peel_skin, left)
-	chest_button = make_button("Show chest", chest_view, left)
-	cuts_menu = MenuButton.new()
-	cuts_menu.text = "Prepared cut-aways"
-	cuts_menu.flat = false
-	cuts_menu.focus_mode = Control.FOCUS_ALL
-	cuts_menu.custom_minimum_size.y = 38
-	cuts_menu.tooltip_text = "Open a structure with a ready-made cut: its selection, a body-direction camera view and the cut-away depth. Display only; cut faces stay open."
-	UiAccessibility.describe(cuts_menu, "Prepared cut-aways", "Open a structure with a ready-made cut-away view.")
-	for index in PreparedCuts.CUTS.size():
-		cuts_menu.get_popup().add_item(PreparedCuts.CUTS[index].title, index)
-	cuts_menu.about_to_popup.connect(refresh_cuts_menu)
-	cuts_menu.get_popup().id_pressed.connect(open_prepared_cut)
-	left.add_child(cuts_menu)
-	coverage_hint = make_label("PARTIAL ATLAS\nSkeleton, muscles and nerves\ncover selected regions.", 13, Color("879db0"))
+	coverage_hint = make_label("PARTIAL ATLAS\nSkeleton, muscles and nerves\ncover selected regions.", 12, UI_FAINT)
 	left.add_child(coverage_hint)
+
+
+## The 3D view fills the middle. Guides and notices appear above it only while active;
+## navigation and editing float on it; a one-line status bar sits below.
+func build_stage(columns: Container) -> void:
 	var center := VBoxContainer.new()
 	center.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 	center.custom_minimum_size.x = 380
-	center.add_theme_constant_override("separation", 8)
+	center.add_theme_constant_override("separation", 0)
 	columns.add_child(center)
-	var navigation := HBoxContainer.new()
-	center.add_child(navigation)
 	guide_home = center
 	guided_chest = GuidedChest.new()
+	guided_chest.theme_type_variation = "Banner"
 	center.add_child(guided_chest)
 	guide_home_index = guided_chest.get_index()
 	guided_chest.step_requested.connect(apply_chest_step)
@@ -1263,37 +1434,42 @@ func build_interface() -> void:
 	guided_chest.route_previous_requested.connect(previous_route_step)
 	guided_chest.source_requested.connect(open_study_source)
 	guided_chest.minimum_size_changed.connect(fit_expanded_study)
-	back_button = make_button("Back", func(): navigate_history(true), navigation, "Return to the previous selection and camera view. Alt + Left.")
-	forward_button = make_button("Forward", func(): navigate_history(false), navigation, "Return to the next selection and camera view. Alt + Right.")
-	context = make_label("Loading reference anatomy…", 14, Color("b5c7d8"))
-	context.size_flags_horizontal = Control.SIZE_EXPAND_FILL
-	context.text_overrun_behavior = TextServer.OVERRUN_TRIM_ELLIPSIS
-	navigation.add_child(context)
-	inspection_banner = HBoxContainer.new()
-	center.add_child(inspection_banner)
 	loading_row = HBoxContainer.new()
-	loading_stage = make_label("", 13, Color("83cfc9"))
+	loading_row.add_theme_constant_override("separation", 12)
+	loading_stage = make_label("", 13, UI_ACCENT)
 	loading_stage.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 	loading_stage.text_overrun_behavior = TextServer.OVERRUN_TRIM_ELLIPSIS
 	loading_row.add_child(loading_stage)
 	loading_bar = ProgressBar.new()
-	loading_bar.custom_minimum_size = Vector2(130, 14)
+	loading_bar.custom_minimum_size = Vector2(160, 6)
+	loading_bar.size_flags_vertical = Control.SIZE_SHRINK_CENTER
 	loading_bar.show_percentage = false
 	loading_row.add_child(loading_bar)
 	cancel_load_button = make_button("Cancel opening", cancel_reference_load, loading_row, "Keep the current view. Finishing the current loading step may take a moment.")
+	cancel_load_button.theme_type_variation = "GhostButton"
 	cancel_load_button.visible = false
 	loading_row.visible = false
-	center.add_child(loading_row)
-	return_button = make_button("Return to context", return_to_context, inspection_banner, "Restore the selection and camera from before Inspect alone; preserve current inspection changes.")
-	inspection_note = make_label("", 13, Color("83cfc9"))
+	center.add_child(banner(loading_row))
+	inspection_banner = HBoxContainer.new()
+	inspection_banner.add_theme_constant_override("separation", 12)
+	inspection_note = make_label("", 14, UI_TEXT)
 	inspection_note.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+	inspection_note.size_flags_vertical = Control.SIZE_SHRINK_CENTER
 	inspection_note.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
 	inspection_banner.add_child(inspection_note)
+	return_button = make_button("Return to context", return_to_context, inspection_banner, "Restore the selection and camera from before Inspect alone; preserve current inspection changes.")
+	return_button.theme_type_variation = "PrimaryButton"
 	inspection_banner.visible = false
+	center.add_child(banner(inspection_banner))
 	var frame := PanelContainer.new()
+	frame.theme_type_variation = "Stage"
 	frame.size_flags_vertical = Control.SIZE_EXPAND_FILL
 	center.add_child(frame)
 	scene_frame = frame
+	scene_stage = Control.new()
+	scene_stage.mouse_filter = Control.MOUSE_FILTER_IGNORE
+	scene_stage.clip_contents = true
+	frame.add_child(scene_stage)
 	var container := SceneSurface.new()
 	scene_container = container
 	container.focus_mode = Control.FOCUS_ALL
@@ -1301,20 +1477,19 @@ func build_interface() -> void:
 	UiAccessibility.describe(container, "3D anatomy view")
 	container.gui_input.connect(on_scene_input)
 	container.focus_entered.connect(func():
-		frame.add_theme_stylebox_override("panel", panel_style(Color("0e1926"), Color("83d9d2")))
+		frame.theme_type_variation = "StageFocused"
 		if expanded_feedback:
-			expanded_feedback.add_theme_stylebox_override("panel", panel_style(Color("0e1926"), Color("83d9d2")))
+			expanded_feedback.add_theme_stylebox_override("panel", ui_box(UI_SURFACE, 12, Vector2(16, 10), UI_ACCENT, [1, 1, 1, 1]))
 		refresh_input_hint())
 	container.focus_exited.connect(func():
 		if orbit:
 			orbit.cancel_drag()
-		frame.remove_theme_stylebox_override("panel")
+		frame.theme_type_variation = "Stage"
 		if expanded_feedback:
 			expanded_feedback.remove_theme_stylebox_override("panel")
 		refresh_input_hint())
-	container.size_flags_horizontal = Control.SIZE_EXPAND_FILL
-	container.size_flags_vertical = Control.SIZE_EXPAND_FILL
-	frame.add_child(container)
+	scene_stage.add_child(container)
+	container.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
 	# Drawn behind the surface and moved with it into the expanded view.
 	container.add_child(scene_backdrop())
 	viewport = SubViewport.new()
@@ -1369,63 +1544,131 @@ func build_interface() -> void:
 	container.add_child(orientation)
 	anatomy_labels.exclusion_controls.append(orientation)
 	anatomy_labels.exclusion_controls.append(guided_chest)
-	navigation_hint = make_label("Drag to orbit · Shift/right-drag to pan · Scroll/pinch to zoom", 13, Color("7891a7"))
+	# Navigation floats top-left; inspection edits bottom-left, clear of the camera views.
+	var navigation := floating_bar(Control.PRESET_TOP_LEFT)
+	reference_buttons.append(make_button("Whole body", whole_body, navigation, "Show the whole body. Home in the 3D view."))
+	navigation.add_child(toolbar_divider())
+	back_button = make_button("Back", func(): navigate_history(true), navigation, "Return to the previous selection and camera view. Alt + Left.")
+	forward_button = make_button("Forward", func(): navigate_history(false), navigation, "Return to the next selection and camera view. Alt + Right.")
+	var editing := floating_bar(Control.PRESET_BOTTOM_LEFT)
+	move_button = make_button("Move", toggle_move, editing, "Move the selected part: drag, or focus the 3D view and press I/J/K/L for up/left/down/right, U/O toward/away. Each press moves 5 mm; Shift moves 1 mm. Arrows still control the camera. M toggles Move.")
+	move_button.toggle_mode = true
+	UiAccessibility.describe(move_button, "Move selected")
+	undo_button = make_button("Undo", undo_inspection, editing, "Undo the last inspection change. Ctrl/Cmd + Z.")
+	redo_button = make_button("Redo", redo_inspection, editing, "Redo an undone inspection change. Ctrl/Cmd + Shift + Z.")
+	editing.add_child(toolbar_divider())
+	reference_buttons.append(make_button("Restore all", restore_all, editing, "Return every part to its original position and visibility."))
+	for bar in [navigation, editing]:
+		for button in bar.get_children():
+			if button is Button:
+				button.theme_type_variation = "GhostButton"
+				button.custom_minimum_size.y = 32
+		var holder: Control = bar.get_parent()
+		holder.set_anchors_and_offsets_preset(Control.PRESET_TOP_LEFT if bar == navigation else Control.PRESET_BOTTOM_LEFT, Control.PRESET_MODE_MINSIZE, 12)
+		anatomy_labels.exclusion_controls.append(holder)
+	var strip := PanelContainer.new()
+	strip.theme_type_variation = "StatusBar"
+	center.add_child(strip)
+	var line := HBoxContainer.new()
+	line.add_theme_constant_override("separation", 18)
+	strip.add_child(line)
+	context = make_label("Loading reference anatomy…", 13, UI_MUTED)
+	navigation_hint = make_label("Drag to orbit · Shift/right-drag to pan · Scroll/pinch to zoom", 12, UI_FAINT)
 	navigation_hint.tooltip_text = container.tooltip_text
-	center.add_child(navigation_hint)
-	var right_panel := PanelContainer.new()
-	details_panel = right_panel
-	right_panel.custom_minimum_size.x = 285
-	columns.add_child(right_panel)
+	navigation_hint.mouse_filter = Control.MOUSE_FILTER_PASS
+	status = make_label("Preparing the local anatomy sample…", 13, UI_BODY)
+	status.horizontal_alignment = HORIZONTAL_ALIGNMENT_RIGHT
+	for item in [context, navigation_hint, status]:
+		item.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+		item.text_overrun_behavior = TextServer.OVERRUN_TRIM_ELLIPSIS
+		line.add_child(item)
+	navigation_hint.size_flags_stretch_ratio = 1.4
+	status.size_flags_stretch_ratio = 1.4
+
+
+## A banner shows exactly while its row is shown.
+func banner(row: Control) -> PanelContainer:
+	var holder := PanelContainer.new()
+	holder.theme_type_variation = "Banner"
+	holder.add_child(row)
+	holder.visible = row.visible
+	row.visibility_changed.connect(func(): holder.visible = row.visible)
+	return holder
+
+
+## A rounded bar of controls that floats over the 3D view; returns its row.
+func floating_bar(corner: int) -> HBoxContainer:
+	var holder := PanelContainer.new()
+	holder.theme_type_variation = "FloatingBar"
+	holder.grow_vertical = Control.GROW_DIRECTION_BEGIN if corner == Control.PRESET_BOTTOM_LEFT else Control.GROW_DIRECTION_END
+	scene_stage.add_child(holder)
+	var row := HBoxContainer.new()
+	row.add_theme_constant_override("separation", 2)
+	holder.add_child(row)
+	return row
+
+
+## What is selected, what it is, and what you can do with it. Rarely needed tools fold away.
+func build_details(columns: Container) -> void:
+	var panel := PanelContainer.new()
+	panel.theme_type_variation = "DetailsPanel"
+	panel.custom_minimum_size.x = 340
+	details_panel = panel
+	columns.add_child(panel)
 	var right_scroll := ScrollContainer.new()
 	right_scroll.horizontal_scroll_mode = ScrollContainer.SCROLL_MODE_DISABLED
 	right_scroll.follow_focus = true
-	right_panel.add_child(right_scroll)
+	panel.add_child(right_scroll)
+	var padding := MarginContainer.new()
+	padding.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+	for side in ["left", "right", "top", "bottom"]:
+		padding.add_theme_constant_override("margin_" + side, 20 if side != "right" else 14)
+	right_scroll.add_child(padding)
 	var right := VBoxContainer.new()
 	right.size_flags_horizontal = Control.SIZE_EXPAND_FILL
-	right.add_theme_constant_override("separation", 12)
-	right_scroll.add_child(right)
-	heading = make_label("Explore the body", 23, Color("f2f6fa"))
+	right.add_theme_constant_override("separation", 14)
+	padding.add_child(right)
+	heading = make_label("Explore the body", 23, UI_TEXT)
 	# Break between words; WORD_SMART still breaks a long source name that fits no line.
 	heading.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
 	right.add_child(heading)
-	study_summary = make_label("", 15)
+	study_summary = make_label("", 15, UI_BODY)
 	study_summary.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
+	study_summary.add_theme_constant_override("line_spacing", 3)
 	right.add_child(study_summary)
-	study_reader_button = make_button("Read study card…", show_study_card, right, "Open selectable draft study text and its source addresses in a larger window.")
+	study_reader_button = make_button("Read study card", show_study_card, right, "Open selectable draft study text and its source addresses in a larger window.")
+	study_reader_button.theme_type_variation = "PrimaryButton"
 	study_reader_button.visible = false
-	study_links = VBoxContainer.new()
-	right.add_child(study_links)
-	condition_links = VBoxContainer.new()
-	right.add_child(condition_links)
-	var source_toggle := CheckButton.new()
-	source_toggle.text = "Source and mesh details"
-	source_toggle.toggled.connect(func(enabled: bool): detail.visible = enabled)
-	right.add_child(source_toggle)
-	detail = make_label("Select anatomy in the viewer or list.", 14)
-	detail.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
-	detail.size_flags_vertical = Control.SIZE_EXPAND_FILL
-	right.add_child(detail)
-	detail.visible = false
-	var action_row := HBoxContainer.new()
-	right.add_child(action_row)
-	action_buttons.append(make_button("Focus", focus_selection, action_row))
-	visibility_buttons.append(make_button("Show", func(): change_visibility("visible"), action_row))
+	var actions := VBoxContainer.new()
+	selection_actions = actions
+	actions.add_theme_constant_override("separation", 6)
+	right.add_child(actions)
+	var view_row := HBoxContainer.new()
+	actions.add_child(view_row)
+	action_buttons.append(make_button("Focus", focus_selection, view_row, "Frame the selection. F in the 3D view."))
+	inspect_button = make_button("Inspect alone", inspect_alone, view_row, "Temporarily reveal only the selected supplied geometry at its current position.")
 	var visibility_row := HBoxContainer.new()
-	right.add_child(visibility_row)
+	actions.add_child(visibility_row)
 	visibility_buttons.append(make_button("Hide", func(): change_visibility("hidden"), visibility_row))
 	visibility_buttons.append(make_button("Fade", func(): change_visibility("faded"), visibility_row, "Faded anatomy is click-through."))
-	# Paired actions share the panel width evenly, aligned with the full-width actions below.
-	for row in [action_row, visibility_row]:
-		row.add_theme_constant_override("separation", 8)
+	visibility_buttons.append(make_button("Show", func(): change_visibility("visible"), visibility_row))
+	# Paired actions share the panel width evenly.
+	for row in [view_row, visibility_row]:
+		row.add_theme_constant_override("separation", 6)
 		for button in row.get_children():
 			button.size_flags_horizontal = Control.SIZE_EXPAND_FILL
-	inspect_button = make_button("Inspect alone", inspect_alone, right, "Temporarily reveal only the selected supplied geometry at its current position.")
-	action_buttons.append(make_button("Restore selected", restore_selected, right))
-	action_buttons.append(make_button("Copy source record", copy_source_record, right, "Copy this structure’s source identity and reference fingerprint. Study notes are excluded."))
+	study_links_heading = section_label("Related")
+	right.add_child(study_links_heading)
+	study_links = VBoxContainer.new()
+	study_links.add_theme_constant_override("separation", 4)
+	right.add_child(study_links)
+	condition_links = VBoxContainer.new()
+	condition_links.add_theme_constant_override("separation", 4)
+	right.add_child(condition_links)
 	parts_section = VBoxContainer.new()
-	parts_section.add_theme_constant_override("separation", 8)
+	parts_section.add_theme_constant_override("separation", 6)
 	right.add_child(parts_section)
-	parts_heading = make_label("SUPPLIED PARTS", 13, Color("83cfc9"))
+	parts_heading = make_label("SUPPLIED PARTS", 12, UI_FAINT)
 	parts_heading.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
 	parts_section.add_child(parts_heading)
 	parts_tree = Tree.new()
@@ -1435,24 +1678,34 @@ func build_interface() -> void:
 	parts_tree.item_selected.connect(on_part_selected)
 	parts_tree.focus_entered.connect(queue_selection_scroll)
 	parts_section.add_child(parts_tree)
-	var parts_hint := make_label("Select a part, then Inspect alone to see covered geometry.", 12, Color("879db0"))
+	var parts_hint := make_label("Select a part, then Inspect alone to see covered geometry.", 12, UI_FAINT)
 	parts_hint.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
 	parts_section.add_child(parts_hint)
-	original_positions_button = CheckButton.new()
-	original_positions_button.text = "Show original positions"
-	original_positions_button.button_pressed = true
-	original_positions_button.tooltip_text = "A faint blue copy marks the original position of moved anatomy. It cannot be selected."
-	original_positions_button.toggled.connect(func(enabled: bool):
-		model.show_original_positions = enabled
-		model.refresh_appearance())
-	right.add_child(original_positions_button)
+	more_toggle = make_button("Show more options", func(): set_more_options(not more_options.visible), right,
+		"Restore and copy the selection, label and cut-away settings, and source details.")
+	more_toggle.theme_type_variation = "GhostButton"
+	more_toggle.alignment = HORIZONTAL_ALIGNMENT_LEFT
+	more_options = VBoxContainer.new()
+	more_options.add_theme_constant_override("separation", 8)
+	more_options.visible = false
+	right.add_child(more_options)
+	action_buttons.append(make_button("Restore selected", restore_selected, more_options, "Return the selected part to its original position and visibility."))
+	action_buttons.append(make_button("Copy source record", copy_source_record, more_options, "Copy this structure’s source identity and reference fingerprint. Study notes are excluded."))
+	more_options.add_child(section_label("Labels"))
+	labels_button = CheckButton.new()
+	labels_button.text = "Selection label"
+	labels_button.button_pressed = true
+	labels_button.toggled.connect(func(enabled: bool): anatomy_labels.selection_enabled = enabled)
+	more_options.add_child(labels_button)
 	local_labels_button = CheckButton.new()
 	local_labels_button.text = "Local part labels"
 	local_labels_button.tooltip_text = "Label supplied opaque parts with visible surfaces. Covered parts remain in the anatomy tree."
 	local_labels_button.toggled.connect(func(enabled: bool): anatomy_labels.local_enabled = enabled)
-	right.add_child(local_labels_button)
+	more_options.add_child(local_labels_button)
 	var density_row := HBoxContainer.new()
-	density_row.add_child(make_label("Maximum labels", 13))
+	var density_label := make_label("Maximum labels", 14, UI_BODY)
+	density_label.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+	density_row.add_child(density_label)
 	label_density = SpinBox.new()
 	UiAccessibility.describe(label_density, "Local label density", "Maximum nearby labels, from 1 to 12. The selection label is independent.")
 	label_density.min_value = 1
@@ -1460,13 +1713,22 @@ func build_interface() -> void:
 	label_density.value = 8
 	label_density.value_changed.connect(func(value: float): anatomy_labels.density = int(value))
 	density_row.add_child(label_density)
-	right.add_child(density_row)
+	more_options.add_child(density_row)
+	original_positions_button = CheckButton.new()
+	original_positions_button.text = "Show original positions"
+	original_positions_button.button_pressed = true
+	original_positions_button.tooltip_text = "A faint blue copy marks the original position of moved anatomy. It cannot be selected."
+	original_positions_button.toggled.connect(func(enabled: bool):
+		model.show_original_positions = enabled
+		model.refresh_appearance())
+	more_options.add_child(original_positions_button)
+	more_options.add_child(section_label("Cut-away"))
 	cut_button = CheckButton.new()
 	cut_button.text = "Cut-away view"
 	cut_button.tooltip_text = "Slice away the anatomy in front of a plane that faces you, at a set depth from the focus point. Display only: no caps or interior surfaces are added, and saved views do not keep it."
 	UiAccessibility.describe(cut_button, "Cut-away view", "Hide anatomy nearer than a plane facing the camera. Display only.")
 	cut_button.toggled.connect(func(_enabled: bool): apply_cut())
-	right.add_child(cut_button)
+	more_options.add_child(cut_button)
 	cut_slider = HSlider.new()
 	UiAccessibility.describe(cut_slider, "Cut-away depth", "Distance of the cut in front of the focus point, from 15 cm beyond it to 15 cm in front.")
 	cut_slider.min_value = -15.0
@@ -1475,37 +1737,40 @@ func build_interface() -> void:
 	cut_slider.value = 0.0
 	cut_slider.editable = false
 	cut_slider.value_changed.connect(func(_value: float): apply_cut())
-	right.add_child(cut_slider)
-	cut_note = make_label("", 12, Color("879db0"))
+	more_options.add_child(cut_slider)
+	cut_note = make_label("", 12, UI_FAINT)
 	cut_note.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
 	cut_note.visible = false
-	right.add_child(cut_note)
-	right.add_child(make_label("CONTENT IN DEVELOPMENT", 12, Color("8a9fb2")))
-	var pending := make_label("Study cards, condition summaries and routes are private drafts; human source and medical review are pending. Pathological geometry and validated cutaways remain in development.", 14, Color("8a9fb2"))
+	more_options.add_child(cut_note)
+	more_options.add_child(section_label("Source"))
+	var source_toggle := CheckButton.new()
+	source_toggle.text = "Source and mesh details"
+	source_toggle.toggled.connect(func(enabled: bool): detail.visible = enabled)
+	more_options.add_child(source_toggle)
+	detail = make_label("Select anatomy in the viewer or list.", 13, UI_MUTED)
+	detail.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
+	more_options.add_child(detail)
+	detail.visible = false
+	var rule := ColorRect.new()
+	rule.color = UI_LINE
+	rule.custom_minimum_size.y = 1
+	right.add_child(rule)
+	right.add_child(section_label("Content in development"))
+	var pending := make_label("Study cards, condition summaries and routes are private drafts; human source and medical review are pending. Pathological geometry and validated cutaways remain in development.", 12, UI_FAINT)
 	pending.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
 	right.add_child(pending)
-	source_credit = make_label("Models: HuBMAP / Human Reference Atlas\n3D Reference Object Library v1.1\nCC BY 4.0 · draft catalogue", 12, Color("758ca2"))
+	source_credit = make_label("Models: HuBMAP / Human Reference Atlas\n3D Reference Object Library v1.1\nCC BY 4.0 · draft catalogue", 12, UI_FAINT)
 	source_credit.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
 	right.add_child(source_credit)
-	var toolbar := HBoxContainer.new()
-	toolbar.add_theme_constant_override("separation", 12)
-	layout.add_child(toolbar)
-	reference_buttons.append(make_button("Whole body", whole_body, toolbar))
-	move_button = make_button("Move selected", toggle_move, toolbar, "Move: drag, or focus the 3D view and press I/J/K/L for up/left/down/right, U/O toward/away. Each press moves 5 mm; Shift moves 1 mm. Arrows still control the camera. M toggles Move.")
-	move_button.toggle_mode = true
-	labels_button = CheckButton.new()
-	labels_button.text = "Selection label"
-	labels_button.button_pressed = true
-	labels_button.toggled.connect(func(enabled: bool): anatomy_labels.selection_enabled = enabled)
-	toolbar.add_child(labels_button)
-	undo_button = make_button("Undo", undo_inspection, toolbar)
-	redo_button = make_button("Redo", redo_inspection, toolbar)
-	reference_buttons.append(make_button("Restore all", restore_all, toolbar))
-	status = make_label("Preparing the local anatomy sample…", 13, Color("7891a7"))
-	status.size_flags_horizontal = Control.SIZE_EXPAND_FILL
-	status.horizontal_alignment = HORIZONTAL_ALIGNMENT_RIGHT
-	status.text_overrun_behavior = TextServer.OVERRUN_TRIM_ELLIPSIS
-	toolbar.add_child(status)
+
+
+func set_more_options(shown: bool) -> void:
+	more_options.visible = shown
+	more_toggle.text = "Hide more options" if shown else "Show more options"
+
+
+## Full-window anatomy keeps one menu of every action and a short feedback line.
+func build_expanded_view() -> void:
 	expanded_scene = Control.new()
 	expanded_scene.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
 	expanded_scene.mouse_filter = Control.MOUSE_FILTER_IGNORE
@@ -1515,10 +1780,10 @@ func build_interface() -> void:
 	expanded_toolbar.offset_left = 18
 	expanded_toolbar.offset_top = 12
 	expanded_toolbar.offset_right = -18
-	expanded_toolbar.add_theme_constant_override("separation", 12)
+	expanded_toolbar.add_theme_constant_override("separation", 8)
 	expanded_toolbar.mouse_filter = Control.MOUSE_FILTER_IGNORE
 	expanded_scene.add_child(expanded_toolbar)
-	expanded_caption = make_label("Anatomy exploration · private prototype", 14, Color("b5c7d8"))
+	expanded_caption = make_label("Anatomy exploration · private prototype", 14, UI_BODY)
 	expanded_caption.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 	expanded_caption.text_overrun_behavior = TextServer.OVERRUN_TRIM_ELLIPSIS
 	expanded_caption.mouse_filter = Control.MOUSE_FILTER_IGNORE
@@ -1569,8 +1834,8 @@ func build_interface() -> void:
 	var feedback_lines := VBoxContainer.new()
 	feedback_lines.mouse_filter = Control.MOUSE_FILTER_IGNORE
 	expanded_feedback.add_child(feedback_lines)
-	expanded_selection = make_label("", 14, Color("83cfc9"))
-	expanded_status = make_label("", 13, Color("b5c7d8"))
+	expanded_selection = make_label("", 14, UI_ACCENT)
+	expanded_status = make_label("", 13, UI_BODY)
 	for line in [expanded_selection, expanded_status]:
 		line.text_overrun_behavior = TextServer.OVERRUN_TRIM_ELLIPSIS
 		line.mouse_filter = Control.MOUSE_FILTER_IGNORE
@@ -1578,10 +1843,6 @@ func build_interface() -> void:
 	expanded_scene.visible = false
 	anatomy_labels.exclusion_controls.append(expanded_toolbar)
 	anatomy_labels.exclusion_controls.append(expanded_feedback)
-	for control in [labels_button, local_labels_button]:
-		control.toggled.connect(func(_enabled: bool): save_preferences())
-	label_density.value_changed.connect(func(_value: float): save_preferences())
-	refresh_details()
 
 
 func switch_body(id: String) -> void:
@@ -1812,6 +2073,9 @@ func activate_first_search_result() -> void:
 		return
 	search_results.select(0)
 	on_search_selected(0)
+	# Results stay reachable from the keyboard after Enter.
+	if not explorer_panel.visible:
+		set_panel_visible(0, true, false)
 	search_results.grab_focus()
 
 
@@ -2210,11 +2474,15 @@ func on_viewport_clicked(position: Vector2) -> void:
 func on_panel_action(id: int) -> void:
 	if id in [0, 1]:
 		var panel: Control = explorer_panel if id == 0 else details_panel
-		panel.visible = not panel.visible
-		panels_menu.get_popup().set_item_checked(id, panel.visible)
-		# Keep a keyboard route back to the workspace when hiding a focused control.
-		scene_container.grab_focus()
-		save_preferences()
+		set_panel_visible(id, not panel.visible)
+	elif id == 6:
+		show_saved_views()
+	elif id == 7:
+		export_screenshot()
+	elif id == 8:
+		show_coverage()
+	elif id == 9:
+		show_sources()
 	elif id == 3:
 		set_scene_expanded(not scene_expanded)
 	elif id in [100, 101, 102]:
@@ -2225,6 +2493,24 @@ func on_panel_action(id: int) -> void:
 		show_preferences()
 	elif id == 5:
 		focus_anatomy_search()
+
+
+## Show or hide the anatomy list (0) or the structure panel (1).
+func set_panel_visible(id: int, shown: bool, return_focus: bool = true) -> void:
+	var panel: Control = explorer_panel if id == 0 else details_panel
+	panel.visible = shown
+	sync_panel_controls()
+	# Keep a keyboard route back to the workspace when hiding a focused control.
+	if return_focus:
+		scene_container.grab_focus()
+	save_preferences()
+
+
+func sync_panel_controls() -> void:
+	var popup := panels_menu.get_popup()
+	popup.set_item_checked(popup.get_item_index(0), explorer_panel.visible)
+	popup.set_item_checked(popup.get_item_index(1), details_panel.visible)
+	browse_button.set_pressed_no_signal(explorer_panel.visible)
 
 
 func focus_anatomy_search() -> void:
@@ -2473,8 +2759,7 @@ func apply_preferences(settings: Dictionary) -> void:
 	scale_text(self)
 	explorer_panel.visible = settings.explorer
 	details_panel.visible = settings.details
-	panels_menu.get_popup().set_item_checked(0, explorer_panel.visible)
-	panels_menu.get_popup().set_item_checked(1, details_panel.visible)
+	sync_panel_controls()
 	labels_button.button_pressed = settings.selection_labels
 	local_labels_button.button_pressed = settings.local_labels
 	label_density.value = settings.label_density
@@ -2491,7 +2776,7 @@ func show_preferences() -> Window:
 	dialog.title = "Viewing preferences"
 	var content := VBoxContainer.new()
 	content.add_theme_constant_override("separation", 14)
-	var note := make_label("Remembered on this computer. Saved anatomy views keep their own label settings.", 14, Color("9fb3c6"))
+	var note := make_label("Remembered on this computer. Saved anatomy views keep their own label settings.", 14, UI_MUTED)
 	note.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
 	note.custom_minimum_size.x = 460
 	content.add_child(note)
@@ -2556,8 +2841,10 @@ func set_scene_expanded(enabled: bool) -> void:
 		guided_chest.offset_right = -18
 		guided_chest.offset_top = 64
 	else:
-		scene_container.reparent(scene_frame, false)
+		scene_container.reparent(scene_stage, false)
 		scene_container.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
+		# Beneath the floating navigation and editing bars.
+		scene_stage.move_child(scene_container, 0)
 		workspace.visible = true
 		expanded_scene.visible = false
 		guided_chest.reparent(guide_home, false)
@@ -2683,7 +2970,9 @@ func refresh_details() -> void:
 	if browse_previous:
 		browse_previous.disabled = loading or browse_page == 0
 		browse_next.disabled = loading or (browse_page + 1) * AnatomySearch.RESULT_LIMIT >= search_index.records.size()
-	panels_menu.get_popup().set_item_disabled(panels_menu.get_popup().get_item_index(5), loading or model.body.is_empty())
+	# Find, saved views, screenshot and coverage need an open reference.
+	for menu_id in [5, 6, 7, 8]:
+		panels_menu.get_popup().set_item_disabled(panels_menu.get_popup().get_item_index(menu_id), loading or model.body.is_empty())
 	var selected: bool = model.structures.has(model.selected_id)
 	if guide_button:
 		guide_button.disabled = loading or not chest_supported()
@@ -2719,6 +3008,8 @@ func refresh_details() -> void:
 		redo_button.disabled = model.redo_stack.is_empty() or loading
 	for button in action_buttons:
 		button.disabled = not selected or loading
+	# Selection actions appear once there is something to act on.
+	selection_actions.visible = selected
 	refresh_part_actions()
 	if not selected:
 		heading.text = "Explore the body"
@@ -2772,6 +3063,7 @@ func refresh_study_content() -> void:
 		if target.is_empty():
 			continue
 		var link := LinkButton.new()
+		link.underline = LinkButton.UNDERLINE_MODE_ON_HOVER
 		link.focus_mode = Control.FOCUS_ALL
 		link.text = str(model.structures[target].label)
 		link.text_overrun_behavior = TextServer.OVERRUN_TRIM_ELLIPSIS
@@ -2781,6 +3073,7 @@ func refresh_study_content() -> void:
 		study_links.add_child(link)
 	for unmodelled_id in study_content.unmodelled_near(model.selected_id, model.structures):
 		var link := LinkButton.new()
+		link.underline = LinkButton.UNDERLINE_MODE_ON_HOVER
 		link.focus_mode = Control.FOCUS_ALL
 		link.text = study_content.unmodelled_title(unmodelled_id) + " · no 3D model"
 		link.text_overrun_behavior = TextServer.OVERRUN_TRIM_ELLIPSIS
@@ -2791,6 +3084,7 @@ func refresh_study_content() -> void:
 	for source_id in card.get("source_ids", []):
 		var source: Dictionary = study_content.data.sources[source_id]
 		var link := LinkButton.new()
+		link.underline = LinkButton.UNDERLINE_MODE_ON_HOVER
 		link.focus_mode = Control.FOCUS_ALL
 		link.text = str(source.title)
 		# Long titles end in an ellipsis so the panel keeps its width; the tooltip has it all.
@@ -2809,10 +3103,12 @@ func refresh_study_content() -> void:
 			if id not in available_conditions:
 				available_conditions.append(id)
 	condition_links.visible = not available_conditions.is_empty()
+	study_links_heading.visible = study_links.get_child_count() > 0
 	if condition_links.visible:
-		condition_links.add_child(make_label("RELATED CONDITIONS · DRAFT", 12, Color("83cfc9")))
+		condition_links.add_child(section_label("Related conditions · draft"))
 	for id in available_conditions:
 		var link := LinkButton.new()
+		link.underline = LinkButton.UNDERLINE_MODE_ON_HOVER
 		link.focus_mode = Control.FOCUS_ALL
 		link.text = str(study_content.condition(id).title)
 		link.text_overrun_behavior = TextServer.OVERRUN_TRIM_ELLIPSIS

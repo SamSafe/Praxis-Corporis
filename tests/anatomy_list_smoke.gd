@@ -30,7 +30,8 @@ func run() -> void:
 		viewer.list_view_button.button_pressed = true
 		for frame in 4:
 			await process_frame
-		var bounds := Rect2(Vector2.ZERO, Vector2(root.size))
+		# Canvas-items stretch lays the UI out in logical units; compare in the same space.
+		var bounds := root.get_visible_rect()
 		for control in [viewer.search, viewer.list_view_button, viewer.search_results, viewer.browse_previous, viewer.browse_next]:
 			check(bounds.encloses(control.get_global_rect()) and control.size.y > 0, "List controls fit the compact workspace at text scale " + str(scale))
 	viewer.list_view_button.button_pressed = false

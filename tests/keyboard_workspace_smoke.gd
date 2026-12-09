@@ -65,6 +65,11 @@ func run() -> void:
 	check(viewer.orbit.yaw == before.yaw, "Tree arrows remain tree navigation rather than camera rotation")
 	viewer.scene_container.grab_focus()
 	viewer.select_structure("anatomy.heart.valve.mitral")
+	# The anatomy list starts hidden; measure with both side panels shown.
+	viewer.set_panel_visible(0, true)
+	await process_frame
+	await process_frame
+	viewer.scene_container.grab_focus()
 	before = viewer.current_view()
 	var size_before: Vector2i = viewer.viewport.size
 	viewer.on_panel_action(0)
