@@ -1126,7 +1126,11 @@ func build_theme() -> Theme:
 		palette.set_color("font_color", type, UI_BODY)
 		palette.set_color("font_selected_color", type, UI_TEXT)
 		palette.set_color("font_hovered_color", type, UI_TEXT)
-	palette.set_constant("v_separation", "Tree", 6)
+	palette.set_constant("v_separation", "Tree", 4)
+	# No rule under every row; indentation alone shows the hierarchy.
+	palette.set_constant("draw_guides", "Tree", 0)
+	palette.set_constant("draw_relationship_lines", "Tree", 0)
+	palette.set_constant("item_margin", "Tree", 14)
 	# Reading text keeps clear of the focus outline that dialogs draw around it.
 	palette.set_stylebox("normal", "RichTextLabel", ui_box(clear, 0, Vector2(12, 10)))
 	for type in ["LineEdit", "TextEdit", "RichTextLabel"]:
@@ -1345,7 +1349,7 @@ func study_action(callback: Callable) -> void:
 func build_explorer(columns: Container) -> void:
 	var panel := PanelContainer.new()
 	panel.theme_type_variation = "ExplorerPanel"
-	panel.custom_minimum_size.x = 280
+	panel.custom_minimum_size.x = 300
 	panel.visible = false
 	explorer_panel = panel
 	columns.add_child(panel)
@@ -1358,8 +1362,12 @@ func build_explorer(columns: Container) -> void:
 	title.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 	title.size_flags_vertical = Control.SIZE_SHRINK_CENTER
 	header.add_child(title)
+	var close := make_button("Close", func(): set_panel_visible(0, false), header, "Hide the anatomy list. Browse or Ctrl/Cmd+F opens it again.")
+	close.theme_type_variation = "GhostButton"
+	close.custom_minimum_size.y = 30
+	UiAccessibility.describe(close, "Close anatomy list")
 	list_view_button = CheckButton.new()
-	list_view_button.text = "All records"
+	list_view_button.text = "Page through all records"
 	list_view_button.tooltip_text = "Browse every catalogue record in pages of 100. Search still finds names and source IDs. Switch off for the body systems."
 	UiAccessibility.describe(list_view_button, "List view")
 	list_view_button.toggled.connect(func(enabled: bool):
@@ -1367,8 +1375,7 @@ func build_explorer(columns: Container) -> void:
 		if enabled and not explorer_panel.visible:
 			set_panel_visible(0, true, false)
 		rebuild_tree())
-	header.add_child(list_view_button)
-	search_summary = make_label("", 12, UI_ACCENT)
+	search_summary = make_label("", 12, UI_FAINT)
 	search_summary.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
 	search_summary.visible = false
 	left.add_child(search_summary)
@@ -1384,7 +1391,7 @@ func build_explorer(columns: Container) -> void:
 	search_results.max_text_lines = 2
 	search_results.fixed_column_width = 235
 	search_results.allow_reselect = true
-	search_results.add_theme_constant_override("v_separation", 10)
+	search_results.add_theme_constant_override("v_separation", 4)
 	search_results.item_selected.connect(on_search_selected)
 	search_results.item_activated.connect(on_search_selected)
 	search_results.focus_entered.connect(queue_selection_scroll)
@@ -1411,7 +1418,14 @@ func build_explorer(columns: Container) -> void:
 	tree.item_collapsed.connect(on_tree_item_collapsed)
 	tree.focus_entered.connect(queue_selection_scroll)
 	left.add_child(tree)
-	coverage_hint = make_label("PARTIAL ATLAS\nSkeleton, muscles and nerves\ncover selected regions.", 12, UI_FAINT)
+	# Footer: the advanced record list and what this reference covers.
+	var rule := ColorRect.new()
+	rule.color = UI_LINE
+	rule.custom_minimum_size.y = 1
+	left.add_child(rule)
+	left.add_child(list_view_button)
+	coverage_hint = make_label("", 12, UI_FAINT)
+	coverage_hint.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
 	left.add_child(coverage_hint)
 
 
@@ -1584,6 +1598,14 @@ func build_stage(columns: Container) -> void:
 		line.add_child(item)
 	navigation_hint.size_flags_stretch_ratio = 1.4
 	status.size_flags_stretch_ratio = 1.4
+
+
+## "TITLE\nline\nline" as one sentence-case line: "Title · line line".
+func compact_note(text: String) -> String:
+	var lines := text.split("\n")
+	var title := lines[0].to_lower()
+	title = title.left(1).to_upper() + title.substr(1)
+	return title + " · " + " ".join(lines.slice(1))
 
 
 ## A banner shows exactly while its row is shown.
@@ -2057,15 +2079,26 @@ func search_line(value: String, keep_suffix: bool) -> String:
 	var font_size := search_results.get_theme_font_size("font_size")
 	var width := maxf(float(search_results.fixed_column_width) - 8.0, 1.0)
 	if font.get_string_size(value, HORIZONTAL_ALIGNMENT_LEFT, -1, font_size).x <= width:
-		return value
+		return fill_line(value, font, font_size, width)
 	var left := value.left(8) if keep_suffix else ""
 	var shortened := value.substr(8) if keep_suffix else value
 	while not shortened.is_empty():
 		var candidate := left + "…" + shortened if keep_suffix else shortened + "…"
 		if font.get_string_size(candidate, HORIZONTAL_ALIGNMENT_LEFT, -1, font_size).x <= width:
-			return candidate
+			return fill_line(candidate, font, font_size, width)
 		shortened = shortened.substr(1) if keep_suffix else shortened.left(shortened.length() - 1)
 	return "…"
+
+
+## ItemList centres each line of a two-line row and offers no alignment. Filling the
+## line to the column width with no-break spaces, closed by an invisible word joiner so
+## they are not trimmed, makes it start at the left edge.
+func fill_line(value: String, font: Font, font_size: int, width: float) -> String:
+	var space := font.get_string_size("\u00a0", HORIZONTAL_ALIGNMENT_LEFT, -1, font_size).x
+	var used := font.get_string_size(value, HORIZONTAL_ALIGNMENT_LEFT, -1, font_size).x
+	if space <= 0.0:
+		return value
+	return value + "\u00a0".repeat(maxi(int((width - used) / space) - 1, 0)) + "\u2060"
 
 
 func activate_first_search_result() -> void:
@@ -2950,6 +2983,7 @@ func refresh_details() -> void:
 			coverage_hint.text = "SPINAL SOURCE STUDY\nSeparate source coordinates.\nBody registration pending."
 		elif model.body.get("study_kind") == "bodyparts3d-complete":
 			coverage_hint.text = "COMPLETE MALE BODY\nEvery BodyParts3D source part.\nUnaligned to HRA · unreviewed."
+		coverage_hint.text = compact_note(coverage_hint.text)
 	if source_credit:
 		source_credit.text = "BodyParts3D · Database Center for Life Science\nSeparate male bone study · review pending\nLicence records: Sources" if model.body.get("study", false) else "HuBMAP / Human Reference Atlas\n3D Reference Object Library v1.1\nCC BY 4.0 · draft catalogue"
 		if model.body.get("study_kind") == "hra-spinal":
