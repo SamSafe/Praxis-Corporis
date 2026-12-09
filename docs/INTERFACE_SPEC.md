@@ -40,8 +40,11 @@ and enlarged UI/text settings. Treat these as design samples rather than fixed
 minimum requirements. Reserve at least half the available width for the scene when
 panels are open; if that cannot be retained, collapse panels.
 
-The top bar holds reference-body choice, search, current context, history, and body
-overview. The bottom provides named tools. Tooltips and a controls reference explain
+Implemented layout ([ADR 0008](decisions/0008-model-first-interface.md)): the top bar holds
+Browse, search, reference-body choice, Study and Menu. The anatomy list starts hidden.
+Whole body and history float at the top left of the scene, and inspection edits float at
+the bottom left. The structure panel shows actions only for a selection and folds less
+frequent tools under Show more options. Tooltips and a controls reference explain
 gestures. Shortcuts supplement visible actions.
 
 ## Anatomy explorer

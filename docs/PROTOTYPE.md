@@ -154,39 +154,39 @@ checkout revision and only the references prepared in that checkout.
 | Zoom | Scroll wheel or supported pinch gesture. The wheel zooms towards the point under the pointer. |
 | Focus a part | Double-click it in the 3D view to select it and bring it into focus. |
 | See a selected part | Selecting an internal part draws the layers in front of it faded: the skin and, on the female body, the breasts for any internal part, and also muscle, bone, ligament and cartilage for an organ, vessel or nerve. Selecting part of a breast keeps the rest of the breast in view. Faded layers are click-through and lit at their vertices, which looks the same at their opacity and draws faster where many overlap. This is display only; selecting the skin, or clearing the selection, shows every layer again, and saved views and undo are unaffected. |
-| Camera motion | Camera moves ease into place. View > Preferences > Smooth camera motion turns easing, gliding and pointer zoom off for instant movement. |
+| Camera motion | Camera moves ease into place. Menu > Preferences > Smooth camera motion turns easing, gliding and pointer zoom off for instant movement. |
 | Keyboard camera | Tab/click to focus the 3D view (teal border). Arrows orbit; Shift-arrows pan; +/- zoom; F fits selection; Home shows the body. |
 | Orient the camera | Camera views offers Front, Back, From body left/right and angled Above/Below around the current focus. The direction cue rotates with the camera; L/R refer to the body's sides. |
-| Find a source record | Ctrl/Cmd+F or View/Explore > Find anatomy opens search. Search names, source names, ontology IDs or catalogue IDs; Enter selects the first ranked result. Escape clears the query, then returns focus to 3D. |
+| Find a source record | Type in the search box at the top, or press Ctrl/Cmd+F (Menu/Explore > Find anatomy). Typing opens the anatomy list with the results. Search names, source names, ontology IDs or catalogue IDs; Enter selects the first ranked result. Escape clears the query, then returns focus to 3D. |
 | Find a condition | Type a condition's name in the same search; matching conditions offered on this body follow the anatomy results and open their draft text. |
-| Browse all source records | Turn on List view. Previous/Next pages through every catalogue record, 100 at a time. Select a row to focus it; turn List view off to return to the hierarchy. |
+| Browse all source records | Open Browse and turn on All records. Previous/Next pages through every catalogue record, 100 at a time. Select a row to focus it; turn All records off to return to the hierarchy. |
 | Read study text | Read study card opens selectable draft text and source addresses. Explore offers the same action in expanded anatomy when a card exists. Close/Escape preserves the view. |
-| Trace source identity | Copy source record in the details panel copies the selected record and reference fingerprint. |
+| Trace source identity | Copy source record (structure panel, Show more options) copies the selected record and reference fingerprint. |
 | Select and focus | Click visible geometry or a surface label, choose a tree item, or select a search result. |
 | Actions beside anatomy | Select a part, then choose Actions beside its label. Shift+F10 or the Menu key opens it from the focused 3D view. Hidden/faded/off-screen selections keep a corner button. |
-| Browse systems and parts | Expand the anatomy tree; parent groups select their descendant meshes. |
+| Browse systems and parts | Open Browse and expand the anatomy tree; parent groups select their descendant meshes. |
 | Browse local components | The Supplied parts list follows the current organ/group and uses the same selection as the main tree. |
 | Inspect a covered part | Select it, then Inspect alone. Further selections follow this temporary view. |
 | Return to surroundings | Return to context restores the selection/camera from before inspection and preserves current body edits. |
-| Reveal deeper anatomy | Peel away skin; Hide/Fade/Show apply to the current selection. Choosing a structure that other anatomy covers from the current view turns the camera to the nearest of 26 directions around the body, within a quarter turn, that shows it. When it is enclosed from every direction, the camera takes the most open one and draws the parts in front of it faded while it stays selected (from the current direction unless another within a quarter turn has at most half as many in front); the status line names them. Selection takes well under 0.1 s. The fading is display only (stored visibility, saved views and undo are unchanged), and Back restores it with the view. A prepared cut-away, Inspect alone or a cut-away view leaves the camera put and the status line names what covers the structure. |
-| First chest view | Show chest hides skin and fades lungs around the selected heart. |
-| Labels | Selection label is on by default. Enable Local part labels; Maximum labels controls density from 1 to 12. |
-| Cut-away view | In the details panel, turn on Cut-away view and drag its depth slider: anatomy nearer than a plane facing you, from 15 cm in front of the focus point to 15 cm beyond it, is not drawn. Clicks and labels reach what the cut exposes. |
-| Prepared cut-aways | Under Show chest, Prepared cut-aways opens the heart chambers from the front, the brain at the midline from the left or in a side-to-side section from the front, the left eye from the side, or the right kidney from behind. It selects the structure, turns the camera and sets the cut. Back returns the previous view; turn off Cut-away view to remove the cut. |
-| Previous/next view | Back/Forward or Alt + Left/Right outside text entry. |
-| Move anatomy | Enable Move selected, then primary-drag in the viewer's camera plane. Shift-drag still pans. |
-| Restore | Restore selected or Restore all recovers original transforms and visibility. |
+| Reveal deeper anatomy | Study > Peel away skin; Hide/Fade/Show apply to the current selection. Choosing a structure that other anatomy covers from the current view turns the camera to the nearest of 26 directions around the body, within a quarter turn, that shows it. When it is enclosed from every direction, the camera takes the most open one and draws the parts in front of it faded while it stays selected (from the current direction unless another within a quarter turn has at most half as many in front); the status line names them. Selection takes well under 0.1 s. The fading is display only (stored visibility, saved views and undo are unchanged), and Back restores it with the view. A prepared cut-away, Inspect alone or a cut-away view leaves the camera put and the status line names what covers the structure. |
+| First chest view | Study > Show chest hides skin and fades lungs around the selected heart. |
+| Labels | Selection label is on by default. Under Show more options, enable Local part labels; Maximum labels controls density from 1 to 12. |
+| Cut-away view | In the structure panel, open Show more options, turn on Cut-away view and drag its depth slider: anatomy nearer than a plane facing you, from 15 cm in front of the focus point to 15 cm beyond it, is not drawn. Clicks and labels reach what the cut exposes. |
+| Prepared cut-aways | Study > Prepared cut-aways opens the heart chambers from the front, the brain at the midline from the left or in a side-to-side section from the front, the left eye from the side, or the right kidney from behind. It selects the structure, turns the camera and sets the cut. Back returns the previous view; turn off Cut-away view to remove the cut. |
+| Previous/next view | Back/Forward (top left of the 3D view) or Alt + Left/Right outside text entry. |
+| Move anatomy | Turn on Move (bottom left of the 3D view), then primary-drag in the viewer's camera plane. Shift-drag still pans. |
+| Restore | Restore selected (Show more options) or Restore all (bottom left of the 3D view) recovers original transforms and visibility. |
 | Undo | Undo button or Ctrl/Cmd + Z outside text entry. |
 | Redo | Redo button or Ctrl/Cmd + Shift + Z outside text entry. |
 | Original position | Show original positions toggles faint blue, non-selectable copies of moved anatomy at its baseline location. |
 | Leave Move mode | Escape or Whole body returns to navigation and preserves inspection changes. |
 | Body reference | Select Female reference or Male reference; shared canonical selections are retained where mapped. |
-| Save/load | Saved views opens named local exploration setups with Save current view, Restore, Rename and Delete. A successful Restore or previous quick save returns keyboard focus to anatomy. |
+| Save/load | Menu > Saved views opens named local exploration setups with Save current view, Restore, Rename and Delete. A successful Restore or previous quick save returns keyboard focus to anatomy. |
 | Find a saved view | Search its name, notes, reference or selected anatomy name/source ID. This reference narrows the library; the heading shows matches out of all views. |
 | Study notes | Select a saved view, type your observations/questions, then Save notes. |
 | Coverage | Coverage opens the technical inventory and known gaps. Arrows choose groups; Tab reaches selectable text and Explore; Page Up/Down scroll; Escape closes it. Explore returns focus to anatomy for camera keys. |
 | Workspace panels | View toggles the anatomy explorer and structure details independently; Keyboard controls opens the shortcut reference. |
-| Expanded anatomy | View > Expand anatomy or F11 fills the window with the live anatomy view. Escape or Return to workspace brings the panels back. |
+| Expanded anatomy | Menu > Expand anatomy or F11 fills the window with the live anatomy view. Escape or Return to workspace brings the panels back. |
 | Expanded controls | Explore keeps labels, focus/whole body, Inspect alone/Return to context, Move, Undo/Redo, Saved views, Screenshot and keyboard help available. Selection, Move mode and action feedback remain visible. |
 | Rendering resolution | View chooses Native, 75% or 50% screen-pixel resolution. Lower settings reduce graphics load while keeping all geometry and sharp UI labels. This is a remembered device preference, separate from saved anatomy views. |
 | Screenshot | Screenshot captures the current workspace and opens a PNG save dialog; source credits and prototype status are added below the image. |
@@ -242,8 +242,8 @@ otherwise the cue explains that orientation is unavailable and named views are d
 this does not establish qualified anatomical review or alignment between bodies.
 
 Hiding panels gives more width to the same scene without changing selection, camera,
-labels, isolation or body edits. The top View menu remains available to reopen them.
-Both View and expanded Explore can receive Tab focus and open with Enter. Escape
+labels, isolation or body edits. The top bar's Menu (and Browse, for the anatomy list) reopens them.
+Both Menu and expanded Explore can receive Tab focus and open with Enter. Escape
 dismisses an open menu first. The expanded feedback panel has a teal border while
 the anatomy view has keyboard focus. Explore and workspace controls share the same
 label and resolution settings; inspection actions pause while another reference loads.
@@ -371,7 +371,7 @@ A failed body load retains the prior index/results.
 See [Unicode search verification](audit/SEARCH_SPACING_VERIFICATION.md) for the
 copied-space reproduction and checks across all seven references.
 
-**List view** offers every catalogue record, including source grouping records,
+**All records** (in Browse) offers every catalogue record, including source grouping records,
 in alphabetically ordered pages of 100. Previous/Next changes the page without
 selecting or moving anatomy. Search still uses its ordinary ranking; clear it to
 return to the chosen page. Changing references starts at the first page. The mode
@@ -502,7 +502,7 @@ note field and leaves anatomy edits untouched.
 
 ## Actual scope and limitations
 
-Coverage in the top bar lists supplied system groups for both bodies, compares their
+Menu > Coverage lists supplied system groups for both bodies, compares their
 source mesh/group counts and keeps known gaps at the start of each entry. Other /
 unestablished coverage has no exploration shortcut. The inventory does not assign
 completeness percentages or promote draft labels to medical review. Its notes are

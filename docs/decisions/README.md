@@ -1,6 +1,6 @@
 # Decision Records
 
-Updated: 2026-12-08.
+Updated: 2026-12-09.
 
 Accepted records capture user-established product choices. Proposed records capture
 technical defaults or unresolved policy choices. No record implies implementation
@@ -15,6 +15,7 @@ or completed asset/performance/medical validation.
 | [0005](0005-exploration-platform.md) | Accepted | Windows/macOS, exploration first, continuous body context. |
 | [0006](0006-reference-bodies.md) | Accepted requirement | Male and female adult anatomy; coverage unverified. |
 | [0007](0007-testing-and-review.md) | Accepted stages; proposed public gate | User, private group, public; qualified review dependency. |
+| [0008](0008-model-first-interface.md) | Accepted | Model-first interface: full-width model, contextual controls. |
 
 Use [0000-template.md](0000-template.md) for additional significant decisions.
 Supersede accepted records rather than silently reversing them. The working documents

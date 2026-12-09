@@ -163,7 +163,7 @@ undo history. Actual mouse/trackpad sensitivity remains part of device trials.
 
 **Ctrl/Cmd+F** focuses anatomy search and selects its current query. It reveals the
 explorer panel when hidden and returns from expanded anatomy to the workspace.
-**View → Find anatomy** and **Explore → Find anatomy** provide the same route.
+**Menu → Find anatomy** and **Explore → Find anatomy** provide the same route; typing in the search box or pressing **Enter** also reveals the explorer.
 The details panel keeps its previous visibility. Revealing the explorer uses the
 existing panel preference behavior.
 
@@ -293,7 +293,7 @@ switch still works normally.
 
 ## Viewing preferences
 
-**View > Preferences** offers 100%, 115% and 130% text, plus a reset action. The
+**Menu > Preferences** offers 100%, 115% and 130% text, plus a reset action. The
 header wraps at smaller window sizes. Panel visibility, 3D resolution, selection/local
 labels and label density are saved locally in `user://preferences.json`.
 Anatomy snapshots keep their own label settings; restoring a view does not replace
