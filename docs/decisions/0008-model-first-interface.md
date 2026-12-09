@@ -24,7 +24,7 @@ Make the 3D model the main surface and show other controls only when they apply.
     cut-aways.
   - Menu holds the panel switches, Find, Saved views, Screenshot, Coverage, Sources,
     Keyboard controls, Preferences and 3D resolution.
-- **Anatomy list:** body systems, All records and search results move to a left
+- **Anatomy list:** body systems, the paged record list and search results move to a left
   panel that starts hidden. Browse, typing a search, Enter or Ctrl/Cmd+F opens it.
 - **Structure panel:** the name, study text, Read study card, then the selection
   actions (Focus, Inspect alone, Hide, Fade, Show). Below them come related

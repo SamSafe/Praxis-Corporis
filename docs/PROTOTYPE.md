@@ -159,7 +159,7 @@ checkout revision and only the references prepared in that checkout.
 | Orient the camera | Camera views offers Front, Back, From body left/right and angled Above/Below around the current focus. The direction cue rotates with the camera; L/R refer to the body's sides. |
 | Find a source record | Type in the search box at the top, or press Ctrl/Cmd+F (Menu/Explore > Find anatomy). Typing opens the anatomy list with the results. Search names, source names, ontology IDs or catalogue IDs; Enter selects the first ranked result. Escape clears the query, then returns focus to 3D. |
 | Find a condition | Type a condition's name in the same search; matching conditions offered on this body follow the anatomy results and open their draft text. |
-| Browse all source records | Open Browse and turn on All records. Previous/Next pages through every catalogue record, 100 at a time. Select a row to focus it; turn All records off to return to the hierarchy. |
+| Browse all source records | Open Browse and turn on Page through all records. Previous/Next pages through every catalogue record, 100 at a time. Select a row to focus it; turn it off to return to the hierarchy. |
 | Read study text | Read study card opens selectable draft text and source addresses. Explore offers the same action in expanded anatomy when a card exists. Close/Escape preserves the view. |
 | Trace source identity | Copy source record (structure panel, Show more options) copies the selected record and reference fingerprint. |
 | Select and focus | Click visible geometry or a surface label, choose a tree item, or select a search result. |
@@ -371,7 +371,7 @@ A failed body load retains the prior index/results.
 See [Unicode search verification](audit/SEARCH_SPACING_VERIFICATION.md) for the
 copied-space reproduction and checks across all seven references.
 
-**All records** (in Browse) offers every catalogue record, including source grouping records,
+**Page through all records** (in Browse) offers every catalogue record, including source grouping records,
 in alphabetically ordered pages of 100. Previous/Next changes the page without
 selecting or moving anatomy. Search still uses its ordinary ranking; clear it to
 return to the chosen page. Changing references starts at the first page. The mode

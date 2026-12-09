@@ -43,7 +43,7 @@ Blocked and describe any unexpected behavior. A failed task is useful evidence.
 | Launch without network access | The app opens a reference from its bundled content. Coverage and private-draft status are visible. Sources shows the build ID above; it also appears in START_HERE.txt. |
 | Female and male exploration | Both HRA references open. Orbit, pan and zoom work with the actual mouse/trackpad. Select, focus and Back return to useful anatomy views. |
 | Search and keyboard | Cmd+F opens anatomy search; Enter selects a source result; Escape clears search then returns to anatomy. Try `left atrium` and `UBERON0002135` in either HRA body. |
-| Paged records | Open Browse and turn on All records; browse Previous/Next and select a real source record. Search still finds it; clearing search returns to the chosen mode. Turn All records off to return to the hierarchy. |
+| Paged records | Open Browse and turn on Page through all records; browse Previous/Next and select a real source record. Search still finds it; clearing search returns to the chosen mode. Turn it off to return to the hierarchy. |
 | Inspect and restore | Inspect a supplied part alone, then Return to context. Turn Move on, move a part, Undo, then restore it. Ordinary orbit does not move anatomy. |
 | Separate studies | Open the bone study and all four spinal studies. Each loads, can select/focus a supplied part and clearly identifies its separate, unregistered source status. |
 | Compact/expanded layouts | Resize the window; try expanded anatomy and 130% text. Reach study text, actions, labels and a clear return path without clipped controls. |
@@ -52,7 +52,7 @@ Blocked and describe any unexpected behavior. A failed task is useful evidence.
 | Unfinished-note protection | Change a test note, then try closing the library and quitting the app. Keep editing preserves the draft. Save notes persists it. Test the actual Cmd+Q route too. |
 | Screenshot | Use Screenshot and the native save picker. Reopen the PNG: anatomy, source credits and draft/review status are present. |
 | Restart | Close normally and reopen. The last successful reference/window layout returns; named saved views and notes can be reopened. |
-| Accessibility observation | If available, try VoiceOver on named core controls, All records list and paging, anatomy search, the saved-view filter and the note editor. Record missing names, unusable focus or actions. This observation does not by itself establish conformance. |
+| Accessibility observation | If available, try VoiceOver on named core controls, the paged records list, anatomy search, the saved-view filter and the note editor. Record missing names, unusable focus or actions. This observation does not by itself establish conformance. |
 
 Record stalls, loading problems, heat/noise or responsiveness issues as observations.
 This short run does not measure sustained FPS or pass the separate
