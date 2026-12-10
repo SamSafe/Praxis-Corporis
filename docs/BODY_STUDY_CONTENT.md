@@ -22,6 +22,8 @@ adds 9 more, for 269 cards.
 [Revision 25](#revision-25-limb-vessels-orbital-nerves-and-three-conditions)
 adds 9 cards for vessels, nerves, neck, nose and wrist and 3 conditions, for 278 cards
 and 274 conditions.
+[Revision 26](#revision-26-conditions-for-parts-that-had-none) links existing conditions to
+10 more cards and adds 4 conditions, for 278 conditions.
 
 **Everything here is a private draft.** Every record keeps `review_status: draft`
 with human source review and expert review pending, and the app labels it that
@@ -938,6 +940,46 @@ the female and male bodies have none of these parts.
   The tentorium cerebelli was not mapped either, because the dura-mater card says these
   models give dura mater only the nerves of each eye.
 - **Totals:** 278 cards, 274 conditions, one route, 469 sources.
+
+## Revision 26: conditions for parts that had none
+
+Added 2026-12-09 as `body-study-26-draft`. Before it, 93 of the 278 cards had no
+condition shown on them. This revision covers 15 of them; no card text changed.
+
+- **Existing conditions on more cards (15 links, 10 cards).** Each condition's text
+  already names the structure, so no summary or location text changed:
+  - atrial fibrillation, cardiomyopathy and myocarditis on the heart chambers;
+  - aortic aneurysm and aortic dissection on the ascending aorta, aortic arch and
+    descending aorta;
+  - renal artery stenosis on the kidney hilum, and medullary sponge kidney on the
+    renal pyramids;
+  - nose fracture on the maxillae and the nasal cartilages;
+  - superior vena cava obstruction on the venae cavae, and hemorrhoids on the rectal
+    vessels.
+- **New conditions (4), each checked against its pages on 2026-12-09:**
+  - collateral ligament injury of the knee (MCL and LCL), from the TeachMeAnatomy knee
+    page and NIAMS sports injuries. NIAMS and MedlinePlus do not describe these
+    ligaments, so the attachments, the sideways-force mechanism and the "unhappy triad"
+    come from TeachMeAnatomy; NIAMS supplies the twisting and overextension tear;
+  - pineoblastoma, from the NCI childhood CNS embryonal tumors page;
+  - portal hypertension on the portal vein and liver, from the NIDDK cirrhosis
+    definition-and-facts page;
+  - smell disorders on the olfactory bulbs, from the MedlinePlus taste and smell
+    disorders page. That page does not mention the olfactory bulbs, so the location
+    text comes from the existing NCI dictionary citation.
+- **Bodies:** the new conditions need only parts both adult bodies have, so the bodies
+  offer 251 female and 237 male conditions (247 and 233 before). The complete male has
+  no collateral ligaments or olfactory bulbs, so it gains only pineoblastoma and
+  portal hypertension.
+- **Not added:** pages that failed or did not support a claim. The NINDS agenesis of
+  the corpus callosum page refused automated access, and the NIAMS bursitis and
+  tendinitis and MedlinePlus chest wall pages no longer exist. The NCI pituitary pages
+  list vision loss but do not name the optic chiasm, so nothing was linked to it.
+- **Still without conditions:** 78 cards, mostly muscles, smaller vessels, cortex areas
+  and kidney interior parts.
+- **Review packet:** not regenerated. It needs a verified Windows build report, so the
+  packet still covers build `f658430` (revision 25).
+- **Totals:** 278 cards, 278 conditions, one route, 472 sources.
 
 ## Deliberate limits
 
