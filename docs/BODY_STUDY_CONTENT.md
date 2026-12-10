@@ -29,7 +29,8 @@ conditions, for 280.
 [Revision 28](#revision-28-conditions-for-vessel-cards) covers 5 vessel cards and adds
 vasculitis, for 281.
 [Revision 29](#revision-29-four-more-cards-show-conditions) shows existing conditions on 4
-more cards.
+more cards, and [revision 30](#revision-30-charcot-marie-tooth-disease-and-leg-muscle-links)
+adds Charcot-Marie-Tooth disease, for 282.
 
 **Everything here is a private draft.** Every record keeps `review_status: draft`
 with human source review and expert review pending, and the app labels it that
@@ -1083,6 +1084,34 @@ the bodies offer the same conditions as in revision 28.
     mention it.
 - **Still without conditions:** 53 cards.
 - **Totals:** 278 cards, 281 conditions, one route, 480 sources.
+
+## Revision 30: Charcot-Marie-Tooth disease and leg-muscle links
+
+Added 2026-12-09 as `body-study-30-draft`. No card text changed.
+
+- **New condition:** Charcot-Marie-Tooth disease, from the MedlinePlus page: a group of
+  genetic nerve disorders of the peripheral nerves, usually starting around the teen
+  years, in which the lower legs and later the hands may weaken. It shows on the
+  tibialis anterior, anterior leg, fibularis, deep calf, calf and hand muscles. Its
+  location text comes from the leg-muscle cards' TeachMeAnatomy and SEER pages. These
+  muscles are only on the complete male body, so only that body offers it; the female
+  and male bodies still offer 254 and 240 conditions.
+- **Sciatica** also shows on the deep calf muscles and the plantaris. Its summary gains
+  one sentence from its MedlinePlus page: the sciatic nerve controls muscles in the back
+  of the knee and lower leg. This changes a medical claim.
+- **Oropharyngeal cancer**, unchanged, also shows on the lingual tonsils: its summary
+  already includes the tonsils and the back third of the tongue.
+- **Not linked:**
+  - the pectoral muscles to breast cancer: the NCI treatment page does not mention the
+    chest wall muscles;
+  - the gluteal and deep hip muscles to sciatica: MedlinePlus names no buttock or hip
+    muscle except in link titles;
+  - the lung hilum to lung cancer: the NCI staging text, now read in full, says only
+    that lymph nodes "are in the lung or near the bronchus";
+  - the optic chiasm to pituitary tumors: the NCI treatment page does not mention
+    vision.
+- **Still without conditions:** 46 cards.
+- **Totals:** 278 cards, 282 conditions, one route, 481 sources.
 
 ## Deliberate limits
 
