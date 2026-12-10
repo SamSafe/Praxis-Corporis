@@ -28,6 +28,8 @@ and 274 conditions.
 conditions, for 280.
 [Revision 28](#revision-28-conditions-for-vessel-cards) covers 5 vessel cards and adds
 vasculitis, for 281.
+[Revision 29](#revision-29-four-more-cards-show-conditions) shows existing conditions on 4
+more cards.
 
 **Everything here is a private draft.** Every record keeps `review_status: draft`
 with human source review and expert review pending, and the app labels it that
@@ -1054,6 +1056,33 @@ were vessel cards. This revision covers 5 of them; no card text changed.
 - **Still without conditions:** 57 cards, 11 of them vessels (pulmonary, cardiac,
   abdominal, neck and pelvic vessels).
 - **Totals:** 278 cards, 281 conditions, one route, 478 sources.
+
+## Revision 29: four more cards show conditions
+
+Added 2026-12-09 as `body-study-29-draft`. No new conditions and no card text changed;
+the bodies offer the same conditions as in revision 28.
+
+- **With a new sentence from a newly cited NCI page** (these change medical claims):
+  - ovarian cancer on the fallopian tube's infundibulum: cancer sometimes begins at the
+    end of the fallopian tube near the ovary and spreads to the ovary (NCI ovarian
+    epithelial, fallopian tube and primary peritoneal cancer treatment page);
+  - lung cancer on the carina: non-small cell lung cancer is staged partly by how far it
+    has spread along the airways, for example into a main bronchus or to the carina
+    (NCI non-small cell lung cancer treatment page).
+- **Unchanged text:** Crohn's disease on the ileocecal valve (its location text names
+  the ileocecal junction), and osteoporosis on the thoracic vertebrae (its summary says
+  fractures happen most often in the hip, spine and wrist).
+- **Not linked:**
+  - the optic chiasm to pituitary tumors: MedlinePlus lists vision problems but names no
+    optic structure;
+  - the orbital nerves to shingles: MedlinePlus says shingles can affect the eye but
+    names no nerve;
+  - the renal calyces and papillae to kidney stones or renal pelvis cancer: neither page
+    mentions them;
+  - the lung hilum to lung cancer: the part of the NCI page read verbatim does not
+    mention it.
+- **Still without conditions:** 53 cards.
+- **Totals:** 278 cards, 281 conditions, one route, 480 sources.
 
 ## Deliberate limits
 
