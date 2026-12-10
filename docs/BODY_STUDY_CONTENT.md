@@ -986,7 +986,7 @@ condition shown on them. This revision covers 15 of them; no card text changed.
 ## Revision 27: conditions for muscle cards
 
 Added 2026-12-09 as `body-study-27-draft`. Of the 78 cards still without a condition,
-39 were muscle cards. This revision covers 16 of them; no card text changed.
+38 were muscle cards. This revision covers 16 of them; no card text changed.
 
 - **Existing conditions on more cards (13 links):**
   - muscle cramps, which its MedlinePlus page says happen most often in the thighs,
@@ -1016,7 +1016,7 @@ Added 2026-12-09 as `body-study-27-draft`. Of the 78 cards still without a condi
   - the NINDS foot drop page refused automated access, so nothing was added for the
     front leg muscles. The MedlinePlus hip and shoulder pages name no gluteal, biceps
     or deltoid problem.
-- **Still without conditions:** 62 cards, 23 of them muscles (mainly gluteal, hip,
+- **Still without conditions:** 62 cards, 22 of them muscles (mainly gluteal, hip,
   leg, chest-wall and hyoid muscles).
 - **Totals:** 278 cards, 280 conditions, one route, 474 sources.
 
