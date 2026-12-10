@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "revision": "body-study-30-draft",
+  "revision": "body-study-31-draft",
   "review_status": "draft",
   "expert_review": "pending",
   "scope": "Private draft explanations covering the chest, abdomen, pelvis, brain, eyes, knees and skin, including selected vessels, kidney interior, intestines, airways, bone tissue, the lymphatic system, deep brain nuclei and the vertebral regions. General anatomy is separate from completeness and accuracy of the supplied source meshes. No source illustrations or video are reused.",
@@ -1928,6 +1928,18 @@
     "mlp-cmt": {
       "title": "MedlinePlus: Charcot-Marie-Tooth disease",
       "url": "https://medlineplus.gov/charcotmarietoothdisease.html"
+    },
+    "nci-liver-treatment": {
+      "title": "NCI: Adult primary liver cancer treatment (PDQ)",
+      "url": "https://www.cancer.gov/types/liver/patient/adult-liver-treatment-pdq"
+    },
+    "nci-pancreatic-stages": {
+      "title": "NCI: Pancreatic cancer stages",
+      "url": "https://www.cancer.gov/types/pancreatic/stages"
+    },
+    "nci-gallbladder-stages": {
+      "title": "NCI: Gallbladder cancer stages",
+      "url": "https://www.cancer.gov/types/gallbladder/stages"
     }
   },
   "cards": {
@@ -21414,7 +21426,7 @@
     },
     "condition.pancreatic-cancer": {
       "title": "Pancreatic cancer",
-      "summary": "Pancreatic cancer can develop from two kinds of cells in the pancreas: exocrine cells and endocrine cells (pancreatic neuroendocrine tumors).",
+      "summary": "Pancreatic cancer can develop from two kinds of cells in the pancreas: exocrine cells and endocrine cells (pancreatic neuroendocrine tumors). Stage III cancer has spread to major blood vessels near the pancreas, such as the portal vein, common hepatic artery, celiac axis (trunk) and superior mesenteric artery.",
       "location": "The pancreas releases digestive enzymes into the small intestine and hormones such as insulin into the blood.",
       "focus_id": "anatomy.pancreas",
       "related_anatomy": [
@@ -21422,13 +21434,16 @@
       ],
       "display_on": [
         "anatomy.pancreas",
-        "anatomy.pancreatic-ducts"
+        "anatomy.pancreatic-ducts",
+        "anatomy.celiac-trunk",
+        "anatomy.hepatic-arteries"
       ],
       "geometry_mode": "reference_location_only",
       "source_ids": [
         "nci-pancreatic-cancer",
         "seer-accessory",
-        "niddk-digestive"
+        "niddk-digestive",
+        "nci-pancreatic-stages"
       ],
       "review_status": "draft",
       "expert_review": "pending",
@@ -21437,7 +21452,7 @@
     },
     "condition.liver-cancer": {
       "title": "Liver cancer",
-      "summary": "Cancer that starts in the liver is called primary liver cancer. The most common type in adults is hepatocellular carcinoma.",
+      "summary": "Cancer that starts in the liver is called primary liver cancer. The most common type in adults is hepatocellular carcinoma. The liver receives blood from the hepatic portal vein and the hepatic artery, and the tumor usually gets its blood from the hepatic artery; embolization therapy blocks or decreases blood flow through it.",
       "location": "The liver lies mainly in the upper right abdomen, just beneath the diaphragm.",
       "focus_id": "anatomy.liver",
       "related_anatomy": [
@@ -21446,12 +21461,14 @@
       "display_on": [
         "anatomy.liver",
         "anatomy.liver-lobes",
-        "anatomy.hepatic-ducts"
+        "anatomy.hepatic-ducts",
+        "anatomy.hepatic-arteries"
       ],
       "geometry_mode": "reference_location_only",
       "source_ids": [
         "nci-liver-cancer",
-        "seer-accessory"
+        "seer-accessory",
+        "nci-liver-treatment"
       ],
       "review_status": "draft",
       "expert_review": "pending",
@@ -23824,19 +23841,21 @@
     },
     "condition.gallbladder-cancer": {
       "title": "Gallbladder cancer",
-      "summary": "A rare cancer of the gallbladder. Gallstones are the most common risk factor, although the overall risk is low. People rarely have symptoms in the early stages; symptoms can include jaundice (yellowing of the skin and whites of the eyes), pain above the stomach, fever, nausea and vomiting, bloating and lumps in the abdomen.",
+      "summary": "A rare cancer of the gallbladder. Gallstones are the most common risk factor, although the overall risk is low. People rarely have symptoms in the early stages; symptoms can include jaundice (yellowing of the skin and whites of the eyes), pain above the stomach, fever, nausea and vomiting, bloating and lumps in the abdomen. In stage IVA, cancer has spread to the portal vein or hepatic artery, or to two or more organs or structures other than the liver.",
       "location": "The gallbladder is a pear-shaped organ just under the liver that stores bile, a fluid made by the liver.",
       "focus_id": "anatomy.gallbladder",
       "related_anatomy": [
         "anatomy.gallbladder"
       ],
       "display_on": [
-        "anatomy.gallbladder"
+        "anatomy.gallbladder",
+        "anatomy.hepatic-arteries"
       ],
       "geometry_mode": "reference_location_only",
       "source_ids": [
         "nci-gallbladder",
-        "nci-gallbladder-symptoms"
+        "nci-gallbladder-symptoms",
+        "nci-gallbladder-stages"
       ],
       "review_status": "draft",
       "expert_review": "pending",
