@@ -1134,8 +1134,8 @@ newly cited NCI page, which changes its medical claims:
   liver (NCI gallbladder cancer stages page).
 - **Not linked:** the cystic vessels (no NCI page names them), the iliac arteries to
   aortic aneurysm (the NHLBI pages don't mention them) and the renal calyces and
-  papillae (not checked: the medullary sponge kidney page was requested at a wrong
-  address).
+  papillae (the NIDDK medullary sponge kidney page places the cysts in the tubules of the
+  medulla and names neither).
 - **Still without conditions:** 45 cards.
 - **Totals:** 278 cards, 282 conditions, one route, 484 sources.
 
