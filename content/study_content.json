@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "revision": "body-study-27-draft",
+  "revision": "body-study-28-draft",
   "review_status": "draft",
   "expert_review": "pending",
   "scope": "Private draft explanations covering the chest, abdomen, pelvis, brain, eyes, knees and skin, including selected vessels, kidney interior, intestines, airways, bone tissue, the lymphatic system, deep brain nuclei and the vertebral regions. General anatomy is separate from completeness and accuracy of the supplied source meshes. No source illustrations or video are reused.",
@@ -1900,6 +1900,22 @@
     "mlp-tongue": {
       "title": "MedlinePlus: Tongue disorders",
       "url": "https://medlineplus.gov/tonguedisorders.html"
+    },
+    "nci-kidney-treatment": {
+      "title": "NCI: Renal cell cancer treatment (PDQ)",
+      "url": "https://www.cancer.gov/types/kidney/patient/kidney-treatment-pdq"
+    },
+    "nhlbi-vte": {
+      "title": "NHLBI: Venous thromboembolism",
+      "url": "https://www.nhlbi.nih.gov/health/venous-thromboembolism"
+    },
+    "nichd-fibroids-other-treatments": {
+      "title": "NICHD: Other treatments for uterine fibroids",
+      "url": "https://www.nichd.nih.gov/health/topics/uterine/conditioninfo/treatments/other-treatments"
+    },
+    "nhlbi-vasculitis": {
+      "title": "NHLBI: Vasculitis",
+      "url": "https://www.nhlbi.nih.gov/health/vasculitis"
     }
   },
   "cards": {
@@ -21093,19 +21109,21 @@
     },
     "condition.fibroids": {
       "title": "Uterine fibroids",
-      "summary": "Growths made of smooth muscle cells and other tissue that grow in or on the wall of the uterus. They can cause pain and abnormal bleeding.",
+      "summary": "Growths made of smooth muscle cells and other tissue that grow in or on the wall of the uterus. They can cause pain and abnormal bleeding. In uterine artery embolization, tiny particles injected into the arteries that supply the uterus block blood flow to the fibroids, so they shrink.",
       "location": "The uterus is a muscular organ in which a fetus develops.",
       "focus_id": "anatomy.uterus",
       "related_anatomy": [
         "anatomy.uterus"
       ],
       "display_on": [
-        "anatomy.uterus"
+        "anatomy.uterus",
+        "anatomy.uterine-vessels"
       ],
       "geometry_mode": "reference_location_only",
       "source_ids": [
         "nichd-fibroids",
-        "seer-female-tract"
+        "seer-female-tract",
+        "nichd-fibroids-other-treatments"
       ],
       "review_status": "draft",
       "expert_review": "pending",
@@ -21426,7 +21444,7 @@
     },
     "condition.kidney-cancer": {
       "title": "Kidney cancer",
-      "summary": "Kidney cancer can develop in adults and children. The main types are renal cell cancer, transitional cell cancer and Wilms tumor.",
+      "summary": "Kidney cancer can develop in adults and children. The main types are renal cell cancer, transitional cell cancer and Wilms tumor. Renal cell cancer can spread to blood vessels in or near the kidney, the renal vein or vena cava.",
       "location": "The kidneys lie just below the rib cage, one on each side of the spine.",
       "focus_id": "anatomy.kidneys",
       "related_anatomy": [
@@ -21436,12 +21454,14 @@
         "anatomy.kidneys",
         "anatomy.kidney.left",
         "anatomy.kidney.right",
-        "anatomy.renal-pelvis"
+        "anatomy.renal-pelvis",
+        "anatomy.renal-veins"
       ],
       "geometry_mode": "reference_location_only",
       "source_ids": [
         "nci-kidney-cancer",
-        "niddk-kidneys"
+        "niddk-kidneys",
+        "nci-kidney-treatment"
       ],
       "review_status": "draft",
       "expert_review": "pending",
@@ -21771,7 +21791,7 @@
     },
     "condition.dvt": {
       "title": "Deep vein thrombosis (DVT)",
-      "summary": "A blood clot in a vein deep in the body. A DVT can break loose and cause a pulmonary embolism in the lung. Sitting still for a long time makes it more likely.",
+      "summary": "A blood clot in a vein deep in the body. A DVT can break loose and cause a pulmonary embolism in the lung. Sitting still for a long time makes it more likely. DVTs can also occur in the arms, especially if there is a large intravenous central line in the vein.",
       "location": "Most deep vein clots occur in the deep veins of the lower leg or thigh. Only the complete male body shows those leg veins; on the other bodies, the iliac veins shown carry blood from the legs towards the heart.",
       "focus_id": "anatomy.iliac-veins",
       "related_anatomy": [
@@ -21781,13 +21801,15 @@
       "display_on": [
         "anatomy.iliac-veins",
         "anatomy.vena-cava.inferior",
-        "anatomy.leg-veins"
+        "anatomy.leg-veins",
+        "anatomy.arm-veins"
       ],
       "geometry_mode": "reference_location_only",
       "source_ids": [
         "mlp-dvt",
         "tm-pelvic-veins",
-        "tma-lower-limb-veins"
+        "tma-lower-limb-veins",
+        "nhlbi-vte"
       ],
       "review_status": "draft",
       "expert_review": "pending",
@@ -22451,7 +22473,8 @@
         "anatomy.carotid-arteries"
       ],
       "display_on": [
-        "anatomy.carotid-arteries"
+        "anatomy.carotid-arteries",
+        "anatomy.aortic-arch-branches"
       ],
       "geometry_mode": "reference_location_only",
       "source_ids": [
@@ -26350,6 +26373,29 @@
       "expert_review": "pending",
       "human_source_review": "pending",
       "not_depicted": "Movement problems are not depicted."
+    },
+    "condition.vasculitis": {
+      "title": "Vasculitis (Takayasu and giant cell arteritis)",
+      "summary": "A group of rare conditions, also called angiitis, that damage blood vessels by causing inflammation or swelling. The inflamed vessel walls may restrict or completely block blood flow or cause blood clots, and in rare cases a wall may balloon into an aneurysm. Takayasu arteritis most often affects the aorta and its branches, and giant cell arteritis mostly affects the aorta and its major branches.",
+      "location": "The brachiocephalic, left common carotid and left subclavian arteries branch from the aortic arch; the subclavian arteries supply the arms.",
+      "focus_id": "anatomy.aortic-arch-branches",
+      "related_anatomy": [
+        "anatomy.aortic-arch-branches"
+      ],
+      "display_on": [
+        "anatomy.aortic-arch-branches",
+        "anatomy.subclavian-arteries",
+        "anatomy.aorta"
+      ],
+      "geometry_mode": "reference_location_only",
+      "source_ids": [
+        "nhlbi-vasculitis",
+        "seer-pathways"
+      ],
+      "review_status": "draft",
+      "expert_review": "pending",
+      "human_source_review": "pending",
+      "not_depicted": "Inflammation is not depicted."
     }
   },
   "assistant_checks": {
