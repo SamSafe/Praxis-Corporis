@@ -1110,7 +1110,7 @@ Added 2026-12-09 as `body-study-30-draft`. No card text changed.
     that lymph nodes "are in the lung or near the bronchus";
   - the optic chiasm to pituitary tumors: the NCI treatment page does not mention
     vision.
-- **Still without conditions:** 46 cards.
+- **Still without conditions:** 47 cards.
 - **Totals:** 278 cards, 282 conditions, one route, 481 sources.
 
 ## Deliberate limits
