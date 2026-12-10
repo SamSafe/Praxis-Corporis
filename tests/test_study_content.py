@@ -61,7 +61,7 @@ class StudyContentTests(unittest.TestCase):
     def test_conditions_are_sourced_reference_locations_with_explicit_associations(self):
         content = json.loads((ROOT / "content/study_content.json").read_text())
         catalogue = json.loads((ROOT / "content/sample_pack.json").read_text())
-        self.assertEqual(len(content["conditions"]), 274)
+        self.assertEqual(len(content["conditions"]), 278)
         for body in catalogue["bodies"]:
             available = {s["id"]: s for s in body["structures"]}
             offered = set()
@@ -100,7 +100,9 @@ class StudyContentTests(unittest.TestCase):
             # male body: period pain and primary ovarian insufficiency need the female organs);
             # none is inferred from missing anatomy. Revision 25 adds bowel control problems
             # (rectum) to both; its varicose veins and Raynaud's need complete-male limb vessels.
-            self.assertEqual(len(offered), 247 if body["id"] == "female" else 233)
+            # Revision 26 adds four to both: collateral ligament injury (MCL and LCL),
+            # pineoblastoma, portal hypertension and smell disorders (olfactory bulbs).
+            self.assertEqual(len(offered), 251 if body["id"] == "female" else 237)
             self.assertEqual("condition.bph" in offered, body["id"] == "male")
             self.assertEqual("condition.endometriosis" in offered, body["id"] == "female")
 

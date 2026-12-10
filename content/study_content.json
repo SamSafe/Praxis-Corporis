@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "revision": "body-study-25-draft",
+  "revision": "body-study-26-draft",
   "review_status": "draft",
   "expert_review": "pending",
   "scope": "Private draft explanations covering the chest, abdomen, pelvis, brain, eyes, knees and skin, including selected vessels, kidney interior, intestines, airways, bone tissue, the lymphatic system, deep brain nuclei and the vertebral regions. General anatomy is separate from completeness and accuracy of the supplied source meshes. No source illustrations or video are reused.",
@@ -226,15 +226,15 @@
       "url": "https://www.nhlbi.nih.gov/health/pneumonia"
     },
     "nci-lung-cancer": {
-      "title": "NCI: Lung cancer — patient version",
+      "title": "NCI: Lung cancer \u2014 patient version",
       "url": "https://www.cancer.gov/types/lung"
     },
     "nci-colorectal-cancer": {
-      "title": "NCI: Colorectal cancer — patient version",
+      "title": "NCI: Colorectal cancer \u2014 patient version",
       "url": "https://www.cancer.gov/types/colorectal"
     },
     "nci-prostate-cancer": {
-      "title": "NCI: Prostate cancer — patient version",
+      "title": "NCI: Prostate cancer \u2014 patient version",
       "url": "https://www.cancer.gov/types/prostate"
     },
     "nci-cervical-cancer": {
@@ -310,7 +310,7 @@
       "url": "https://www.niams.nih.gov/health-topics/atopic-dermatitis"
     },
     "nci-skin-cancer": {
-      "title": "NCI: Skin cancer (including melanoma) — patient version",
+      "title": "NCI: Skin cancer (including melanoma) \u2014 patient version",
       "url": "https://www.cancer.gov/types/skin"
     },
     "nci-bladder-cancer": {
@@ -402,11 +402,11 @@
       "url": "https://www.cancer.gov/types/liver"
     },
     "nci-kidney-cancer": {
-      "title": "NCI: Kidney (renal cell) cancer — patient version",
+      "title": "NCI: Kidney (renal cell) cancer \u2014 patient version",
       "url": "https://www.cancer.gov/types/kidney"
     },
     "nci-ovarian-cancer": {
-      "title": "NCI: Ovarian, fallopian tube, and primary peritoneal cancer — patient version",
+      "title": "NCI: Ovarian, fallopian tube, and primary peritoneal cancer \u2014 patient version",
       "url": "https://www.cancer.gov/types/ovarian"
     },
     "nci-uterine-cancer": {
@@ -414,7 +414,7 @@
       "url": "https://www.cancer.gov/types/uterine"
     },
     "nci-brain-tumors": {
-      "title": "NCI: Brain tumors — patient version",
+      "title": "NCI: Brain tumors \u2014 patient version",
       "url": "https://www.cancer.gov/types/brain"
     },
     "nhlbi-pulmonary-hypertension": {
@@ -1230,15 +1230,15 @@
       "url": "https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/refractive-errors"
     },
     "nci-lymphoma": {
-      "title": "NCI: Lymphoma—patient version",
+      "title": "NCI: Lymphoma\u2014patient version",
       "url": "https://www.cancer.gov/types/lymphoma"
     },
     "nci-leukemia": {
-      "title": "NCI: Leukemia—patient version",
+      "title": "NCI: Leukemia\u2014patient version",
       "url": "https://www.cancer.gov/types/leukemia"
     },
     "nci-laryngeal-cancer": {
-      "title": "NCI: Laryngeal cancer treatment (PDQ)—patient version",
+      "title": "NCI: Laryngeal cancer treatment (PDQ)\u2014patient version",
       "url": "https://www.cancer.gov/types/head-and-neck/patient/adult/laryngeal-treatment-pdq"
     },
     "cdc-pid": {
@@ -1880,6 +1880,18 @@
     "niddk-fecal-incontinence-causes": {
       "title": "NIDDK: Symptoms and causes of bowel control problems",
       "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/bowel-control-problems-fecal-incontinence/symptoms-causes"
+    },
+    "niddk-cirrhosis-facts": {
+      "title": "NIDDK: Definition and facts for cirrhosis",
+      "url": "https://www.niddk.nih.gov/health-information/liver-disease/cirrhosis/definition-facts"
+    },
+    "nci-child-cns-embryonal": {
+      "title": "NCI: Childhood central nervous system embryonal tumors treatment (PDQ)",
+      "url": "https://www.cancer.gov/types/brain/patient/child-cns-embryonal-treatment-pdq"
+    },
+    "mlp-taste-smell": {
+      "title": "MedlinePlus: Taste and smell disorders",
+      "url": "https://medlineplus.gov/tasteandsmelldisorders.html"
     }
   },
   "cards": {
@@ -11199,7 +11211,7 @@
     },
     "anatomy.testes": {
       "overview": "Two egg-shaped glands inside the scrotum, also called testicles. Each is about 5 cm long.",
-      "function": "Produce sperm and male hormones. Their position outside the abdomen keeps them about 3 °C cooler than the body, which sperm production needs.",
+      "function": "Produce sperm and male hormones. Their position outside the abdomen keeps them about 3 \u00b0C cooler than the body, which sperm production needs.",
       "related": [
         "anatomy.epididymis",
         "anatomy.vas-deferens",
@@ -13771,7 +13783,7 @@
     },
     "anatomy.scrotum": {
       "overview": "In males, the external sac that contains the testicles.",
-      "function": "Holds the testes outside the abdomen, which keeps them about 3 °C cooler than the body, as sperm production needs.",
+      "function": "Holds the testes outside the abdomen, which keeps them about 3 \u00b0C cooler than the body, as sperm production needs.",
       "related": [
         "anatomy.testes",
         "anatomy.penis"
@@ -19660,7 +19672,7 @@
   },
   "routes": {
     "heart-lung": {
-      "title": "Heart ↔ lungs",
+      "title": "Heart \u2194 lungs",
       "start": "vena-cava",
       "reference_ids": [
         "female",
@@ -20177,7 +20189,10 @@
         "anatomy.aorta"
       ],
       "display_on": [
-        "anatomy.aorta"
+        "anatomy.aorta",
+        "anatomy.aorta.ascending",
+        "anatomy.aorta.arch",
+        "anatomy.aorta.descending"
       ],
       "geometry_mode": "reference_location_only",
       "source_ids": [
@@ -20750,7 +20765,8 @@
       "display_on": [
         "anatomy.heart",
         "anatomy.heart.atrium.left",
-        "anatomy.heart.atrium.right"
+        "anatomy.heart.atrium.right",
+        "anatomy.heart.chambers"
       ],
       "geometry_mode": "reference_location_only",
       "source_ids": [
@@ -21028,7 +21044,8 @@
         "anatomy.rectum"
       ],
       "display_on": [
-        "anatomy.rectum"
+        "anatomy.rectum",
+        "anatomy.rectal-vessels"
       ],
       "geometry_mode": "reference_location_only",
       "source_ids": [
@@ -23016,7 +23033,8 @@
       "display_on": [
         "anatomy.heart",
         "anatomy.heart.ventricle.left",
-        "anatomy.heart.ventricle.right"
+        "anatomy.heart.ventricle.right",
+        "anatomy.heart.chambers"
       ],
       "geometry_mode": "reference_location_only",
       "source_ids": [
@@ -23732,7 +23750,10 @@
         "anatomy.aorta"
       ],
       "display_on": [
-        "anatomy.aorta"
+        "anatomy.aorta",
+        "anatomy.aorta.ascending",
+        "anatomy.aorta.arch",
+        "anatomy.aorta.descending"
       ],
       "geometry_mode": "reference_location_only",
       "source_ids": [
@@ -24227,7 +24248,9 @@
         "anatomy.nasal-bones"
       ],
       "display_on": [
-        "anatomy.nasal-bones"
+        "anatomy.nasal-bones",
+        "anatomy.maxillae",
+        "anatomy.nasal-cartilages"
       ],
       "geometry_mode": "reference_location_only",
       "source_ids": [
@@ -25145,7 +25168,8 @@
         "anatomy.heart"
       ],
       "display_on": [
-        "anatomy.heart"
+        "anatomy.heart",
+        "anatomy.heart.chambers"
       ],
       "geometry_mode": "reference_location_only",
       "source_ids": [
@@ -25168,7 +25192,8 @@
         "anatomy.renal-arteries"
       ],
       "display_on": [
-        "anatomy.renal-arteries"
+        "anatomy.renal-arteries",
+        "anatomy.kidney-hilum"
       ],
       "geometry_mode": "reference_location_only",
       "source_ids": [
@@ -25234,7 +25259,8 @@
         "anatomy.vena-cava.superior"
       ],
       "display_on": [
-        "anatomy.vena-cava.superior"
+        "anatomy.vena-cava.superior",
+        "anatomy.venae-cavae"
       ],
       "geometry_mode": "reference_location_only",
       "source_ids": [
@@ -25987,7 +26013,8 @@
         "anatomy.renal-medulla"
       ],
       "display_on": [
-        "anatomy.renal-medulla"
+        "anatomy.renal-medulla",
+        "anatomy.renal-pyramids"
       ],
       "geometry_mode": "reference_location_only",
       "source_ids": [
@@ -26168,6 +26195,91 @@
       "expert_review": "pending",
       "human_source_review": "pending",
       "not_depicted": "The anal sphincters and any muscle or nerve damage are not depicted."
+    },
+    "condition.collateral-ligament-injury": {
+      "title": "Collateral ligament injury (knee)",
+      "summary": "An injury to the medial or lateral collateral ligament, the most common problem affecting the knee joint. It is caused by a force applied to the side of the knee while the foot is on the ground: a sideways blow to a straightened knee, such as a rugby tackle, can rupture the medial collateral ligament and damage the medial meniscus, and when the ACL is also injured this is called the 'unhappy triad'. Knee ligaments can also tear when the knee is overextended or twisted.",
+      "location": "The medial collateral ligament runs from the inner side of the lower thigh bone to the top of the shin bone; the lateral collateral ligament runs from the outer side of the thigh bone to the head of the fibula. They steady the knee's hinge motion, preventing excessive sideways movement.",
+      "focus_id": "anatomy.mcl",
+      "related_anatomy": [
+        "anatomy.mcl",
+        "anatomy.lcl"
+      ],
+      "display_on": [
+        "anatomy.mcl",
+        "anatomy.lcl"
+      ],
+      "geometry_mode": "reference_location_only",
+      "source_ids": [
+        "tm-knee",
+        "niams-sports-injuries"
+      ],
+      "review_status": "draft",
+      "expert_review": "pending",
+      "human_source_review": "pending",
+      "not_depicted": "Ligament tears are not depicted."
+    },
+    "condition.pineoblastoma": {
+      "title": "Pineoblastoma",
+      "summary": "A fast-growing type of brain tumor that forms in or around the pineal gland, a tiny organ near the center of the brain.",
+      "location": "The pineal gland is a tiny organ in the center of the brain. It makes melatonin, which helps control the sleep cycle.",
+      "focus_id": "anatomy.pineal-gland",
+      "related_anatomy": [
+        "anatomy.pineal-gland"
+      ],
+      "display_on": [
+        "anatomy.pineal-gland"
+      ],
+      "geometry_mode": "reference_location_only",
+      "source_ids": [
+        "nci-child-cns-embryonal"
+      ],
+      "review_status": "draft",
+      "expert_review": "pending",
+      "human_source_review": "pending",
+      "not_depicted": "The tumor is not depicted."
+    },
+    "condition.portal-hypertension": {
+      "title": "Portal hypertension",
+      "summary": "High blood pressure in the portal vein. It occurs when scar tissue in the liver, from cirrhosis, slows the normal flow of blood.",
+      "location": "The portal vein is the large blood vessel that carries blood from the stomach, intestines, spleen, gallbladder and pancreas to the liver.",
+      "focus_id": "anatomy.portal-vein",
+      "related_anatomy": [
+        "anatomy.portal-vein"
+      ],
+      "display_on": [
+        "anatomy.portal-vein",
+        "anatomy.liver"
+      ],
+      "geometry_mode": "reference_location_only",
+      "source_ids": [
+        "niddk-cirrhosis-facts"
+      ],
+      "review_status": "draft",
+      "expert_review": "pending",
+      "human_source_review": "pending",
+      "not_depicted": "Raised pressure and liver scarring are not depicted."
+    },
+    "condition.smell-disorders": {
+      "title": "Smell disorders",
+      "summary": "People with smell disorders may lose their sense of smell, or things may smell different. Many illnesses and injuries can cause them, including colds and head injuries, and some drugs can also affect smell.",
+      "location": "The olfactory bulbs, on the bottom side of the brain above each nasal cavity, receive information about smells from the nose and send it on to the brain.",
+      "focus_id": "anatomy.olfactory-bulbs",
+      "related_anatomy": [
+        "anatomy.olfactory-bulbs"
+      ],
+      "display_on": [
+        "anatomy.olfactory-bulbs"
+      ],
+      "geometry_mode": "reference_location_only",
+      "source_ids": [
+        "mlp-taste-smell",
+        "nci-def-olfactory-bulb"
+      ],
+      "review_status": "draft",
+      "expert_review": "pending",
+      "human_source_review": "pending",
+      "not_depicted": "Changes to the sense of smell are not depicted."
     }
   },
   "assistant_checks": {
