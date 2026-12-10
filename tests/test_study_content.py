@@ -61,7 +61,7 @@ class StudyContentTests(unittest.TestCase):
     def test_conditions_are_sourced_reference_locations_with_explicit_associations(self):
         content = json.loads((ROOT / "content/study_content.json").read_text())
         catalogue = json.loads((ROOT / "content/sample_pack.json").read_text())
-        self.assertEqual(len(content["conditions"]), 281)
+        self.assertEqual(len(content["conditions"]), 282)
         for body in catalogue["bodies"]:
             available = {s["id"]: s for s in body["structures"]}
             offered = set()
@@ -103,7 +103,8 @@ class StudyContentTests(unittest.TestCase):
             # Revision 26 adds four to both: collateral ligament injury (MCL and LCL),
             # pineoblastoma, portal hypertension and smell disorders (olfactory bulbs). Revision 27
             # adds neck strain (levator scapulae and scalenes) and tongue disorders to both, and
-            # revision 28 vasculitis (aortic arch branches).
+            # revision 28 vasculitis (aortic arch branches). Revision 30's Charcot-Marie-Tooth
+            # disease needs the complete male's leg muscles.
             self.assertEqual(len(offered), 254 if body["id"] == "female" else 240)
             self.assertEqual("condition.bph" in offered, body["id"] == "male")
             self.assertEqual("condition.endometriosis" in offered, body["id"] == "female")

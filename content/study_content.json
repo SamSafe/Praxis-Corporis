@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "revision": "body-study-29-draft",
+  "revision": "body-study-30-draft",
   "review_status": "draft",
   "expert_review": "pending",
   "scope": "Private draft explanations covering the chest, abdomen, pelvis, brain, eyes, knees and skin, including selected vessels, kidney interior, intestines, airways, bone tissue, the lymphatic system, deep brain nuclei and the vertebral regions. General anatomy is separate from completeness and accuracy of the supplied source meshes. No source illustrations or video are reused.",
@@ -1924,6 +1924,10 @@
     "nci-nsclc-treatment": {
       "title": "NCI: Non-small cell lung cancer treatment (PDQ)",
       "url": "https://www.cancer.gov/types/lung/patient/non-small-cell-lung-treatment-pdq"
+    },
+    "mlp-cmt": {
+      "title": "MedlinePlus: Charcot-Marie-Tooth disease",
+      "url": "https://medlineplus.gov/charcotmarietoothdisease.html"
     }
   },
   "cards": {
@@ -23413,7 +23417,7 @@
     },
     "condition.sciatica": {
       "title": "Sciatica",
-      "summary": "Pain, weakness, numbness or tingling from a problem with the sciatic nerve, the largest nerve in the body. It can start in the lower back and extend down the leg to the calf, foot or toes, usually on one side. Causes include a ruptured disk and spinal stenosis; in many cases no cause is found.",
+      "summary": "Pain, weakness, numbness or tingling from a problem with the sciatic nerve, the largest nerve in the body. It can start in the lower back and extend down the leg to the calf, foot or toes, usually on one side. Causes include a ruptured disk and spinal stenosis; in many cases no cause is found. The sciatic nerve controls muscles in the back of the knee and lower leg.",
       "location": "The sciatic nerve starts in the lower back, near the lumbar vertebrae.",
       "focus_id": "anatomy.lumbar-vertebrae",
       "related_anatomy": [
@@ -23422,7 +23426,9 @@
       "display_on": [
         "anatomy.lumbar-vertebrae",
         "anatomy.intervertebral-disks",
-        "anatomy.vertebral-column"
+        "anatomy.vertebral-column",
+        "anatomy.deep-calf-muscles",
+        "anatomy.plantaris"
       ],
       "geometry_mode": "reference_location_only",
       "source_ids": [
@@ -25755,7 +25761,8 @@
       ],
       "display_on": [
         "anatomy.soft-palate",
-        "anatomy.pharynx-muscles"
+        "anatomy.pharynx-muscles",
+        "anatomy.lingual-tonsils"
       ],
       "geometry_mode": "reference_location_only",
       "source_ids": [
@@ -26410,6 +26417,35 @@
       "expert_review": "pending",
       "human_source_review": "pending",
       "not_depicted": "Inflammation is not depicted."
+    },
+    "condition.charcot-marie-tooth": {
+      "title": "Charcot-Marie-Tooth disease",
+      "summary": "A group of genetic nerve disorders that affect the peripheral nerves, which carry movement and sensation signals between the brain and spinal cord and the rest of the body. Symptoms usually start around the teen years. Foot problems such as high arches or hammertoes can be early symptoms; as it progresses the lower legs may weaken, and later the hands. It can be so mild that people do not realize they have it, or severe enough to make them weak.",
+      "location": "The muscles of each lower leg lie in front, side and back compartments; in front, the tibialis anterior lifts the foot upward.",
+      "focus_id": "anatomy.tibialis-anterior",
+      "related_anatomy": [
+        "anatomy.tibialis-anterior"
+      ],
+      "display_on": [
+        "anatomy.tibialis-anterior",
+        "anatomy.anterior-leg-muscles",
+        "anatomy.fibularis-muscles",
+        "anatomy.deep-calf-muscles",
+        "anatomy.calf-muscles",
+        "anatomy.hand-muscles"
+      ],
+      "geometry_mode": "reference_location_only",
+      "source_ids": [
+        "mlp-cmt",
+        "tma-anterior-leg",
+        "tma-lateral-leg",
+        "tma-posterior-leg",
+        "seer-lower-muscles"
+      ],
+      "review_status": "draft",
+      "expert_review": "pending",
+      "human_source_review": "pending",
+      "not_depicted": "Nerve damage is not depicted."
     }
   },
   "assistant_checks": {

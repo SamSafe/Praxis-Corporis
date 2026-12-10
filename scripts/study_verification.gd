@@ -2143,7 +2143,7 @@ static func verify_conditions(viewer: Control, rendered: bool) -> bool:
 	large.text_scale = 1.3
 	viewer.apply_preferences(large)
 	viewer.get_window().size = Vector2i(1100, 720)
-	var valid: bool = viewer.study_content.data.get("conditions", {}).size() == 281
+	var valid: bool = viewer.study_content.data.get("conditions", {}).size() == 282
 	var available: Array[String] = []
 	for id in viewer.study_content.data.conditions:
 		if viewer.study_content.condition_available(id, viewer.model.structures):
