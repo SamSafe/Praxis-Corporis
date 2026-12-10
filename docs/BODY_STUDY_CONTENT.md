@@ -26,6 +26,8 @@ and 274 conditions.
 10 more cards and adds 4 conditions, for 278 conditions.
 [Revision 27](#revision-27-conditions-for-muscle-cards) covers 16 muscle cards and adds 2
 conditions, for 280.
+[Revision 28](#revision-28-conditions-for-vessel-cards) covers 5 vessel cards and adds
+vasculitis, for 281.
 
 **Everything here is a private draft.** Every record keeps `review_status: draft`
 with human source review and expert review pending, and the app labels it that
@@ -1019,6 +1021,39 @@ Added 2026-12-09 as `body-study-27-draft`. Of the 78 cards still without a condi
 - **Still without conditions:** 62 cards, 22 of them muscles (mainly gluteal, hip,
   leg, chest-wall and hyoid muscles).
 - **Totals:** 278 cards, 280 conditions, one route, 474 sources.
+
+## Revision 28: conditions for vessel cards
+
+Added 2026-12-09 as `body-study-28-draft`. Of the 62 cards still without a condition, 16
+were vessel cards. This revision covers 5 of them; no card text changed.
+
+- **Existing conditions on more cards.** Three summaries gain one sentence each from a
+  newly cited page, which changes those medical claims:
+  - kidney cancer on the renal veins: renal cell cancer can spread to blood vessels
+    in or near the kidney, the renal vein or vena cava (NCI renal cell cancer
+    treatment page);
+  - deep vein thrombosis on the arm veins: DVTs can also occur in the arms,
+    especially with a large intravenous central line in the vein (NHLBI venous
+    thromboembolism page);
+  - uterine fibroids on the uterine vessels: uterine artery embolization blocks blood
+    flow to the fibroids through the arteries that supply the uterus, so they shrink
+    (NICHD other treatments page);
+  - carotid artery disease, unchanged, on the aortic arch branches, which include the
+    left common carotid artery.
+- **New condition:** vasculitis, from the NHLBI vasculitis page, on the aortic arch
+  branches, subclavian arteries and aorta. The page says Takayasu arteritis most often
+  affects the aorta and its branches and giant cell arteritis mostly affects the aorta
+  and its major branches. Every adult body offers it: 254 female and 240 male
+  conditions (253 and 239 before).
+- **Not linked:**
+  - the pulmonary veins to atrial fibrillation or pulmonary hypertension: the NHLBI
+    pages don't mention them;
+  - the iliac arteries to peripheral artery disease: the NHLBI pages name no artery;
+  - the renal veins to nephrotic syndrome: the NIDDK page mentions blood clots but not
+    the renal vein.
+- **Still without conditions:** 57 cards, 11 of them vessels (pulmonary, cardiac,
+  abdominal, neck and pelvic vessels).
+- **Totals:** 278 cards, 281 conditions, one route, 478 sources.
 
 ## Deliberate limits
 
