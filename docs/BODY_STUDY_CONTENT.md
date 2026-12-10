@@ -31,6 +31,8 @@ vasculitis, for 281.
 [Revision 29](#revision-29-four-more-cards-show-conditions) shows existing conditions on 4
 more cards, and [revision 30](#revision-30-charcot-marie-tooth-disease-and-leg-muscle-links)
 adds Charcot-Marie-Tooth disease, for 282.
+[Revision 31](#revision-31-cancers-on-the-hepatic-arteries-and-celiac-trunk) shows three
+cancers on the hepatic arteries and celiac trunk.
 
 **Everything here is a private draft.** Every record keeps `review_status: draft`
 with human source review and expert review pending, and the app labels it that
@@ -1112,6 +1114,30 @@ Added 2026-12-09 as `body-study-30-draft`. No card text changed.
     vision.
 - **Still without conditions:** 47 cards.
 - **Totals:** 278 cards, 282 conditions, one route, 481 sources.
+
+## Revision 31: cancers on the hepatic arteries and celiac trunk
+
+Added 2026-12-09 as `body-study-31-draft`. No new conditions and no card text changed;
+the bodies offer the same conditions as before. Each condition gains one sentence from a
+newly cited NCI page, which changes its medical claims:
+
+- **Liver cancer** on the hepatic arteries: the liver receives blood from the hepatic
+  portal vein and the hepatic artery, the tumor usually gets its blood from the hepatic
+  artery, and embolization therapy blocks or decreases flow through it (NCI adult
+  primary liver cancer treatment page).
+- **Pancreatic cancer** on the celiac trunk and hepatic arteries: stage III cancer has
+  spread to major blood vessels near the pancreas, such as the portal vein, common
+  hepatic artery, celiac axis and superior mesenteric artery (NCI pancreatic cancer
+  stages page; the vessels are named in the caption of its stage III figure).
+- **Gallbladder cancer** on the hepatic arteries: in stage IVA it has spread to the
+  portal vein or hepatic artery, or to two or more organs or structures other than the
+  liver (NCI gallbladder cancer stages page).
+- **Not linked:** the cystic vessels (no NCI page names them), the iliac arteries to
+  aortic aneurysm (the NHLBI pages don't mention them) and the renal calyces and
+  papillae (not checked: the medullary sponge kidney page was requested at a wrong
+  address).
+- **Still without conditions:** 45 cards.
+- **Totals:** 278 cards, 282 conditions, one route, 484 sources.
 
 ## Deliberate limits
 
