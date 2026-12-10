@@ -24,6 +24,8 @@ adds 9 cards for vessels, nerves, neck, nose and wrist and 3 conditions, for 278
 and 274 conditions.
 [Revision 26](#revision-26-conditions-for-parts-that-had-none) links existing conditions to
 10 more cards and adds 4 conditions, for 278 conditions.
+[Revision 27](#revision-27-conditions-for-muscle-cards) covers 16 muscle cards and adds 2
+conditions, for 280.
 
 **Everything here is a private draft.** Every record keeps `review_status: draft`
 with human source review and expert review pending, and the app labels it that
@@ -980,6 +982,43 @@ condition shown on them. This revision covers 15 of them; no card text changed.
 - **Review packet:** not regenerated. It needs a verified Windows build report, so the
   packet still covers build `f658430` (revision 25).
 - **Totals:** 278 cards, 278 conditions, one route, 472 sources.
+
+## Revision 27: conditions for muscle cards
+
+Added 2026-12-09 as `body-study-27-draft`. Of the 78 cards still without a condition,
+39 were muscle cards. This revision covers 16 of them; no card text changed.
+
+- **Existing conditions on more cards (13 links):**
+  - muscle cramps, which its MedlinePlus page says happen most often in the thighs,
+    feet, hands, arms and abdomen, on the biceps, triceps, anterior arm muscles,
+    sartorius and pectineus;
+  - muscle strain ("back and hamstring muscle strains are common") on the deep back
+    muscles, latissimus dorsi, trapezius and rhomboids;
+  - back pain, whose location text includes the spine's muscles, on the deep back
+    muscles;
+  - muscular dystrophy on the deltoids, biceps and triceps. Its summary gains one
+    sentence from its MedlinePlus page: facioscapulohumeral muscular dystrophy often
+    starts in the teenage years and at first affects the muscles of the face, shoulders
+    and upper arms. This changes a medical claim.
+- **New conditions (2), each checked against its page on 2026-12-09:**
+  - neck strain (whiplash), from the MedlinePlus neck injuries page, on the levator
+    scapulae, scalenes, sternocleidomastoid, suboccipital and prevertebral muscles. The
+    page names no neck muscle, so the location text comes from the cards'
+    TeachMeAnatomy pages;
+  - tongue disorders, from the MedlinePlus tongue disorders page, on the tongue and the
+    extrinsic tongue muscles.
+- **Bodies:** both new conditions need only parts the female and male bodies have, so
+  they offer 253 female and 239 male conditions (251 and 237 before).
+- **Not linked:**
+  - thoracic outlet syndrome on the scalenes: its page names only "the muscles of your
+    neck and shoulder";
+  - torticollis on the sternocleidomastoid: its text names no specific muscle;
+  - the NINDS foot drop page refused automated access, so nothing was added for the
+    front leg muscles. The MedlinePlus hip and shoulder pages name no gluteal, biceps
+    or deltoid problem.
+- **Still without conditions:** 62 cards, 23 of them muscles (mainly gluteal, hip,
+  leg, chest-wall and hyoid muscles).
+- **Totals:** 278 cards, 280 conditions, one route, 474 sources.
 
 ## Deliberate limits
 
