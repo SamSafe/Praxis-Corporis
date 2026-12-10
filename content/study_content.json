@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "revision": "body-study-26-draft",
+  "revision": "body-study-27-draft",
   "review_status": "draft",
   "expert_review": "pending",
   "scope": "Private draft explanations covering the chest, abdomen, pelvis, brain, eyes, knees and skin, including selected vessels, kidney interior, intestines, airways, bone tissue, the lymphatic system, deep brain nuclei and the vertebral regions. General anatomy is separate from completeness and accuracy of the supplied source meshes. No source illustrations or video are reused.",
@@ -1892,6 +1892,14 @@
     "mlp-taste-smell": {
       "title": "MedlinePlus: Taste and smell disorders",
       "url": "https://medlineplus.gov/tasteandsmelldisorders.html"
+    },
+    "mlp-neck": {
+      "title": "MedlinePlus: Neck injuries and disorders",
+      "url": "https://medlineplus.gov/neckinjuriesanddisorders.html"
+    },
+    "mlp-tongue": {
+      "title": "MedlinePlus: Tongue disorders",
+      "url": "https://medlineplus.gov/tonguedisorders.html"
     }
   },
   "cards": {
@@ -22332,7 +22340,8 @@
       ],
       "display_on": [
         "anatomy.vertebral-column",
-        "anatomy.intervertebral-disks"
+        "anatomy.intervertebral-disks",
+        "anatomy.deep-back-muscles"
       ],
       "geometry_mode": "reference_location_only",
       "source_ids": [
@@ -22552,7 +22561,11 @@
       "display_on": [
         "anatomy.hamstrings",
         "anatomy.calf-muscles",
-        "anatomy.quadriceps"
+        "anatomy.quadriceps",
+        "anatomy.deep-back-muscles",
+        "anatomy.latissimus-dorsi",
+        "anatomy.trapezius",
+        "anatomy.rhomboids"
       ],
       "geometry_mode": "reference_location_only",
       "source_ids": [
@@ -24507,7 +24520,12 @@
         "anatomy.quadriceps",
         "anatomy.hip-adductors",
         "anatomy.foot-muscles",
-        "anatomy.hand-muscles"
+        "anatomy.hand-muscles",
+        "anatomy.biceps-brachii",
+        "anatomy.triceps-brachii",
+        "anatomy.anterior-arm-muscles",
+        "anatomy.sartorius",
+        "anatomy.pectineus"
       ],
       "geometry_mode": "reference_location_only",
       "source_ids": [
@@ -24630,14 +24648,17 @@
     },
     "condition.muscular-dystrophy": {
       "title": "Muscular dystrophy",
-      "summary": "A group of more than 30 inherited diseases in which skeletal muscle weakness worsens over time, caused by gene changes in proteins that protect muscle. Types include Duchenne, the most common in childhood, Becker and facioscapulohumeral; some also affect the heart.",
+      "summary": "A group of more than 30 inherited diseases in which skeletal muscle weakness worsens over time, caused by gene changes in proteins that protect muscle. Types include Duchenne, the most common in childhood, Becker and facioscapulohumeral; some also affect the heart. Facioscapulohumeral muscular dystrophy often starts in the teenage years and at first affects the muscles of the face, shoulders and upper arms.",
       "location": "Skeletal muscles such as the quadriceps of the thigh move the body.",
       "focus_id": "anatomy.quadriceps",
       "related_anatomy": [
         "anatomy.quadriceps"
       ],
       "display_on": [
-        "anatomy.quadriceps"
+        "anatomy.quadriceps",
+        "anatomy.deltoids",
+        "anatomy.biceps-brachii",
+        "anatomy.triceps-brachii"
       ],
       "geometry_mode": "reference_location_only",
       "source_ids": [
@@ -26280,6 +26301,55 @@
       "expert_review": "pending",
       "human_source_review": "pending",
       "not_depicted": "Changes to the sense of smell are not depicted."
+    },
+    "condition.neck-strain": {
+      "title": "Neck strain (whiplash)",
+      "summary": "Muscle strain or tension often causes neck pain. Whiplash, a soft tissue injury to the neck, is also called neck sprain or strain. Any part of the neck, including its muscles, bones, joints, tendons, ligaments and nerves, can cause neck problems.",
+      "location": "The neck's muscles include the scalenes on each side, which run from the cervical vertebrae to the first and second ribs, and the levator scapulae at its back and side, which runs from the upper cervical vertebrae to the shoulder blade.",
+      "focus_id": "anatomy.levator-scapulae",
+      "related_anatomy": [
+        "anatomy.levator-scapulae",
+        "anatomy.scalenes"
+      ],
+      "display_on": [
+        "anatomy.levator-scapulae",
+        "anatomy.scalenes",
+        "anatomy.sternocleidomastoid",
+        "anatomy.suboccipital-muscles",
+        "anatomy.prevertebral-muscles"
+      ],
+      "geometry_mode": "reference_location_only",
+      "source_ids": [
+        "mlp-neck",
+        "tma-scalenes",
+        "tma-superficial-back"
+      ],
+      "review_status": "draft",
+      "expert_review": "pending",
+      "human_source_review": "pending",
+      "not_depicted": "Muscle injury is not depicted."
+    },
+    "condition.tongue-disorders": {
+      "title": "Tongue disorders",
+      "summary": "The tongue helps you taste, swallow and chew, and you use it to speak. Its problems include abnormal movement or difficulty moving it. They have many different causes, and treatment depends on the underlying problem.",
+      "location": "The tongue is made up of many muscles. Its extrinsic muscles run to it from the mandible, the hyoid bone and the skull, and move it as a whole.",
+      "focus_id": "anatomy.tongue",
+      "related_anatomy": [
+        "anatomy.tongue"
+      ],
+      "display_on": [
+        "anatomy.tongue",
+        "anatomy.tongue-muscles"
+      ],
+      "geometry_mode": "reference_location_only",
+      "source_ids": [
+        "mlp-tongue",
+        "tma-tongue-muscles"
+      ],
+      "review_status": "draft",
+      "expert_review": "pending",
+      "human_source_review": "pending",
+      "not_depicted": "Movement problems are not depicted."
     }
   },
   "assistant_checks": {
