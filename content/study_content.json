@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "revision": "body-study-28-draft",
+  "revision": "body-study-29-draft",
   "review_status": "draft",
   "expert_review": "pending",
   "scope": "Private draft explanations covering the chest, abdomen, pelvis, brain, eyes, knees and skin, including selected vessels, kidney interior, intestines, airways, bone tissue, the lymphatic system, deep brain nuclei and the vertebral regions. General anatomy is separate from completeness and accuracy of the supplied source meshes. No source illustrations or video are reused.",
@@ -1916,6 +1916,14 @@
     "nhlbi-vasculitis": {
       "title": "NHLBI: Vasculitis",
       "url": "https://www.nhlbi.nih.gov/health/vasculitis"
+    },
+    "nci-ovarian-treatment": {
+      "title": "NCI: Ovarian epithelial, fallopian tube and primary peritoneal cancer treatment (PDQ)",
+      "url": "https://www.cancer.gov/types/ovarian/patient/ovarian-epithelial-treatment-pdq"
+    },
+    "nci-nsclc-treatment": {
+      "title": "NCI: Non-small cell lung cancer treatment (PDQ)",
+      "url": "https://www.cancer.gov/types/lung/patient/non-small-cell-lung-treatment-pdq"
     }
   },
   "cards": {
@@ -20828,7 +20836,7 @@
     },
     "condition.lung-cancer": {
       "title": "Lung cancer",
-      "summary": "Lung cancer has two main types: non-small cell lung cancer and small cell lung cancer. Smoking causes most lung cancers, but nonsmokers can also develop it.",
+      "summary": "Lung cancer has two main types: non-small cell lung cancer and small cell lung cancer. Smoking causes most lung cancers, but nonsmokers can also develop it. Non-small cell lung cancer is staged partly by how far it has spread along the airways, for example into a main bronchus or to the carina.",
       "location": "The right lung has three lobes and the left lung two.",
       "focus_id": "anatomy.lungs",
       "related_anatomy": [
@@ -20839,12 +20847,14 @@
         "anatomy.lung.left",
         "anatomy.lung.right",
         "anatomy.lung.right.lobes",
-        "anatomy.lung.left.lobes"
+        "anatomy.lung.left.lobes",
+        "anatomy.carina"
       ],
       "geometry_mode": "reference_location_only",
       "source_ids": [
         "nci-lung-cancer",
-        "seer-bronchi"
+        "seer-bronchi",
+        "nci-nsclc-treatment"
       ],
       "review_status": "draft",
       "expert_review": "pending",
@@ -20934,7 +20944,8 @@
         "anatomy.small-intestine",
         "anatomy.ileum",
         "anatomy.colon",
-        "anatomy.cecum"
+        "anatomy.cecum",
+        "anatomy.ileocecal-valve"
       ],
       "geometry_mode": "reference_location_only",
       "source_ids": [
@@ -21384,7 +21395,8 @@
         "anatomy.spongy-bone",
         "anatomy.compact-bone",
         "anatomy.vertebral-column",
-        "anatomy.lumbar-vertebrae"
+        "anatomy.lumbar-vertebrae",
+        "anatomy.thoracic-vertebrae"
       ],
       "geometry_mode": "reference_location_only",
       "source_ids": [
@@ -21470,7 +21482,7 @@
     },
     "condition.ovarian-cancer": {
       "title": "Ovarian cancer",
-      "summary": "Ovarian epithelial cancer, Fallopian tube cancer and primary peritoneal cancer form in the same kind of tissue and are treated the same way. These cancers are often advanced when diagnosed.",
+      "summary": "Ovarian epithelial cancer, Fallopian tube cancer and primary peritoneal cancer form in the same kind of tissue and are treated the same way. These cancers are often advanced when diagnosed. Cancer sometimes begins at the end of the fallopian tube near the ovary and spreads to the ovary.",
       "location": "The ovaries lie one on each side of the uterus, in the side walls of the pelvic cavity.",
       "focus_id": "anatomy.ovaries",
       "related_anatomy": [
@@ -21480,12 +21492,14 @@
       "display_on": [
         "anatomy.ovaries",
         "anatomy.fallopian-tubes",
-        "anatomy.ovarian-ligaments"
+        "anatomy.ovarian-ligaments",
+        "anatomy.tube-infundibulum"
       ],
       "geometry_mode": "reference_location_only",
       "source_ids": [
         "nci-ovarian-cancer",
-        "seer-ovaries"
+        "seer-ovaries",
+        "nci-ovarian-treatment"
       ],
       "review_status": "draft",
       "expert_review": "pending",
