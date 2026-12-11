@@ -48,8 +48,10 @@ The associations and reference targets are explicit records in the content file.
 
 Open a condition to read its summary, anatomical location, depiction limits and
 sources. Reading or closing the text preserves the current exploration.
-**Inspect reference anatomy** reveals the supplied valve using the existing
-inspection tools. **Return to context** restores body context; **Back** can also
+**Show affected anatomy** tints every structure the condition names (the valve, its
+heart and chamber), selects the valve, frames them from the front and fades the rest of
+the body; **Clear** in its banner removes the tint. **Inspect reference anatomy**
+reveals the supplied valve using the existing inspection tools. **Return to context** restores body context; **Back** can also
 recover an earlier isolated view. Source visibility/displacement edits remain intact.
 
 The supplied meshes are unreviewed reference anatomy. These examples provide no

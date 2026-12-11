@@ -349,10 +349,22 @@ body whose title contains every word of the query, after the supplied records an
 any text-only study cards: for example `aortic stenosis`, `asthma` or
 `ovarian cyst`. Each row reads *Condition* and names its reference anatomy.
 Choosing one opens the condition's draft text and sources without changing the
-view; **Inspect reference anatomy** then isolates its supplied reference location.
+view; **Show affected anatomy** then tints every structure the condition names in
+this body (see below), and **Inspect reference anatomy** isolates its supplied
+reference location.
 Conditions whose anatomy the current body lacks are not listed, so `prostate` finds
 prostate conditions on the male body only. Condition titles are not aliases for
 anatomy, and the result count includes them.
+
+**Affected anatomy.** **Show affected anatomy** in a condition's text tints, in teal,
+every structure with geometry that the condition's record names: its related anatomy and
+the cards it shows on, both sides of a paired card. Its focus is selected (in the warm
+selection colour), the camera starts from the front of the body and frames them all, and
+all other anatomy is drawn faded around them. A banner names the condition, counts the
+parts and repeats that these are reference locations with no disease changes depicted.
+The tint is display only: it is not saved, and **Clear**, selecting anatomy outside the
+tint, Inspect alone, Whole body, the chest views, Back/Forward and changing body all
+remove it. `tests\condition_highlight_smoke.gd` checks this.
 
 Results show the display label and source name on separate lines. Repeated labels
 remain distinct records; their original left/right names or file IDs stay visible.

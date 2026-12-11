@@ -57,7 +57,8 @@ detail and no invented connections or hidden missing content.
 
 ## Stage 4 — Conditions and injury exploration
 
-- Related-condition lists and affected-structure highlights.
+- Related-condition lists and affected-structure highlights (both in the prototype:
+  Show affected anatomy tints a condition's named structures, display only).
 - An initial authored condition set, selected comparisons, and a supported injury scenario.
 - Clear normal/condition state, sources, review evidence, and reset.
 - Content-version handling, correction process, and scenario capability validation.
