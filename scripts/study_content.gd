@@ -360,6 +360,24 @@ func condition_focus(id: String, structures: Dictionary) -> String:
 	return stand_in(focus, structures) if unmodelled(focus, structures) else structure_id(focus, structures)
 
 
+## Every structure with geometry in the loaded body that a condition names, its focus
+## first: the related anatomy, then the cards it shows on, each in mapping order (both
+## sides of a paired card). Display only; nothing is inferred beyond the explicit lists.
+func condition_structures(id: String, structures: Dictionary) -> Array[String]:
+	var result: Array[String] = []
+	var record := condition(id)
+	if record.is_empty():
+		return result
+	var focus := condition_focus(id, structures)
+	if not focus.is_empty() and not structures[focus].get("mesh_nodes", []).is_empty():
+		result.append(focus)
+	for anatomy in record.related_anatomy + record.display_on:
+		for structure in structure_ids(str(anatomy), structures):
+			if not result.has(structure) and not structures[structure].get("mesh_nodes", []).is_empty():
+				result.append(structure)
+	return result
+
+
 func condition_text(id: String, structures: Dictionary = {}) -> String:
 	var record := condition(id)
 	if record.is_empty():

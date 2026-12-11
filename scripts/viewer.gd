@@ -79,6 +79,10 @@ var return_button: Button
 var inspection_banner: HBoxContainer
 var inspection_note: Label
 var inspection_return: Dictionary = {}
+var related_banner: HBoxContainer
+var related_note: Label
+var related_clear: Button
+var related_condition := "" # Condition whose structures are tinted; display only.
 var parts_section: VBoxContainer
 var parts_heading: Label
 var parts_tree: Tree
@@ -1475,6 +1479,17 @@ func build_stage(columns: Container) -> void:
 	return_button.theme_type_variation = "PrimaryButton"
 	inspection_banner.visible = false
 	center.add_child(banner(inspection_banner))
+	related_banner = HBoxContainer.new()
+	related_banner.add_theme_constant_override("separation", 12)
+	related_note = make_label("", 14, UI_TEXT)
+	related_note.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+	related_note.size_flags_vertical = Control.SIZE_SHRINK_CENTER
+	related_note.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
+	related_banner.add_child(related_note)
+	related_clear = make_button("Clear", clear_affected_anatomy, related_banner, "Stop showing this condition's anatomy; the selection and camera stay.")
+	related_clear.theme_type_variation = "GhostButton"
+	related_banner.visible = false
+	center.add_child(banner(related_banner))
 	var frame := PanelContainer.new()
 	frame.theme_type_variation = "Stage"
 	frame.size_flags_vertical = Control.SIZE_EXPAND_FILL
@@ -2201,6 +2216,8 @@ func select_structure(id: String, remember: bool = true) -> void:
 	if loading or not model.structures.has(id):
 		return
 	var previous := current_view()
+	if not related_condition.is_empty() and not model.related_ids.has(id):
+		clear_affected_anatomy()
 	anatomy_labels.set_selection(id)
 	if not model.isolated_id.is_empty():
 		if not model.set_isolation(id):
@@ -2436,6 +2453,7 @@ func current_view() -> Dictionary:
 
 
 func apply_view(view: Dictionary) -> void:
+	clear_affected_anatomy()
 	inspection_return = view.get("inspection_return", {}).duplicate(true)
 	anatomy_labels.context_id = view.label_context
 	model.set_isolation(view.get("isolation", ""))
@@ -3024,6 +3042,15 @@ func refresh_details() -> void:
 		cuts_menu.disabled = loading or available_cuts().is_empty()
 	if inspect_button:
 		inspect_button.disabled = loading or not selected or model.isolated_id == model.selected_id or model.structures[model.selected_id].mesh_nodes.is_empty()
+	if related_banner:
+		# A body change clears the model's tint; forget its condition with it.
+		if loading or model.related_ids.is_empty():
+			related_condition = ""
+		related_banner.visible = not related_condition.is_empty() and not model.related_ids.is_empty()
+		if related_banner.visible:
+			var count: int = model.related_ids.size()
+			related_note.text = "%s · %d %s highlighted · reference locations only, disease changes not depicted · draft" % [
+				str(study_content.condition(related_condition).title), count, "part" if count == 1 else "parts"]
 	if inspection_banner:
 		inspection_banner.visible = isolated
 		return_button.disabled = loading
@@ -3276,14 +3303,20 @@ func show_condition(id: String) -> Window:
 	dialog.theme = theme
 	dialog.title = str(record.title) + " · draft learning text"
 	dialog.message = study_content.condition_text(id, model.structures)
+	if not study_content.condition_structures(id, model.structures).is_empty():
+		var affected := dialog.add_button("Show affected anatomy", false, "affected")
+		affected.theme_type_variation = "PrimaryButton"
 	if not study_content.condition_focus(id, model.structures).is_empty():
 		dialog.add_button("Inspect reference anatomy", false, "reference")
 	dialog.custom_action.connect(func(action: StringName):
-		if action != "reference":
+		if action != "reference" and action != "affected":
 			return
 		if not loading and str(model.body.get("id", "")) == reference_id and study_content.condition_available(id, model.structures):
-			inspect_alone(study_content.condition_focus(id, model.structures))
-			status.text = "Reference location for %s · pathological changes are not depicted" % str(record.title)
+			if action == "affected":
+				show_affected_anatomy(id)
+			else:
+				inspect_alone(study_content.condition_focus(id, model.structures))
+				status.text = "Reference location for %s · pathological changes are not depicted" % str(record.title)
 		dialog.hide()
 		dialog.queue_free()
 		scene_container.grab_focus())
@@ -3291,6 +3324,49 @@ func show_condition(id: String) -> Window:
 	scale_text(dialog)
 	dialog.open(Vector2i(760, 540))
 	return dialog
+
+
+## Tint every structure a condition names in this body, select its focus and frame them
+## all. Display only: the tint is not saved and clears with the next unrelated selection,
+## view change or body. Returns false when the body has none of them.
+func show_affected_anatomy(id: String) -> bool:
+	if loading or not study_content.condition_available(id, model.structures):
+		return false
+	var ids := study_content.condition_structures(id, model.structures)
+	if ids.is_empty():
+		return false
+	var previous := current_view()
+	leave_move_mode()
+	end_isolation()
+	# Start from the front of the body; selecting the focus turns from there only if it
+	# is out of sight.
+	var anterior: Vector3 = (orientation.frame if orientation else {}).get("anterior", Vector3.BACK)
+	orbit.yaw = atan2(anterior.x, anterior.z)
+	orbit.pitch = clampf(asin(clampf(anterior.y, -1.0, 1.0)), -1.45, 1.45)
+	# Tint first, so the camera plan sees the ghosted context and only turns when a
+	# tinted structure blocks the focus.
+	related_condition = id
+	model.set_related(ids)
+	if ids[0] != model.selected_id:
+		select_structure(ids[0], false)
+	else:
+		show_covered_selection()
+	var bounds: AABB = model.bounds_for(ids[0])
+	for structure in ids:
+		bounds = bounds.merge(model.bounds_for(structure))
+	orbit.focus(bounds)
+	remember_view(previous)
+	refresh_details()
+	status.text = "Affected anatomy for %s · reference locations only; disease changes are not depicted" % str(study_content.condition(id).title)
+	return true
+
+
+func clear_affected_anatomy() -> void:
+	if related_condition.is_empty() and model.related_ids.is_empty():
+		return
+	related_condition = ""
+	model.set_related([] as Array[String])
+	refresh_details()
 
 
 func source_record_text() -> String:
@@ -3394,6 +3470,7 @@ func inspect_alone(id: String = "") -> void:
 	if loading or not model.structures.has(target) or model.structures[target].mesh_nodes.is_empty():
 		return
 	var previous := current_view()
+	clear_affected_anatomy()
 	if model.isolated_id.is_empty():
 		inspection_return = camera_view()
 	leave_move_mode()
@@ -3406,6 +3483,7 @@ func inspect_alone(id: String = "") -> void:
 
 
 func end_isolation() -> void:
+	clear_affected_anatomy()
 	inspection_return = {}
 	if not model.isolated_id.is_empty():
 		model.set_isolation("")

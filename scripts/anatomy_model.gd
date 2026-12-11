@@ -36,6 +36,10 @@ var node_labels: Dictionary = {} # Source node index -> structure label, built o
 var selected_id := ""
 var isolated_id := ""
 var isolated_meshes: Dictionary = {}
+# Structures a condition names, tinted apart from the selection. Display only: never saved,
+# never in undo history, and cleared with the body.
+var related_ids: Array[String] = []
+var related_meshes: Dictionary = {}
 var undo_stack: Array[Dictionary] = []
 var redo_stack: Array[Dictionary] = []
 var original_ghosts: Dictionary = {}
@@ -509,6 +513,8 @@ func clear_body() -> void:
 	selected_id = ""
 	isolated_id = ""
 	isolated_meshes.clear()
+	related_ids.clear()
+	related_meshes.clear()
 	body = {}
 	appearance_changed.emit()
 
@@ -548,11 +554,28 @@ func set_isolation(id: String) -> bool:
 	return true
 
 
+## Tint these structures as related to the selection (empty clears the tint); all other
+## visible anatomy is drawn faded around them.
+func set_related(ids: Array[String]) -> void:
+	related_ids.clear()
+	related_meshes.clear()
+	for id in ids:
+		if structures.has(id):
+			related_ids.append(id)
+			for index in structures[id].mesh_nodes:
+				related_meshes[int(index)] = true
+	reveal_cache_id = "<unset>"
+	refresh_appearance()
+
+
 func effective_visibility(index: int) -> String:
 	# A temporary view mask reveals a supplied selection without editing inspection
 	# states. Baseline geometry, saved displacements and undo history are untouched.
 	if not isolated_id.is_empty():
 		return "visible" if isolated_meshes.has(index) else "hidden"
+	# While a condition's structures are tinted, everything else is drawn faded as context.
+	if not related_meshes.is_empty() and states[index].visibility == "visible" and not related_meshes.has(index):
+		return "faded"
 	# While a part is selected, the layers in front of it are drawn faded (and so
 	# become click-through) so it can be seen: the skin and breasts for any internal
 	# part, and also muscle, bone, ligament and cartilage when the selection is an organ,
@@ -575,15 +598,26 @@ func revealed_layers() -> Dictionary:
 		return reveal_cache
 	reveal_cache_id = selected_id
 	reveal_cache = {}
-	if selected_id.is_empty() or not structures.has(selected_id):
+	if (selected_id.is_empty() or not structures.has(selected_id)) and related_meshes.is_empty():
 		return reveal_cache
 	var selected := {}
 	var structural := false
-	for index in structures[selected_id].mesh_nodes:
-		selected[int(index)] = true
-		if tissues.get(int(index), "") in OUTER_LAYERS:
-			structural = true
-	var selected_tissue: String = tissues.get(int(structures[selected_id].mesh_nodes[0]) if not structures[selected_id].mesh_nodes.is_empty() else -1, "")
+	if structures.has(selected_id):
+		for index in structures[selected_id].mesh_nodes:
+			selected[int(index)] = true
+			if tissues.get(int(index), "") in OUTER_LAYERS:
+				structural = true
+	var selected_tissue: String = tissues.get(int(structures[selected_id].mesh_nodes[0]) if structures.has(selected_id) and not structures[selected_id].mesh_nodes.is_empty() else -1, "")
+	if not related_meshes.is_empty():
+		# A condition's structures: outer layers stay only when every one is itself an
+		# outer layer (a muscle or bone condition); otherwise they fade like for an organ.
+		structural = true
+		for index in related_meshes:
+			selected[index] = true
+		for index in selected:
+			if not tissues.get(index, "") in OUTER_LAYERS:
+				structural = false
+		selected_tissue = ""
 	if selected_tissue == "skin":
 		return reveal_cache
 	for index in tissues:
@@ -612,6 +646,7 @@ func refresh_appearance() -> void:
 		mesh.transform = baseline[index]
 		mesh.position += states[index].offset
 		var is_highlighted := highlighted.has(index)
+		var is_related := not is_highlighted and related_meshes.has(index)
 		for surface in mesh.mesh.get_surface_count():
 			var material: StandardMaterial3D = materials[index][surface]
 			var original := mesh.mesh.surface_get_material(surface) as StandardMaterial3D
@@ -624,7 +659,15 @@ func refresh_appearance() -> void:
 			# front of a selected organ), so per-pixel lighting on them dominated the frame.
 			# At 14% opacity, lighting at the vertices looks the same and costs far less.
 			material.shading_mode = BaseMaterial3D.SHADING_MODE_PER_VERTEX if visibility == "faded" else BaseMaterial3D.SHADING_MODE_PER_PIXEL
-			material.emission_enabled = is_highlighted
+			material.emission_enabled = is_highlighted or is_related
+			if is_related:
+				# Structures a condition names: a cool tint, distinct from the warm selection.
+				var cool := material.albedo_color.lerp(Color(0.3, 0.78, 0.74), 0.6)
+				material.albedo_color = Color(cool.r, cool.g, cool.b, material.albedo_color.a)
+				material.emission = Color(0.02, 0.13, 0.12)
+				material.rim_enabled = true
+				material.rim = 0.5
+				material.rim_tint = 0.2
 			if is_highlighted:
 				# Tint rather than repaint, so the selected part keeps its shading and tissue cue.
 				var tint := material.albedo_color.lerp(Color(1.0, 0.66, 0.3), 0.42)
