@@ -40,6 +40,10 @@ var isolated_meshes: Dictionary = {}
 # never in undo history, and cleared with the body.
 var related_ids: Array[String] = []
 var related_meshes: Dictionary = {}
+var selected_meshes: Dictionary = {}
+# Practice mode (ADR 0009): while set, visible anatomy outside these meshes is drawn faded
+# and becomes click-through. Display only, like the related tint.
+var practice_meshes: Dictionary = {}
 var undo_stack: Array[Dictionary] = []
 var redo_stack: Array[Dictionary] = []
 var original_ghosts: Dictionary = {}
@@ -515,6 +519,8 @@ func clear_body() -> void:
 	isolated_meshes.clear()
 	related_ids.clear()
 	related_meshes.clear()
+	selected_meshes.clear()
+	practice_meshes.clear()
 	body = {}
 	appearance_changed.emit()
 
@@ -534,6 +540,10 @@ func bounds_for(id: String) -> AABB:
 
 func select(id: String) -> void:
 	selected_id = id if structures.has(id) else ""
+	selected_meshes.clear()
+	if not selected_id.is_empty():
+		for index in structures[selected_id].mesh_nodes:
+			selected_meshes[int(index)] = true
 	if view_reveal_id != selected_id:
 		view_reveal_id = ""
 		view_reveal.clear()
@@ -552,6 +562,13 @@ func set_isolation(id: String) -> bool:
 	refresh_appearance()
 	state_changed.emit()
 	return true
+
+
+## Keep these meshes solid and fade all other visible anatomy (empty clears the mask).
+func set_practice_mask(indices: Dictionary) -> void:
+	practice_meshes = indices.duplicate()
+	reveal_cache_id = "<unset>"
+	refresh_appearance()
 
 
 ## Tint these structures as related to the selection (empty clears the tint); all other
@@ -573,8 +590,12 @@ func effective_visibility(index: int) -> String:
 	# states. Baseline geometry, saved displacements and undo history are untouched.
 	if not isolated_id.is_empty():
 		return "visible" if isolated_meshes.has(index) else "hidden"
+	# Practice keeps one kind of tissue solid; the rest is faded, click-through context.
+	if not practice_meshes.is_empty() and states[index].visibility == "visible" and not practice_meshes.has(index) and not related_meshes.has(index) and not selected_meshes.has(index):
+		return "faded"
 	# While a condition's structures are tinted, everything else is drawn faded as context.
-	if not related_meshes.is_empty() and states[index].visibility == "visible" and not related_meshes.has(index):
+	# The selection stays solid beside them.
+	if not related_meshes.is_empty() and states[index].visibility == "visible" and not related_meshes.has(index) and not selected_meshes.has(index):
 		return "faded"
 	# While a part is selected, the layers in front of it are drawn faded (and so
 	# become click-through) so it can be seen: the skin and breasts for any internal

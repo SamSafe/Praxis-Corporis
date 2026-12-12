@@ -24,6 +24,9 @@ const BuildIdentity = preload("res://scripts/build_identity.gd")
 const WindowState = preload("res://scripts/window_state.gd")
 const ReferenceState = preload("res://scripts/reference_state.gd")
 const PreparedCuts = preload("res://scripts/prepared_cuts.gd")
+const PracticeSchedule = preload("res://scripts/practice_schedule.gd")
+const PracticeStore = preload("res://scripts/practice_store.gd")
+const PracticeSession = preload("res://scripts/practice_session.gd")
 enum ExpandedAction { FOCUS, WHOLE_BODY, INSPECT, RETURN_CONTEXT, SELECTION_LABELS,
 	LOCAL_LABELS, MOVE, UNDO, REDO, SAVED_VIEWS, SCREENSHOT, KEYBOARD_HELP, GUIDED_CHEST, CIRCULATION_ROUTE, FIND_ANATOMY, READ_STUDY }
 var save_path := "user://saved_view.json"
@@ -152,6 +155,28 @@ var study_links_heading: Label
 var more_toggle: Button
 var more_options: VBoxContainer
 var selection_actions: VBoxContainer
+# Practice mode (ADR 0009). Display and progress only: exploration state is saved on entry
+# and restored on exit.
+var practice_button: Button
+var practice_panel: PanelContainer
+var practice_title: Label
+var practice_prompt: Label
+var practice_choices: HFlowContainer
+var practice_feedback: Label
+var practice_setup: HBoxContainer
+var practice_find_check: CheckBox
+var practice_name_check: CheckBox
+var practice_start_button: Button
+var practice_next_button: Button
+var practice_end_button: Button
+var practice_store := PracticeStore.new()
+var practice_session := PracticeSession.new()
+var practice_active := false
+var practice_answered := false
+var practice_day := 0
+var practice_original: Dictionary = {}
+var practice_hidden: Array[Control] = []
+var practice_panels := [false, false]
 
 
 func _ready() -> void:
@@ -177,6 +202,8 @@ func _ready() -> void:
 		apply_preferences(preferences.values)
 		if not preferences_error.is_empty():
 			status.text = preferences_error
+	# Scripted checks keep practice progress in memory unless they choose a file.
+	practice_store.persist = preferences_active
 	if not window_error.is_empty():
 		status.text = window_error
 	if not content_error.is_empty():
@@ -1270,6 +1297,9 @@ func build_top_bar(layout: Container) -> void:
 	study_button.theme_type_variation = "GhostButton"
 	UiAccessibility.describe(study_button, "Study tools")
 	build_study_menu()
+	practice_button = make_button("Practice", open_practice, row, "Test yourself on the model: find and name parts, with spaced review of what you get wrong.")
+	practice_button.theme_type_variation = "GhostButton"
+	UiAccessibility.describe(practice_button, "Practice")
 	panels_menu = MenuButton.new()
 	panels_menu.text = "Menu"
 	panels_menu.theme_type_variation = "GhostMenu"
@@ -1452,6 +1482,7 @@ func build_stage(columns: Container) -> void:
 	guided_chest.route_previous_requested.connect(previous_route_step)
 	guided_chest.source_requested.connect(open_study_source)
 	guided_chest.minimum_size_changed.connect(fit_expanded_study)
+	build_practice_panel(center)
 	loading_row = HBoxContainer.new()
 	loading_row.add_theme_constant_override("separation", 12)
 	loading_stage = make_label("", 13, UI_ACCENT)
@@ -2213,7 +2244,7 @@ func on_tree_selected() -> void:
 
 
 func select_structure(id: String, remember: bool = true) -> void:
-	if loading or not model.structures.has(id):
+	if loading or practice_active or not model.structures.has(id):
 		return
 	var previous := current_view()
 	if not related_condition.is_empty() and not model.related_ids.has(id):
@@ -2503,7 +2534,7 @@ func refresh_navigation() -> void:
 
 ## Double-click a part to select it and bring it into focus.
 func on_viewport_double_clicked(position: Vector2) -> void:
-	if loading:
+	if loading or practice_active:
 		return
 	var id: String = model.pick(orbit.camera, position)
 	if id.is_empty():
@@ -2517,6 +2548,9 @@ func on_viewport_clicked(position: Vector2) -> void:
 	if loading:
 		return
 	scene_container.grab_focus()
+	if practice_active:
+		practice_click(position)
+		return
 	var id: String = model.pick(orbit.camera, position)
 	if not id.is_empty():
 		select_structure(id)
@@ -2919,6 +2953,9 @@ func on_scene_input(event: InputEvent) -> void:
 		return
 	if event.alt_pressed or event.ctrl_pressed or event.meta_pressed:
 		return
+	# Practice keeps the camera keys only: no Move, part menu, focus or whole-body jump.
+	if practice_active and not event.keycode in [KEY_LEFT, KEY_RIGHT, KEY_UP, KEY_DOWN, KEY_PLUS, KEY_EQUAL, KEY_KP_ADD, KEY_MINUS, KEY_KP_SUBTRACT]:
+		return
 	if event.keycode == KEY_M and not event.echo and not move_button.disabled:
 		move_button.button_pressed = not move_button.button_pressed
 		toggle_move()
@@ -2978,6 +3015,8 @@ func refresh_input_hint() -> void:
 		return
 	if loading:
 		navigation_hint.text = "Opening reference… exploration controls resume when ready"
+	elif practice_active:
+		navigation_hint.text = "Drag or arrows to turn · Scroll or +/- to zoom · Escape ends practice"
 	elif scene_container.has_focus():
 		navigation_hint.text = "MOVE · I/J/K/L up/left/down/right · U/O depth · 5 mm; Shift 1 mm · M exits" if orbit.move_mode else "Arrows orbit · Shift-arrows pan · +/- zoom · F focus · M Move · Shift+F10 actions"
 	else:
@@ -4042,7 +4081,479 @@ func show_coverage() -> Window:
 	return browser
 
 
+## The practice bar sits above the 3D view, like the study guides. It holds the setup,
+## each prompt, the answer choices, feedback and the session summary.
+func build_practice_panel(center: Container) -> void:
+	practice_panel = PanelContainer.new()
+	practice_panel.theme_type_variation = "Banner"
+	practice_panel.visible = false
+	center.add_child(practice_panel)
+	var layout := VBoxContainer.new()
+	layout.add_theme_constant_override("separation", 8)
+	practice_panel.add_child(layout)
+	var top := HBoxContainer.new()
+	top.add_theme_constant_override("separation", 12)
+	layout.add_child(top)
+	practice_title = make_label("Practice", 13, UI_ACCENT)
+	practice_title.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+	practice_title.size_flags_vertical = Control.SIZE_SHRINK_CENTER
+	top.add_child(practice_title)
+	practice_end_button = make_button("End practice", end_practice, top, "Leave practice and return to exactly where you were exploring. Escape.")
+	practice_end_button.theme_type_variation = "GhostButton"
+	practice_prompt = make_label("", 19, UI_TEXT)
+	practice_prompt.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
+	layout.add_child(practice_prompt)
+	practice_setup = HBoxContainer.new()
+	practice_setup.add_theme_constant_override("separation", 14)
+	layout.add_child(practice_setup)
+	practice_find_check = CheckBox.new()
+	practice_find_check.text = "Find it · click the named part"
+	practice_find_check.button_pressed = true
+	practice_setup.add_child(practice_find_check)
+	practice_name_check = CheckBox.new()
+	practice_name_check.text = "Name it · choose the highlighted part's name"
+	practice_name_check.button_pressed = true
+	practice_setup.add_child(practice_name_check)
+	for check in [practice_find_check, practice_name_check]:
+		check.toggled.connect(func(_on: bool): practice_start_button.disabled = not practice_find_check.button_pressed and not practice_name_check.button_pressed)
+	practice_choices = HFlowContainer.new()
+	practice_choices.add_theme_constant_override("h_separation", 8)
+	practice_choices.add_theme_constant_override("v_separation", 8)
+	layout.add_child(practice_choices)
+	practice_feedback = make_label("", 14, UI_BODY)
+	practice_feedback.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
+	layout.add_child(practice_feedback)
+	var actions := HBoxContainer.new()
+	actions.add_theme_constant_override("separation", 8)
+	layout.add_child(actions)
+	practice_start_button = make_button("Start", start_practice_session, actions, "Start a session of up to %d prompts." % PracticeSchedule.SESSION_SIZE)
+	practice_start_button.theme_type_variation = "PrimaryButton"
+	practice_next_button = make_button("Next", practice_next, actions, "Go to the next prompt. Enter.")
+	practice_next_button.theme_type_variation = "PrimaryButton"
+	var note := make_label("Names are draft catalogue labels, not yet reviewed.", 12, UI_FAINT)
+	note.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+	note.size_flags_vertical = Control.SIZE_SHRINK_CENTER
+	note.horizontal_alignment = HORIZONTAL_ALIGNMENT_RIGHT
+	actions.add_child(note)
+
+
+## Enter practice: put exploration aside (it is restored exactly on exit) and show the setup.
+func open_practice() -> void:
+	if loading or practice_active or model.body.is_empty():
+		return
+	if guided_chest.active:
+		await finish_guided_chest()
+	if scene_expanded:
+		set_scene_expanded(false)
+	leave_move_mode()
+	practice_original = {"view": export_view_state().duplicate(true),
+		"undo": model.undo_stack.duplicate(true), "redo": model.redo_stack.duplicate(true),
+		"back": back_views.duplicate(true), "forward": forward_views.duplicate(true)}
+	practice_active = true
+	refresh_input_hint()
+	practice_panels = [explorer_panel.visible, details_panel.visible]
+	explorer_panel.visible = false
+	details_panel.visible = false
+	practice_hidden.clear()
+	for control in [browse_button, search, body_choice, study_button, practice_button, panels_menu, anatomy_labels, back_button.get_parent().get_parent(), move_button.get_parent().get_parent()]:
+		if control.visible:
+			practice_hidden.append(control)
+			control.visible = false
+	end_isolation()
+	model.select("")
+	var notice := practice_store.load_progress()
+	practice_session.build_pool(model, study_content)
+	practice_front_view()
+	orbit.focus(model.bounds_for("anatomy.body"))
+	show_practice_setup(notice)
+
+
+func show_practice_setup(notice: String = "") -> void:
+	practice_panel.visible = true
+	practice_setup.visible = true
+	practice_start_button.visible = true
+	practice_start_button.text = "Start"
+	practice_next_button.visible = false
+	clear_practice_choices()
+	var day := PracticeSchedule.today()
+	# Counted in parts: a part is due when either of its prompts is due, and new when
+	# neither has been answered.
+	var due := 0
+	var fresh := 0
+	for item in practice_session.pool:
+		var answered := false
+		var item_due := false
+		for type in PracticeSession.TYPES:
+			var entry: Dictionary = practice_store.items.get(PracticeSession.key(type, item.base), {})
+			if not entry.is_empty():
+				answered = true
+				item_due = item_due or PracticeSchedule.is_due(entry, day)
+		fresh += 0 if answered else 1
+		due += 1 if item_due else 0
+	practice_title.text = "Practice · %s" % str(model.body.get("short_label", model.body.label))
+	if practice_session.pool.is_empty():
+		practice_prompt.text = "This reference has no study-card parts to practise."
+		practice_start_button.disabled = true
+	else:
+		practice_prompt.text = "%d %s due for review · %d not yet practised" % [due, "part" if due == 1 else "parts", fresh]
+		practice_start_button.disabled = not practice_find_check.button_pressed and not practice_name_check.button_pressed
+	var lines: Array[String] = []
+	if not notice.is_empty():
+		lines.append(notice)
+	lines.append("Parts come from the study cards. Right answers come back after longer gaps (1, 3, 7, 16, then 35 days); wrong ones return tomorrow and once more this session.")
+	practice_feedback.text = "\n".join(lines)
+	context.text = "Practice"
+	status.text = "Practice · your exploration is kept and comes back when you end practice"
+	practice_start_button.grab_focus()
+
+
+func start_practice_session() -> void:
+	if not practice_active:
+		return
+	var types: Array[String] = []
+	if practice_find_check.button_pressed:
+		types.append("find")
+	if practice_name_check.button_pressed:
+		types.append("name")
+	practice_day = PracticeSchedule.today()
+	practice_session.start(practice_store.items, types, practice_day)
+	if practice_session.finished():
+		practice_feedback.text = "Nothing to practise with these choices."
+		return
+	practice_setup.visible = false
+	practice_start_button.visible = false
+	show_practice_prompt()
+
+
+func clear_practice_choices() -> void:
+	for child in practice_choices.get_children():
+		practice_choices.remove_child(child)
+		child.queue_free()
+
+
+## Camera from the front of the body (or from `direction`), as for affected anatomy.
+func practice_front_view(direction: Vector3 = Vector3.ZERO) -> void:
+	var facing: Vector3 = direction
+	if facing == Vector3.ZERO:
+		facing = (orientation.frame if orientation else {}).get("anterior", Vector3.BACK)
+	orbit.yaw = atan2(facing.x, facing.z)
+	orbit.pitch = clampf(asin(clampf(facing.y, -1.0, 1.0)), -1.45, 1.45)
+
+
+# Find it fades the layers that cover a part, as exploring does for a selection: the
+# skin for a muscle; muscle too for the skeleton; and for organs, vessels, nerves and
+# the rest, the skeleton as well. Neighbouring anatomy stays solid, to click by mistake.
+const PRACTICE_COVERING := {
+	"muscle": ["skin", "breast"],
+	"bone": ["skin", "breast", "muscle"],
+	"cartilage": ["skin", "breast", "muscle"],
+	"ligament": ["skin", "breast", "muscle"],
+}
+const PRACTICE_COVERING_DEFAULT := ["skin", "breast", "muscle", "bone", "cartilage", "ligament"]
+
+
+func practice_find_mask(item: Dictionary) -> Dictionary:
+	var covering: Array = PRACTICE_COVERING.get(item.tissue, PRACTICE_COVERING_DEFAULT)
+	var mask := {}
+	for index in model.meshes:
+		if item.meshes.has(int(index)) or not str(model.tissues.get(index, "")) in covering:
+			mask[int(index)] = true
+	return mask
+
+
+## The share of points on an item that a click at their place on screen would select,
+## from the camera as framed now. Mirrors picking, so thin parts that rays slip past and
+## parts behind others both count as hard to click.
+func practice_click_share(item: Dictionary) -> float:
+	var camera: Camera3D = orbit.camera
+	var area := Rect2(Vector2.ZERO, Vector2(viewport.size))
+	var tried := 0
+	var hits := 0
+	var meshes: Array = item.meshes.keys()
+	for mesh in meshes.slice(0, 8):
+		var instance: MeshInstance3D = model.meshes[mesh]
+		for local in model.sample_points(mesh, 8):
+			var point: Vector3 = instance.global_transform * local
+			if camera.is_position_behind(point):
+				continue
+			var screen := camera.unproject_position(point)
+			if not area.has_point(screen):
+				continue
+			tried += 1
+			var hit: Dictionary = model.ray_hit(camera, screen)
+			if not hit.is_empty() and item.meshes.has(int(hit.collider.get_meta("mesh_index"))):
+				hits += 1
+	return float(hits) / tried if tried > 0 else 0.0
+
+
+## Find it frames the band of the body the part lies in (head and neck, chest and arms,
+## abdomen and pelvis, or legs), not the part itself, so where it sits is still the
+## question but small parts are big enough to click.
+const PRACTICE_BANDS := [0.0, 0.45, 0.62, 0.86, 1.0]
+
+
+func practice_find_bounds(item: Dictionary) -> AABB:
+	var body: AABB = model.bounds_for("anatomy.body")
+	var superior: Vector3 = (orientation.frame if orientation else {}).get("superior", Vector3.UP)
+	var axis := 0
+	for i in 3:
+		if absf(superior[i]) > absf(superior[axis]):
+			axis = i
+	var upward: bool = superior[axis] > 0.0
+	var part: AABB = model.bounds_for(item.structures[0])
+	for structure in item.structures:
+		part = part.merge(model.bounds_for(structure))
+	var low := 1.0
+	var high := 0.0
+	for edge in [part.position[axis], part.end[axis]]:
+		var fraction: float = (edge - body.position[axis]) / maxf(body.size[axis], 0.001)
+		if not upward:
+			fraction = 1.0 - fraction
+		fraction = clampf(fraction, 0.0, 1.0)
+		for band in PRACTICE_BANDS.size() - 1:
+			if fraction >= PRACTICE_BANDS[band] and fraction <= PRACTICE_BANDS[band + 1]:
+				low = minf(low, PRACTICE_BANDS[band])
+				high = maxf(high, PRACTICE_BANDS[band + 1])
+	var start: float = low if upward else 1.0 - high
+	var end: float = high if upward else 1.0 - low
+	var bounds := body
+	bounds.position[axis] = body.position[axis] + body.size[axis] * start
+	bounds.size[axis] = body.size[axis] * (end - start)
+	return bounds
+
+
+const PRACTICE_MIN_PIXELS := 14.0
+const PRACTICE_MIN_CLICKABLE := 0.3
+
+
+## The larger on-screen side, in pixels, of a practice item's bounding box.
+func practice_screen_extent(item: Dictionary) -> float:
+	var camera: Camera3D = orbit.camera
+	var low := Vector2(INF, INF)
+	var high := Vector2(-INF, -INF)
+	for structure in item.structures:
+		var box: AABB = model.bounds_for(structure)
+		for corner in 8:
+			var point := box.get_endpoint(corner)
+			if camera.is_position_behind(point):
+				continue
+			var screen := camera.unproject_position(point)
+			low = low.min(screen)
+			high = high.max(screen)
+	return 0.0 if low.x == INF else maxf(high.x - low.x, high.y - low.y)
+
+
+func show_practice_prompt() -> void:
+	var prompt: Dictionary = practice_session.current()
+	var item: Dictionary = practice_session.item(prompt.base)
+	practice_answered = false
+	practice_next_button.visible = false
+	practice_feedback.text = ""
+	clear_practice_choices()
+	model.set_related([] as Array[String])
+	model.select("")
+	practice_title.text = "Practice · %d of %d · score %d · streak %d" % [mini(practice_session.index + 1, practice_session.prompts.size()), practice_session.prompts.size(), practice_session.score, practice_session.streak]
+	if prompt.retry:
+		practice_title.text += " · one more try"
+	if prompt.type == "find":
+		var clickable := false
+		if item.tissue != "skin":
+			model.set_practice_mask(practice_find_mask(item))
+			var frame: Dictionary = orientation.frame if orientation else {}
+			var anterior: Vector3 = frame.get("anterior", Vector3.BACK)
+			var left: Vector3 = frame.get("left", Vector3.RIGHT)
+			for direction in [anterior, -anterior, left, -left]:
+				practice_front_view(direction)
+				orbit.focus(practice_find_bounds(item))
+				orbit.snap_shown()
+				if practice_screen_extent(item) >= PRACTICE_MIN_PIXELS and practice_click_share(item) >= PRACTICE_MIN_CLICKABLE:
+					clickable = true
+					break
+		if clickable:
+			practice_prompt.text = "Find: %s" % item.label
+			practice_feedback.text = "Click it on the model. The layers over it are faded; drag to turn the body and scroll to zoom."
+		else:
+			# Hidden from the front, back and both sides, too small at this framing, or the
+			# whole skin: ask for its name instead.
+			prompt.type = "name"
+			prompt.key = PracticeSession.key("name", prompt.base)
+	if prompt.type == "name":
+		model.set_practice_mask({})
+		model.set_related(item.structures)
+		practice_front_view()
+		var bounds: AABB = model.bounds_for(item.structures[0])
+		for structure in item.structures:
+			bounds = bounds.merge(model.bounds_for(structure))
+		# Frame the part with room around it, so its surroundings help place it.
+		orbit.focus(bounds.grow(clampf(bounds.size.length() * 1.2, 0.03, 0.15)))
+		orbit.snap_shown()
+		practice_prompt.text = "Name the highlighted part"
+		for base in practice_session.make_choices(prompt.base):
+			var choice := make_button(practice_session.item(base).label, practice_choose.bind(base), practice_choices)
+			choice.set_meta("practice_base", base)
+	context.text = "Practice"
+	status.text = "Practice · %s" % ("find the named part" if prompt.type == "find" else "choose the name")
+	if prompt.type == "name" and practice_choices.get_child_count() > 0:
+		practice_choices.get_child(0).grab_focus()
+	else:
+		scene_container.grab_focus()
+
+
+func practice_click(position: Vector2) -> void:
+	var prompt: Dictionary = practice_session.current()
+	if practice_answered or prompt.is_empty() or prompt.type != "find":
+		return
+	var hit: Dictionary = model.ray_hit(orbit.camera, position)
+	if hit.is_empty():
+		status.text = "Nothing solid there · click a part"
+		return
+	var mesh := int(hit.collider.get_meta("mesh_index"))
+	var correct := practice_session.found(mesh)
+	var item: Dictionary = practice_session.item(prompt.base)
+	# Read the clicked part before the answer's tint fades (and so unpicks) the rest.
+	var clicked_id: String = "" if correct else model.pick(orbit.camera, position)
+	var clicked: String = "" if correct else model.label_for_node(mesh)
+	model.set_related(item.structures)
+	if not correct:
+		model.select(clicked_id)
+	practice_answer(correct, ("That is %s. %s is shown in teal." % [clicked, item.label]) if not correct else "")
+
+
+func practice_choose(base: String) -> void:
+	var prompt: Dictionary = practice_session.current()
+	if practice_answered or prompt.is_empty() or prompt.type != "name":
+		return
+	var correct: bool = base == prompt.base
+	for child in practice_choices.get_children():
+		var button := child as Button
+		button.disabled = true
+		if button.get_meta("practice_base") == prompt.base:
+			button.disabled = false
+			button.theme_type_variation = "PrimaryButton"
+		elif button.get_meta("practice_base") == base:
+			button.text += " · your answer"
+	var item: Dictionary = practice_session.item(prompt.base)
+	practice_answer(correct, "" if correct else "It is %s." % item.label)
+
+
+func practice_answer(correct: bool, wrong_text: String) -> void:
+	practice_answered = true
+	var prompt: Dictionary = practice_session.current()
+	var item: Dictionary = practice_session.item(prompt.base)
+	var entry: Dictionary = practice_session.record(practice_store.items, correct, practice_day)
+	if not entry.is_empty():
+		practice_store.items[prompt.key] = entry
+	if practice_store.last_day != practice_day:
+		practice_store.streak = PracticeSchedule.streak_after(practice_store.streak, practice_store.last_day, practice_day)
+		practice_store.days += 1
+		practice_store.last_day = practice_day
+	var save_error := practice_store.save()
+	var lines: Array[String] = []
+	lines.append(("Correct · %s." % item.label) if correct else wrong_text)
+	var overview := str(study_content.card(item.card).get("overview", "")).strip_edges()
+	if not overview.is_empty():
+		lines.append(overview)
+	if not entry.is_empty():
+		var days := int(entry.due) - practice_day
+		lines.append("Back for review in %d %s." % [days, "day" if days == 1 else "days"])
+	if not save_error.is_empty():
+		lines.append(save_error)
+	practice_feedback.text = "\n".join(lines)
+	practice_title.text = "Practice · %d of %d · score %d · streak %d" % [mini(practice_session.index + 1, practice_session.prompts.size()), practice_session.prompts.size(), practice_session.score, practice_session.streak]
+	practice_next_button.text = "Next" if practice_session.index + 1 < practice_session.prompts.size() else "See results"
+	practice_next_button.visible = true
+	practice_next_button.grab_focus()
+
+
+func practice_next() -> void:
+	if not practice_active or not practice_answered:
+		return
+	practice_session.advance()
+	if practice_session.finished():
+		show_practice_summary()
+	else:
+		show_practice_prompt()
+
+
+func show_practice_summary() -> void:
+	clear_practice_choices()
+	model.set_related([] as Array[String])
+	model.set_practice_mask({})
+	model.select("")
+	practice_next_button.visible = false
+	practice_start_button.visible = true
+	practice_start_button.disabled = false
+	practice_start_button.text = "Practise again"
+	practice_setup.visible = true
+	var first := practice_session.first_attempts()
+	practice_title.text = "Practice · session complete"
+	practice_prompt.text = "%d of %d right first time · best streak %d" % [practice_session.score, first, practice_session.best_streak]
+	var revisit: Array[String] = []
+	var moved_up := 0
+	for result in practice_session.results:
+		if result.retry:
+			continue
+		if result.correct:
+			moved_up += 1
+		elif not revisit.has(str(result.label)):
+			revisit.append(str(result.label))
+	var tomorrow := 0
+	for key in practice_store.items:
+		var due := int(practice_store.items[key].due)
+		if due > practice_day and due <= practice_day + 1:
+			tomorrow += 1
+	var lines: Array[String] = []
+	lines.append("%d moved up a level." % moved_up)
+	if not revisit.is_empty():
+		lines.append("To revisit: %s." % ", ".join(revisit))
+	lines.append("%d due tomorrow · practised %d %s in a row." % [tomorrow, practice_store.streak, "day" if practice_store.streak == 1 else "days"])
+	practice_feedback.text = "\n".join(lines)
+	practice_front_view()
+	orbit.focus(model.bounds_for("anatomy.body"))
+	status.text = "Practice session complete"
+	practice_start_button.grab_focus()
+
+
+## Leave practice: progress is already saved; exploration comes back exactly as it was.
+func end_practice() -> void:
+	if not practice_active:
+		return
+	practice_active = false
+	refresh_input_hint()
+	practice_answered = false
+	practice_panel.visible = false
+	clear_practice_choices()
+	model.set_practice_mask({})
+	model.set_related([] as Array[String])
+	for control in practice_hidden:
+		control.visible = true
+	practice_hidden.clear()
+	explorer_panel.visible = practice_panels[0]
+	details_panel.visible = practice_panels[1]
+	sync_panel_controls()
+	var original: Dictionary = practice_original
+	practice_original = {}
+	if not original.view.is_empty():
+		applying_preferences = true
+		var restored := await restore_view_state(original.view)
+		applying_preferences = false
+		if restored:
+			model.undo_stack = original.undo.duplicate(true)
+			model.redo_stack = original.redo.duplicate(true)
+			back_views = original.back.duplicate(true)
+			forward_views = original.forward.duplicate(true)
+	refresh_navigation()
+	refresh_details()
+	status.text = "Practice ended · your view is as you left it"
+	scene_container.grab_focus()
+
+
 func _unhandled_key_input(event: InputEvent) -> void:
+	if practice_active:
+		if event is InputEventKey and event.pressed and not event.echo and event.keycode == KEY_ESCAPE:
+			end_practice()
+			get_viewport().set_input_as_handled()
+		return
 	if event is InputEventKey and event.pressed and not event.echo:
 		if scene_expanded and event.keycode == KEY_ESCAPE:
 			set_scene_expanded(false)
