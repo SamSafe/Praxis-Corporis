@@ -1,6 +1,7 @@
 # Practice mode — design
 
-Status: design draft, not built. Decision: [ADR 0009](decisions/0009-practice-mode.md).
+Status: step 1 of the build order is in the prototype (see "Built so far"); the rest is
+design. Decision: [ADR 0009](decisions/0009-practice-mode.md).
 
 Practice mode tests a student on the 3D model and brings each item back on a spaced
 schedule. Its purpose is retention. Points and streaks are only light feedback.
@@ -28,8 +29,9 @@ schedule. Its purpose is retention. Points and streaks are only light feedback.
 
 Each prompt is one **item**: a challenge type plus a target. Item IDs are stable:
 
-- `find:<structure id>`
-- `name:<structure id>`
+- `find:<card id>|<label>` and `name:<card id>|<label>`, with the label in lower case.
+  Source node IDs differ between bodies; card IDs and labels do not, so progress
+  carries across reference bodies.
 - `route:<route id>:<node id>`
 - `condition:<condition id>`
 
@@ -165,6 +167,26 @@ to test, and it is enough for this first version.
 5. Typed answers for Name it.
 
 Each step lands with its smoke tests and screenshots before the next starts.
+
+## Built so far
+
+Step 1 is in the prototype. Where it differs from or settles the design above:
+
+- **Find it framing:** the camera frames the band of the body the part lies in (head and
+  neck, chest and arms, abdomen and pelvis, or legs), not the part, so its place is
+  still the question. The layers covering it fade as when exploring; neighbouring
+  anatomy stays solid. (Keeping only the part's own tissue solid was tried first: it
+  left large organs as the only solid thing on screen.)
+- **Find it fallback:** a part is asked as Name it instead when it is smaller than 14
+  pixels at that framing, or when fewer than 30% of points on it can be clicked from the
+  front, back and both sides. The check projects points of the part and picks through
+  them, as a click would. About 270 of the 608 female parts qualify.
+- **New-item cap:** the cap of 3 new parts applies only when reviews are due, so a first
+  session is 10 new parts. Each session asks about a part once (Find or Name, not both).
+- **Retry:** the second try at a wrong answer does not change the schedule.
+- **Unreadable progress file:** copied to `practice.json.unreadable`, then progress
+  starts again. If the copy fails, nothing is saved that session.
+- **Report this item:** not built yet.
 
 ## Open questions
 

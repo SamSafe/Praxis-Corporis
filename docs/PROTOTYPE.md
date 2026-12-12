@@ -399,6 +399,54 @@ review status as plain text. Copying happens only when you press the button. It
 includes no study notes or anatomy changes and does not contact a service. Native
 clipboard acceptance remains part of the private device trial.
 
+## Practice
+
+**Practice** in the top bar tests you on the model
+([ADR 0009](decisions/0009-practice-mode.md), [design](PRACTICE_MODE.md)). Step 1 of
+the design is built: Find it and Name it, spaced review, local progress and a session
+summary. Trace a route, condition cases, the progress view and other scopes come later.
+
+- **Entering:** exploring controls, panels and surface labels are put aside, and the
+  setup shows how many parts are due and how many are new. A session has up to 10
+  prompts, one per part.
+- **Parts:** every structure a study card maps on the loaded body, grouped by card and
+  label. A label that two cards share, a structure without geometry and a group of more
+  than 40 meshes are left out. Items are keyed by card ID and label, so progress carries
+  across reference bodies.
+- **Find it:** names a part. The layers that cover it are faded and click-through, as
+  when exploring: the skin over a muscle; muscle too over the skeleton; and the skeleton
+  as well over organs, vessels and nerves. Neighbouring anatomy stays solid, so a wrong
+  click is possible. The camera frames the band of the body the part lies in (head and
+  neck, chest and arms, abdomen and pelvis, or legs), from the front, back or a side,
+  whichever first shows it. A part is asked as Name it instead when it is smaller than
+  14 pixels, or when fewer than 30% of points on it can be clicked from every one of
+  those sides; the whole skin is always named. About 270 of the 608 female parts are
+  asked as Find it. After a click, the answer is shown in teal; a wrong click also keeps
+  the clicked part solid and names it.
+- **Name it:** tints the part, frames it closely and offers four names. The three wrong
+  ones are nearby parts of the same tissue with different names and no shared mesh.
+- **Spacing:** each prompt (Find or Name of one part) has a box from 0 to 5. A right
+  answer moves it up one box; a wrong one puts it back in box 1. It comes back after 1,
+  3, 7, 16 or 35 days. A wrong first answer also returns once at the end of the session,
+  and that second try does not change the schedule. Due reviews come first, oldest
+  first; when any are due, at most 3 new parts join them.
+- **Progress:** saved after every answer to `practice.json` in the user data folder,
+  written to a temporary file and then renamed. A file that cannot be read is copied to
+  `practice.json.unreadable` before progress starts again. Scripted checks keep progress
+  in memory unless they set a path.
+- **Leaving:** End practice or Escape restores the selection, camera, labels, panels,
+  undo and Back/Forward histories exactly. Practice changes no anatomy state and is not
+  part of saved views.
+- **Limits:** names are draft catalogue labels and are marked as such. Some fine brain
+  parcellations make hard Name it choices. Tissue classes come from structure names, so
+  a part such as the diaphragmatic surface of the liver counts as muscle and fades over
+  an organ to find.
+
+`tests\practice_schedule_smoke.gd` checks the spacing and the progress file;
+`tests\practice_smoke.gd` checks on both bodies that every part Find it asks for can be
+clicked (and so can something else), then runs sessions through the real click and
+choice paths. `tests\capture_practice.gd -- <folder>` renders the screens.
+
 ## Inspect supplied parts
 
 Select Heart in the tree or use Show chest. The Supplied parts panel lists the

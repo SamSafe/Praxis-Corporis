@@ -70,8 +70,9 @@ Unreviewed medical material stays in private drafts.
 
 Spaced-review practice on the 3D model: Find it, Name it, Trace a route and
 Condition cases ([ADR 0009](decisions/0009-practice-mode.md),
-[design](PRACTICE_MODE.md)). Designed, not yet built. Condition cases and routes
-stay labelled draft until reviewed.
+[design](PRACTICE_MODE.md)). Step 1 is in the prototype: Find it, Name it, spaced
+review, local progress and a session summary. Condition cases and routes stay
+labelled draft until reviewed.
 
 ## Stage 5 — Private pilot
 
