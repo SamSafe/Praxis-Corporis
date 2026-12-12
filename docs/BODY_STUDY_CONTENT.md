@@ -1153,14 +1153,17 @@ newly cited NCI page, which changes its medical claims:
   samples, so they have no cards. (An earlier version of this note also listed
   the brain; the samples do include it, and revision 2 adds brain cards.)
 - **Review packet.** The [content-review packet](CONTENT_REVIEW_PACKET.md) now
-  covers build `f658430` (revision `body-study-25-draft`, all 278 cards and 274
+  covers build `a151ca2` (revision `body-study-31-draft`, all 278 cards and 282
   conditions, with each card's parts listed for the female, male and complete
-  bodies, and a 553-row results template).
-  - The earlier `d416900` (revision 24), `ed60167` (revision 23), `2f22259` (revision
+  bodies, and a 561-row results template).
+  - Compared with the `f658430` packet, this one adds the 8 conditions from
+    revisions 26-31 and changes to 27 existing conditions (new card links and
+    summary sentences). The cards themselves are unchanged.
+  - The earlier `f658430` (revision 25), `d416900` (revision 24), `ed60167` (revision 23), `2f22259` (revision
     21), `52e90bb` (revision 20), `57b1a1a` (revision 19) and `853a6bb` (revision 17,
     173 conditions) packets are kept in `docs/reviews/`.
-  - Compared with the `d416900` packet, this one adds the 9 revision-25 cards and 3
-    conditions. It also lists more parts on existing cards and has new text on the
+  - The `f658430` packet, compared with `d416900`, added the 9 revision-25 cards and 3
+    conditions. It also listed more parts on existing cards and had new text on the
     leg-artery, pharynx, deep-back, eye-muscle and calf-muscle cards and on the DVT
     condition. Two conditions gained cards to show on.
   - Regenerate the packet with `tools/build_review_packet.py` after any later
