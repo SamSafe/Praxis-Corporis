@@ -1,8 +1,8 @@
 # Current private candidate: content-review packet
 
-Prepared 2026-12-06. Review is pending. This packet identifies the exact draft
+Prepared 2026-12-12. Review is pending. This packet identifies the exact draft
 study material in one private build and supplies a
-[results template](reviews/F658430_TEMPLATE.md) for a human source checker or
+[results template](reviews/A151CA2_TEMPLATE.md) for a human source checker or
 qualified medical reviewer. A completed review applies only to its recorded items,
 reference mappings and exact versions. The broader release scope in
 [SCOPE.md](SCOPE.md) still includes unresolved content and capabilities.
@@ -12,17 +12,17 @@ The previous packet, for build `c86cfba` and its 15 chest cards, is kept at
 
 ## Exact material
 
-- Application source: `f6584306aee2b10b3c4744c327a415b924b54cd2`.
-- Private build ID: `daf62285a1fb462e99d5b32ba9eecfd4`.
+- Application source: `a151ca201d52bf9c9f6d97509eba8f3bcab98635`.
+- Private build ID: `8d3aaef928034bec8bfcaf082d26d66d`.
 - Application version: `0.1.0`.
-- Source snapshot SHA-256: `86cc6a1bff3968bea00d3faaa99ddc0b32840c4c2894b32a996f753f5c375df4`.
+- Source snapshot SHA-256: `c6ac7b9df8f9d4e19718f71209af7dd4d03f19e53b8a1fc3a08906cca9f67abc`.
 - Engine: `4.7.2.stable.official.ed1daf0bf`.
-- Study-content revision: `body-study-25-draft`.
-- Frozen study JSON SHA-256: `ad7dc903e24710fe1afc8c170b789e36ff52dd6edf720bfe2c4b8deeb23440b7`.
+- Study-content revision: `body-study-31-draft`.
+- Frozen study JSON SHA-256: `c6f2abe67838f2cc3f74740b917cb9f4a79f2c4ef5705afc214fa01de9e60281`.
 
 | Artifact | SHA-256 |
 | --- | --- |
-| PraxisCorporis-Windows-x64-private.zip | `484dd87f4243da365dc9bcb61b37111341d871526ede9407d27146cbaab3a622` |
+| PraxisCorporis-Windows-x64-private.zip | `6412bcd7fe0d93bc3571037e20b9a11ee8c39fd8d708039ac7579c36b3496aff` |
 
 The app's Sources dialog and START_HERE file show the build ID; check that it
 matches before reviewing. Use [native setup](NATIVE_BUILDS.md) and the
@@ -30,21 +30,21 @@ matches before reviewing. Use [native setup](NATIVE_BUILDS.md) and the
 
 ## What to review
 
-- **[Reviewer text](reviews/f658430-reviewer-text.md):** every item in readable
+- **[Reviewer text](reviews/a151ca2-reviewer-text.md):** every item in readable
   form, grouped by body system, with the 3D part names shown in each body and
   every source link. Start here.
-- **[Frozen JSON](reviews/f658430-study-content.json):** the authoritative copy of
+- **[Frozen JSON](reviews/a151ca2-study-content.json):** the authoritative copy of
   the same material.
-- **[Results template](reviews/F658430_TEMPLATE.md):** one row per item.
+- **[Results template](reviews/A151CA2_TEMPLATE.md):** one row per item.
 
-The build contains **278 cards, 274 condition summaries and
+The build contains **278 cards, 282 condition summaries and
 1 route**, all marked draft with human source review
-and expert review pending. The female body offers 247 conditions,
-the male body 233 and the complete male body
-206; the rest need anatomy a body does not have.
+and expert review pending. The female body offers 254 conditions,
+the male body 240 and the complete male body
+212; the rest need anatomy a body does not have.
 The recorded assistant cross-check (dated 2026-11-30) lists
-442 of the 469 sources; the reviewer text marks the
-30 items that cite a source outside it. Check those first.
+442 of the 484 sources; the reviewer text marks the
+44 items that cite a source outside it. Check those first.
 
 For each card, check every statement against its cited source, the related-anatomy
 links, and that the named 3D parts are the structures the card describes. For each
@@ -82,7 +82,7 @@ coordinates and pending registration/metadata questions. Catalogue paths are
 `content/spinal_studies.json`. Obtain the exact file with, for example:
 
 ```sh
-git show f6584306aee2b10b3c4744c327a415b924b54cd2:content/sample_pack.json
+git show a151ca201d52bf9c9f6d97509eba8f3bcab98635:content/sample_pack.json
 ```
 
 ## Record findings and review boundaries

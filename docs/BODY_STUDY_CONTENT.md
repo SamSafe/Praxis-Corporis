@@ -986,8 +986,8 @@ condition shown on them. This revision covers 15 of them; no card text changed.
   list vision loss but do not name the optic chiasm, so nothing was linked to it.
 - **Still without conditions:** 78 cards, mostly muscles, smaller vessels, cortex areas
   and kidney interior parts.
-- **Review packet:** not regenerated. It needs a verified Windows build report, so the
-  packet still covers build `f658430` (revision 25).
+- **Review packet:** regenerated on 2026-12-12 for verified build `a151ca2` (revision
+  31), after revision 31.
 - **Totals:** 278 cards, 278 conditions, one route, 472 sources.
 
 ## Revision 27: conditions for muscle cards
