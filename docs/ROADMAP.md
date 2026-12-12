@@ -66,6 +66,13 @@ detail and no invented connections or hidden missing content.
 Gate: the user understands what a visual represents and can restore normal anatomy.
 Unreviewed medical material stays in private drafts.
 
+### Practice mode (alongside Stages 4–5)
+
+Spaced-review practice on the 3D model: Find it, Name it, Trace a route and
+Condition cases ([ADR 0009](decisions/0009-practice-mode.md),
+[design](PRACTICE_MODE.md)). Designed, not yet built. Condition cases and routes
+stay labelled draft until reviewed.
+
 ## Stage 5 — Private pilot
 
 - Test with people the user knows; no messages or recruitment actions are implied.

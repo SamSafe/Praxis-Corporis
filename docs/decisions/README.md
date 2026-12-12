@@ -16,6 +16,7 @@ or completed asset/performance/medical validation.
 | [0006](0006-reference-bodies.md) | Accepted requirement | Male and female adult anatomy; coverage unverified. |
 | [0007](0007-testing-and-review.md) | Accepted stages; proposed public gate | User, private group, public; qualified review dependency. |
 | [0008](0008-model-first-interface.md) | Accepted | Model-first interface: full-width model, contextual controls. |
+| [0009](0009-practice-mode.md) | Accepted | Practice mode over exploration: spaced review on the 3D model, local progress. |
 
 Use [0000-template.md](0000-template.md) for additional significant decisions.
 Supersede accepted records rather than silently reversing them. The working documents
