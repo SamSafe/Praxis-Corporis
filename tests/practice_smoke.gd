@@ -107,12 +107,16 @@ func check_body(viewer, body: String) -> void:
 		session.index = 0
 		viewer.show_practice_prompt()
 		if session.current().type != "find":
+			check(session.current().key == "find:" + item.base, "Fallback keeps the original review key")
 			check(viewer.practice_prompt.text == "Name the highlighted part", "%s: A part Find it cannot ask for is named instead: %s" % [body, item.label])
 			continue
 		finds += 1
 		check(point_on(viewer, item).x >= 0, "%s: A part to find can be clicked: %s" % [body, item.label])
 		check(point_off(viewer, item).x >= 0, "%s: Something else can be clicked by mistake: %s" % [body, item.label])
 	check(finds > 200, "%s: Most parts can be asked as Find it (%d)" % [body, finds])
+	await viewer.end_practice()
+	await viewer.open_practice()
+	check(session.current().is_empty(), "Reopening setup discards the abandoned question")
 
 	viewer.start_practice_session()
 	check(session.prompts.size() == 10 and not session.finished(), "%s: A session has 10 prompts" % body)

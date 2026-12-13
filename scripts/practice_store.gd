@@ -12,6 +12,7 @@ var streak := 0
 var last_day := -1
 var days := 0
 var notice := ""
+var loaded_hash := ""
 
 
 static func valid_entry(entry: Variant) -> bool:
@@ -41,6 +42,7 @@ static func valid(data: Variant) -> bool:
 
 ## Read progress. Returns a notice for the student, or "" when all is well.
 func load_progress() -> String:
+	loaded_hash = ""
 	items.clear()
 	streak = 0
 	last_day = -1
@@ -49,6 +51,7 @@ func load_progress() -> String:
 	if not persist or not FileAccess.file_exists(path):
 		return notice
 	var file := FileAccess.open(path, FileAccess.READ)
+	loaded_hash = FileAccess.get_sha256(path)
 	var parser := JSON.new()
 	var readable := file != null and file.get_length() <= MAX_BYTES
 	if readable:
@@ -73,14 +76,33 @@ func load_progress() -> String:
 func save() -> String:
 	if not persist:
 		return ""
+	# Serialize the comparison and replacement across application instances.
+	var lock := path + ".lock"
+	if DirAccess.make_dir_absolute(lock) != OK:
+		return "Practice progress is locked. This answer has not been saved."
+	var result := save_locked()
+	DirAccess.remove_absolute(lock)
+	return result
+
+
+func save_locked() -> String:
+	var exists := FileAccess.file_exists(path)
+	var current := FileAccess.get_sha256(path) if exists else ""
+	if current != loaded_hash or (exists and current.is_empty()):
+		return "Progress changed elsewhere. This answer was not saved. End and reopen Practice."
 	var data := {"schema_version": 1, "items": items, "streak": streak, "last_day": last_day, "days": days}
+	var text := JSON.stringify(data, "\t")
+	if not valid(data) or text.to_utf8_buffer().size() > MAX_BYTES:
+		return "Practice progress exceeds the storage limits."
 	var file := FileAccess.open(path + ".tmp", FileAccess.WRITE)
 	if file == null:
 		return "Practice progress could not be saved."
-	file.store_string(JSON.stringify(data, "\t"))
+	file.store_string(text)
 	file.flush()
 	var error := file.get_error()
 	file.close()
 	if error == OK:
 		error = DirAccess.rename_absolute(path + ".tmp", path)
+	if error == OK:
+		loaded_hash = text.sha256_text()
 	return "" if error == OK else "Practice progress could not be saved."

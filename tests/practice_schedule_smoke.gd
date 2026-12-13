@@ -95,6 +95,10 @@ func run() -> void:
 	reread.path = path
 	check(reread.load_progress().is_empty(), "Saved progress reads back without a notice")
 	check(reread.items == store.items and reread.streak == 3 and reread.last_day == day and reread.days == 9, "Saved progress reads back unchanged")
+	store.days += 1
+	check(store.save().is_empty(), "The same writer can save repeatedly")
+	check("changed elsewhere" in reread.save(), "A stale writer cannot overwrite progress")
+	check(reread.load_progress().is_empty() and reread.days == store.days, "The newer progress survives")
 	for key in reread.items["find:anatomy.aorta|aorta"]:
 		check(reread.items["find:anatomy.aorta|aorta"][key] is int, "Read values are whole numbers: " + key)
 

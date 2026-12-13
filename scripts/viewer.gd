@@ -4376,7 +4376,7 @@ func show_practice_prompt() -> void:
 			# Hidden from the front, back and both sides, too small at this framing, or the
 			# whole skin: ask for its name instead.
 			prompt.type = "name"
-			prompt.key = PracticeSession.key("name", prompt.base)
+			# Only the presentation changes. Keep the scheduled review and its retry together.
 	if prompt.type == "name":
 		model.set_practice_mask({})
 		model.set_related(item.structures)
@@ -4401,7 +4401,7 @@ func show_practice_prompt() -> void:
 
 func practice_click(position: Vector2) -> void:
 	var prompt: Dictionary = practice_session.current()
-	if practice_answered or prompt.is_empty() or prompt.type != "find":
+	if practice_setup.visible or practice_answered or prompt.is_empty() or prompt.type != "find":
 		return
 	var hit: Dictionary = model.ray_hit(orbit.camera, position)
 	if hit.is_empty():
@@ -4519,6 +4519,7 @@ func end_practice() -> void:
 	if not practice_active:
 		return
 	practice_active = false
+	practice_session.prompts.clear()
 	refresh_input_hint()
 	practice_answered = false
 	practice_panel.visible = false
