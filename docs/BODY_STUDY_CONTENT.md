@@ -1139,6 +1139,15 @@ newly cited NCI page, which changes its medical claims:
 - **Still without conditions:** 45 cards.
 - **Totals:** 278 cards, 282 conditions, one route, 484 sources.
 
+## Revision 32
+
+On 2026-12-12, `body-study-32-draft` revised seven cards and ten conditions,
+added seven references and updated two source addresses. The 278 cards, 282
+conditions and circulation route now cite a catalogue of 491 sources.
+The [preliminary review](audit/STUDY_REVIEW_32.md) records the corrections,
+scope and remaining gaps. All human and expert review fields remain pending.
+The frozen revision 31 packet still describes its original build.
+
 ## Deliberate limits
 
 - **Sources (revision 1).** Claims come only from NIH pages: NHLBI, NIDDK, NICHD and NCI SEER

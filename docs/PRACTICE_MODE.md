@@ -1,7 +1,39 @@
 # Practice mode — design
 
-Status: step 1 of the build order is in the prototype (see "Built so far"); the rest is
-design. Decision: [ADR 0009](decisions/0009-practice-mode.md).
+## Available now
+
+Choose a topic and 5, 10 or 20 questions. The setup bar shows how much of that
+topic you have attempted. During a round it tracks answered prompts, including
+one retry per miss. **Due only** restricts a session to scheduled reviews.
+
+| Topic | What you do |
+| --- | --- |
+| 3D practice | Find a named structure or identify a highlight. A naming fallback retains the Find review key. |
+| Atlas labels | Name a directly mapped part on the loaded reference. Duplicate leaf names are excluded. |
+| Study cards | Match a description to one of four names, then read the function. All 278 cards are included. |
+| Conditions | Match a draft summary to one of four conditions, then read its location. All 282 conditions are included. |
+| Circulation | Choose a possible next step. Both lung branches are covered across 18 transitions. |
+| Mixed quiz | Combine the three text topics. Fresh rounds sample each available topic before filling the remaining places. |
+
+The text quizzes work from any reference. After answering, the model highlights
+explicitly mapped anatomy where available. Missing mappings get a text-only
+notice. A condition highlight identifies a reference location only.
+
+Correct first attempts earn 10 XP. Each 100 XP adds a level. Answer ten distinct
+questions in a local calendar day to meet the daily goal. Open **Badges** to see
+First steps, Explorer, Spotter, Cartographer, Scholar, Casebook and Full circuit.
+Progress comes from the same saved history as spaced review. Repeated correct
+reviews earn XP, but each distinct question counts once toward topic badges.
+
+If another instance saved first, the stale session shows an unsaved-answer
+warning. End and reopen Practice to load the newer file. Concurrent edits are
+not merged. A crash during the brief save may leave a `practice.json.lock`
+directory. Only remove an abandoned lock after closing every instance.
+
+See [ADR 0010](decisions/0010-practice-quizzes.md). The original design below
+includes future work such as typed answers, multi-select cases and route tracing.
+
+## Original design
 
 Practice mode tests a student on the 3D model and brings each item back on a spaced
 schedule. Its purpose is retention. Points and streaks are only light feedback.
@@ -168,7 +200,7 @@ to test, and it is enough for this first version.
 
 Each step lands with its smoke tests and screenshots before the next starts.
 
-## Built so far
+## Initial implementation
 
 Step 1 is in the prototype. Where it differs from or settles the design above:
 

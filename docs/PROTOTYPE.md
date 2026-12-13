@@ -401,14 +401,13 @@ clipboard acceptance remains part of the private device trial.
 
 ## Practice
 
-**Practice** in the top bar tests you on the model
-([ADR 0009](decisions/0009-practice-mode.md), [design](PRACTICE_MODE.md)). Step 1 of
-the design is built: Find it and Name it, spaced review, local progress and a session
-summary. Trace a route, condition cases, the progress view and other scopes come later.
+**Practice** in the top bar opens [3D challenges and quizzes](PRACTICE_MODE.md).
+Pick 5, 10 or 20 questions. Select **Due only** to stop when scheduled reviews run out.
+**Badges** shows seven achievements, including the progress needed for each locked badge.
 
 - **Entering:** exploring controls, panels and surface labels are put aside, and the
-  setup shows how many parts are due and how many are new. A session has up to 10
-  prompts, one per part.
+  setup shows question counts for the selected topic. Each 3D session asks once per
+  part before retries. Hidden and moved anatomy returns to baseline for practice.
 - **Parts:** every structure a study card maps on the loaded body, grouped by card and
   label. A label that two cards share, a structure without geometry and a group of more
   than 40 meshes are left out. Items are keyed by card ID and label, so progress carries
@@ -442,7 +441,9 @@ summary. Trace a route, condition cases, the progress view and other scopes come
   a part such as the diaphragmatic surface of the liver counts as muscle and fades over
   an organ to find.
 
-`tests\practice_schedule_smoke.gd` checks the spacing and the progress file;
+`tests\practice_quiz_smoke.gd` checks atlas coverage, question choices, retries,
+XP, mixed rounds and due-only review.
+`tests\practice_schedule_smoke.gd` checks spacing and progress file conflicts.
 `tests\practice_smoke.gd` checks on both bodies that every part Find it asks for can be
 clicked (and so can something else), then runs sessions through the real click and
 choice paths. `tests\capture_practice.gd -- <folder>` renders the screens.

@@ -68,11 +68,10 @@ Unreviewed medical material stays in private drafts.
 
 ### Practice mode (alongside Stages 4–5)
 
-Spaced-review practice on the 3D model: Find it, Name it, Trace a route and
-Condition cases ([ADR 0009](decisions/0009-practice-mode.md),
-[design](PRACTICE_MODE.md)). Step 1 is in the prototype: Find it, Name it, spaced
-review, local progress and a session summary. Condition cases and routes stay
-labelled draft until reviewed.
+Practice includes Find it, Name it, atlas labels, study and condition quizzes,
+circulation steps, mixed rounds, due-only review and local achievements.
+See [the current scope](PRACTICE_MODE.md) and [ADR 0010](decisions/0010-practice-quizzes.md).
+Multi-select condition cases and tracing a full route on the model remain future work.
 
 ## Stage 5 — Private pilot
 
