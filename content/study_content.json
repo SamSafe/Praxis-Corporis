@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "revision": "body-study-31-draft",
+  "revision": "body-study-32-draft",
   "review_status": "draft",
   "expert_review": "pending",
   "scope": "Private draft explanations covering the chest, abdomen, pelvis, brain, eyes, knees and skin, including selected vessels, kidney interior, intestines, airways, bone tissue, the lymphatic system, deep brain nuclei and the vertebral regions. General anatomy is separate from completeness and accuracy of the supplied source meshes. No source illustrations or video are reused.",
@@ -1827,7 +1827,7 @@
     },
     "tma-upper-limb-veins": {
       "title": "TeachMeAnatomy: Venous drainage of the upper limb",
-      "url": "https://teachmeanatomy.info/upper-limb/veins/"
+      "url": "https://teachmeanatomy.info/upper-limb/vessels/veins/"
     },
     "tma-lower-limb-arteries": {
       "title": "TeachMeAnatomy: Arterial supply to the lower limb",
@@ -1937,9 +1937,37 @@
       "title": "NCI: Pancreatic cancer stages",
       "url": "https://www.cancer.gov/types/pancreatic/stages"
     },
+    "niddk-adrenal-types": {
+      "title": "NIDDK: Types of adrenal insufficiency",
+      "url": "https://www.niddk.nih.gov/health-information/endocrine-diseases/adrenal-insufficiency-addisons-disease/definition-facts"
+    },
+    "ncbi-lung-root": {
+      "title": "NCBI Bookshelf: Anatomy of the lungs",
+      "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK470197/"
+    },
+    "ncbi-superior-tarsal": {
+      "title": "NCBI Bookshelf: Superior tarsal muscle",
+      "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK540964/"
+    },
+    "mlp-ovulation": {
+      "title": "MedlinePlus: Ovulation and egg survival",
+      "url": "https://medlineplus.gov/ency/article/007015.htm"
+    },
+    "mlp-htt": {
+      "title": "MedlinePlus Genetics: Huntington's disease",
+      "url": "https://medlineplus.gov/genetics/condition/huntingtons-disease/"
+    },
+    "mlp-knee-collateral": {
+      "title": "MedlinePlus: Collateral ligament injury",
+      "url": "https://medlineplus.gov/ency/patientinstructions/000671.htm"
+    },
+    "nci-pancreatic-tnm": {
+      "title": "NCI: Pancreatic cancer staging tables",
+      "url": "https://www.cancer.gov/types/pancreatic/hp/pancreatic-treatment-pdq"
+    },
     "nci-gallbladder-stages": {
       "title": "NCI: Gallbladder cancer stages",
-      "url": "https://www.cancer.gov/types/gallbladder/stages"
+      "url": "https://www.cancer.gov/types/gallbladder/hp/gallbladder-treatment-pdq"
     }
   },
   "cards": {
@@ -5931,13 +5959,14 @@
       }
     },
     "anatomy.lung-hilum": {
-      "overview": "The hilum, or root, on the medial side of each lung.",
-      "function": "The only point of attachment for each lung.",
+      "overview": "A region on the inner surface of each lung where the structures of the lung root pass.",
+      "function": "The main bronchus, blood vessels and lymphatic vessels pass through the hilum.",
       "related": [
         "anatomy.lungs",
         "anatomy.bronchi"
       ],
       "source_ids": [
+        "ncbi-lung-root",
         "seer-bronchi"
       ],
       "review_status": "draft",
@@ -7424,13 +7453,14 @@
     },
     "anatomy.fallopian-tubes": {
       "overview": "The two uterine tubes, also called Fallopian tubes or oviducts.",
-      "function": "Fertilization usually occurs in a Fallopian tube, because an egg cell is fertile for only 24 to 48 hours.",
+      "function": "Fertilization usually occurs in a Fallopian tube. After ovulation, the egg generally survives for less than a day.",
       "related": [
         "anatomy.ovaries",
         "anatomy.uterus",
         "anatomy.tube-infundibulum"
       ],
       "source_ids": [
+        "mlp-ovulation",
         "seer-female-tract"
       ],
       "review_status": "draft",
@@ -9222,13 +9252,14 @@
     },
     "anatomy.levator-palpebrae": {
       "overview": "The levator palpebrae superioris, a muscle in each orbit attached to the upper eyelid.",
-      "function": "It is the only muscle that raises the upper eyelid.",
+      "function": "It raises the upper eyelid. The superior tarsal muscle helps keep the lid elevated.",
       "related": [
         "anatomy.extraocular-muscles",
         "anatomy.conjunctiva",
         "anatomy.eyes"
       ],
       "source_ids": [
+        "ncbi-superior-tarsal",
         "tm-extraocular"
       ],
       "review_status": "draft",
@@ -17415,7 +17446,7 @@
     },
     "anatomy.forearm-extensors": {
       "overview": "The muscles at the back of the forearm, in a superficial and a deep layer separated by fascia. Four superficial muscles (extensor carpi radialis brevis, extensor digitorum, extensor digiti minimi and extensor carpi ulnaris) share a tendon origin on the lateral epicondyle of the humerus; the brachioradialis, extensor carpi radialis longus and anconeus are also superficial. The deep layer holds the supinator and muscles that act on the thumb and index finger.",
-      "function": "They extend the wrist and fingers, and all are supplied by the radial nerve. The brachioradialis is the exception in action: it bends the elbow.",
+      "function": "Many extend the wrist or fingers. The supinator turns the forearm palm up, the brachioradialis bends the elbow and the anconeus helps straighten and stabilize it. The radial nerve and its branches supply this group.",
       "related": [
         "anatomy.forearm-bones",
         "anatomy.humerus",
@@ -18028,7 +18059,7 @@
       }
     },
     "anatomy.foot-muscles": {
-      "overview": "The muscles that lie within each foot. Two are on its upper surface (the extensor digitorum brevis and extensor hallucis brevis), supplied by the deep fibular nerve. Ten are on the sole in four layers, supplied by the medial and lateral plantar nerves: the first layer holds the abductor hallucis, flexor digitorum brevis and abductor digiti minimi; the second the quadratus plantae (flexor accessorius) and four lumbricals; the third the flexor hallucis brevis and adductor hallucis.",
+      "overview": "The muscles that lie within each foot. Two are on its upper surface (the extensor digitorum brevis and extensor hallucis brevis), supplied by the deep fibular nerve. The muscles on the sole are arranged in four layers, supplied by the medial and lateral plantar nerves: the first layer holds the abductor hallucis, flexor digitorum brevis and abductor digiti minimi; the second the quadratus plantae (flexor accessorius) and four lumbricals; the third the flexor hallucis brevis, adductor hallucis and flexor digiti minimi brevis. The fourth layer contains three plantar and four dorsal interossei.",
       "function": "They give fine control of the toes and help hold up the arches of the foot.",
       "related": [
         "anatomy.foot-bones",
@@ -18218,7 +18249,7 @@
     },
     "anatomy.hand-muscles": {
       "overview": "The small muscles that lie within each hand: the thenar muscles at the base of the thumb (abductor pollicis brevis, flexor pollicis brevis and opponens pollicis), the hypothenar muscles at the base of the little finger (abductor digiti minimi, flexor digiti minimi brevis and opponens digiti minimi), the adductor pollicis, four lumbricals that arise from the tendons of the flexor digitorum profundus, and the palmar and dorsal interossei.",
-      "function": "They make the hand's fine movements. The thenar muscles move the thumb, including turning it to meet the fingers (opposition), and are supplied by the median nerve. The hypothenar muscles move the little finger and are supplied by the ulnar nerve. The lumbricals bend the knuckles while straightening the finger joints.",
+      "function": "They make the hand's fine movements. The thenar muscles move the thumb, including turning it to meet the fingers (opposition), and are mainly supplied by the median nerve. The deep head of flexor pollicis brevis typically receives ulnar nerve fibres. The hypothenar muscles move the little finger and are supplied by the ulnar nerve. The lumbricals bend the knuckles while straightening the finger joints.",
       "related": [
         "anatomy.hand-bones",
         "anatomy.forearm-flexors",
@@ -19098,7 +19129,7 @@
       }
     },
     "anatomy.leg-veins": {
-      "overview": "The veins of each leg. Two large superficial veins run under the skin, both starting from the dorsal venous arch of the foot. The great saphenous vein climbs the inner side of the leg, in front of the medial malleolus and behind the knee, to join the femoral vein just below the inguinal ligament; the small saphenous vein runs up the back of the calf, behind the lateral malleolus, to join the popliteal vein behind the knee. The deep veins lie beneath the deep fascia beside the arteries and share their names. The plantar veins of the sole form the posterior tibial veins, which with the anterior tibial and fibular veins form the popliteal vein behind the knee. This continues up the thigh as the femoral vein, which receives the deep femoral vein and becomes the external iliac vein under the inguinal ligament.",
+      "overview": "The veins of each leg. Two large superficial veins run under the skin, both starting from the dorsal venous arch of the foot. The great saphenous vein climbs the inner side of the leg, in front of the medial malleolus and behind the medial condyle at the knee, to join the femoral vein just below the inguinal ligament; the small saphenous vein runs up the back of the calf, behind the lateral malleolus, to join the popliteal vein behind the knee. The deep veins lie beneath the deep fascia beside the arteries and share their names. The plantar veins of the sole form the posterior tibial veins, which with the anterior tibial and fibular veins form the popliteal vein behind the knee. This continues up the thigh as the femoral vein, which receives the deep femoral vein and becomes the external iliac vein under the inguinal ligament.",
       "function": "They return blood from the legs to the heart. The superficial veins drain into the deep veins, and valves stop blood flowing back; the superior and inferior gluteal veins drain the buttock into the internal iliac vein. The great saphenous vein can be taken out and used as a graft in coronary artery bypass surgery.",
       "related": [
         "anatomy.leg-arteries",
@@ -20152,7 +20183,7 @@
   "conditions": {
     "condition.aortic-stenosis": {
       "title": "Aortic stenosis",
-      "summary": "The aortic valve opening is too small or narrow, for example when the valve forms with two flaps instead of three. Valve problems can make the heart work harder and affect its ability to pump blood.",
+      "summary": "Narrowing of the aortic valve makes the heart work harder to push blood into the aorta. A valve that develops with two flaps instead of three can become narrowed.",
       "location": "The aortic valve is at the outlet from the left ventricle into the aorta.",
       "focus_id": "anatomy.heart.valve.aortic",
       "related_anatomy": [
@@ -21426,7 +21457,7 @@
     },
     "condition.pancreatic-cancer": {
       "title": "Pancreatic cancer",
-      "summary": "Pancreatic cancer can develop from two kinds of cells in the pancreas: exocrine cells and endocrine cells (pancreatic neuroendocrine tumors). Stage III cancer has spread to major blood vessels near the pancreas, such as the portal vein, common hepatic artery, celiac axis (trunk) and superior mesenteric artery.",
+      "summary": "Pancreatic cancer can develop from two kinds of cells in the pancreas: exocrine cells and endocrine cells (pancreatic neuroendocrine tumors). In exocrine pancreatic cancer, stage III means there is no distant spread and the cancer involves at least four regional lymph nodes or at least one of these arteries: the celiac axis, superior mesenteric artery or common hepatic artery.",
       "location": "The pancreas releases digestive enzymes into the small intestine and hormones such as insulin into the blood.",
       "focus_id": "anatomy.pancreas",
       "related_anatomy": [
@@ -21443,7 +21474,8 @@
         "nci-pancreatic-cancer",
         "seer-accessory",
         "niddk-digestive",
-        "nci-pancreatic-stages"
+        "nci-pancreatic-stages",
+        "nci-pancreatic-tnm"
       ],
       "review_status": "draft",
       "expert_review": "pending",
@@ -21733,7 +21765,7 @@
     "condition.ptosis": {
       "title": "Ptosis (drooping eyelid)",
       "summary": "A drooping upper eyelid, one of the common eyelid disorders.",
-      "location": "The levator palpebrae superioris is the only muscle that raises the upper eyelid.",
+      "location": "The levator palpebrae superioris raises the upper eyelid. The superior tarsal muscle helps maintain its position.",
       "focus_id": "anatomy.levator-palpebrae",
       "related_anatomy": [
         "anatomy.levator-palpebrae"
@@ -21745,6 +21777,7 @@
       "geometry_mode": "reference_location_only",
       "source_ids": [
         "mlp-eyelid-disorders",
+        "ncbi-superior-tarsal",
         "tm-extraocular"
       ],
       "review_status": "draft",
@@ -22259,8 +22292,8 @@
       "not_depicted": "Tumors are not depicted."
     },
     "condition.adrenal-insufficiency": {
-      "title": "Adrenal insufficiency (Addison's disease)",
-      "summary": "The adrenal glands do not make enough of certain hormones, including cortisol, which is essential for life. The most common symptoms are fatigue, muscle weakness, loss of appetite, weight loss and abdominal pain.",
+      "title": "Adrenal insufficiency",
+      "summary": "The adrenal glands produce too little cortisol and sometimes too little of other hormones. The primary form is called Addison's disease. Secondary and tertiary forms involve problems with signals to the glands. Symptoms can include fatigue, weakness, poor appetite, weight loss and abdominal pain.",
       "location": "The adrenal glands sit on top of the kidneys.",
       "focus_id": "anatomy.adrenal-glands",
       "related_anatomy": [
@@ -22272,6 +22305,7 @@
       "geometry_mode": "reference_location_only",
       "source_ids": [
         "niddk-adrenal-insufficiency",
+        "niddk-adrenal-types",
         "nci-def-adrenal-gland"
       ],
       "review_status": "draft",
@@ -22937,7 +22971,7 @@
     },
     "condition.testicular-torsion": {
       "title": "Testicular torsion",
-      "summary": "Twisting of the spermatic cord, which supports the testes in the scrotum, cutting off the blood supply to the testicle. It causes sudden severe pain and needs surgery as soon as possible; done within 6 hours, most of the testicle can usually be saved.",
+      "summary": "The spermatic cord twists and cuts off blood flow to the testicle. Sudden, severe testicular pain needs immediate emergency assessment. Delaying treatment increases the risk of losing the testicle.",
       "location": "The testes lie inside the scrotum.",
       "focus_id": "anatomy.testes",
       "related_anatomy": [
@@ -23367,7 +23401,7 @@
     },
     "condition.huntingtons": {
       "title": "Huntington's disease",
-      "summary": "An inherited disease that causes certain nerve cells in the brain to waste away. Symptoms usually appear in middle age, starting with uncontrolled movements, clumsiness and balance problems; later it can take away the ability to walk, talk and swallow. A person whose parent has it has a 50% chance of getting it. There is no cure, but medicines can help manage some symptoms.",
+      "summary": "An inherited disease that causes certain nerve cells in the brain to waste away. Symptoms usually appear in middle age, starting with uncontrolled movements, clumsiness and balance problems; later it can take away the ability to walk, talk and swallow. When one parent carries one expanded copy of the HTT gene and the other has no expansion, each child has a 50% chance of inheriting that expanded copy. There is no cure, but medicines can help manage some symptoms.",
       "location": "Huntington's disease causes certain nerve cells in the brain to waste away.",
       "focus_id": "anatomy.brain",
       "related_anatomy": [
@@ -23379,7 +23413,8 @@
       ],
       "geometry_mode": "reference_location_only",
       "source_ids": [
-        "mlp-huntingtons"
+        "mlp-huntingtons",
+        "mlp-htt"
       ],
       "review_status": "draft",
       "expert_review": "pending",
@@ -23841,7 +23876,7 @@
     },
     "condition.gallbladder-cancer": {
       "title": "Gallbladder cancer",
-      "summary": "A rare cancer of the gallbladder. Gallstones are the most common risk factor, although the overall risk is low. People rarely have symptoms in the early stages; symptoms can include jaundice (yellowing of the skin and whites of the eyes), pain above the stomach, fever, nausea and vomiting, bloating and lumps in the abdomen. In stage IVA, cancer has spread to the portal vein or hepatic artery, or to two or more organs or structures other than the liver.",
+      "summary": "A rare cancer of the gallbladder. Gallstones are the most common risk factor, although the overall risk is low. People rarely have symptoms in the early stages; symptoms can include jaundice (yellowing of the skin and whites of the eyes), pain above the stomach, fever, nausea and vomiting, bloating and lumps in the abdomen. In stage IVA, the tumor invades the main portal vein, the hepatic artery or at least two structures outside the liver. Up to three regional lymph nodes may be affected, with no distant spread.",
       "location": "The gallbladder is a pear-shaped organ just under the liver that stores bile, a fluid made by the liver.",
       "focus_id": "anatomy.gallbladder",
       "related_anatomy": [
@@ -25267,7 +25302,7 @@
       "not_depicted": "Heart muscle inflammation is not depicted."
     },
     "condition.renal-artery-stenosis": {
-      "title": "Renal artery stenosis (renovascular hypertension)",
+      "title": "Renal artery stenosis",
       "summary": "Narrowing of one or both renal arteries, which carry blood to the kidneys from the aorta. About 90 percent of cases are caused by atherosclerosis and most others by fibromuscular dysplasia. It often has no symptoms until it is severe; its signs are high blood pressure (renovascular hypertension), decreased kidney function or both.",
       "location": "The renal arteries branch from the abdominal aorta, and each enters a kidney at its hilum.",
       "focus_id": "anatomy.renal-arteries",
@@ -26238,7 +26273,7 @@
     },
     "condition.raynauds": {
       "title": "Raynaud's phenomenon",
-      "summary": "Blood vessels in the fingers and toes narrow, usually in response to cold or emotional stress, and limit blood flow. In an attack the skin turns white, then blue and numb, then red with tingling or throbbing as blood returns. Primary Raynaud's has no known cause and is usually mild; secondary Raynaud's is linked to another condition, such as lupus or scleroderma, and is usually more serious.",
+      "summary": "Blood vessels in the fingers and toes narrow, usually in response to cold or emotional stress, and limit blood flow. During an attack the skin may become pale or blue and feel numb. It may flush and tingle as blood returns. Primary Raynaud's has no known cause and is usually mild; secondary Raynaud's is linked to another condition, such as lupus or scleroderma, and is usually more serious.",
       "location": "The radial and ulnar arteries carry blood down the forearm to the hand, where the source shows the palmar arches and the arteries of the fingers.",
       "focus_id": "anatomy.arm-arteries",
       "related_anatomy": [
@@ -26282,7 +26317,7 @@
     },
     "condition.collateral-ligament-injury": {
       "title": "Collateral ligament injury (knee)",
-      "summary": "An injury to the medial or lateral collateral ligament, the most common problem affecting the knee joint. It is caused by a force applied to the side of the knee while the foot is on the ground: a sideways blow to a straightened knee, such as a rugby tackle, can rupture the medial collateral ligament and damage the medial meniscus, and when the ACL is also injured this is called the 'unhappy triad'. Knee ligaments can also tear when the knee is overextended or twisted.",
+      "summary": "A stretch or tear of the medial or lateral collateral ligament. A blow to either side of the knee or a twisting injury can damage these ligaments.",
       "location": "The medial collateral ligament runs from the inner side of the lower thigh bone to the top of the shin bone; the lateral collateral ligament runs from the outer side of the thigh bone to the head of the fibula. They steady the knee's hinge motion, preventing excessive sideways movement.",
       "focus_id": "anatomy.mcl",
       "related_anatomy": [
@@ -26295,6 +26330,7 @@
       ],
       "geometry_mode": "reference_location_only",
       "source_ids": [
+        "mlp-knee-collateral",
         "tm-knee",
         "niams-sports-injuries"
       ],
