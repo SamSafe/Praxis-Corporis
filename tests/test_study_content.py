@@ -47,6 +47,34 @@ def resolve(content, identity, available):
 
 
 class StudyContentTests(unittest.TestCase):
+    def test_practice_topics_and_traces_are_draft_and_explicit(self):
+        study = json.loads((ROOT / "content/study_content.json").read_text(encoding="utf-8"))
+        practice = json.loads((ROOT / "content/practice_content.json").read_text(encoding="utf-8"))
+        self.assertEqual(practice["review_status"], "draft")
+        self.assertEqual(practice["human_source_review"], "pending")
+        self.assertEqual(practice["expert_review"], "pending")
+        cards = [card for group in practice["systems"].values() for card in group]
+        self.assertCountEqual(cards, study["cards"].keys())
+        self.assertEqual(len(practice["systems"]), 11)
+        for record in study["conditions"].values():
+            self.assertTrue(set(record["related_anatomy"]) <= study["cards"].keys())
+        self.assertGreaterEqual(len(practice["vignettes"]), 12)
+        for identity, vignette in practice["vignettes"].items():
+            self.assertTrue(vignette.strip())
+            self.assertTrue(study["conditions"][identity]["source_ids"])
+        for path in practice["paths"].values():
+            self.assertTrue(is_approved_source(path["source"]))
+            self.assertGreaterEqual(len(path["steps"]), 5)
+            self.assertEqual(len(set(name for name, _ in path["steps"])), len(path["steps"]))
+            for name, card in path["steps"]:
+                self.assertTrue(name.strip())
+                if card:
+                    self.assertIn(card, study["cards"])
+        presets = (ROOT / "export_presets.cfg").read_text(encoding="utf-8")
+        for line in presets.splitlines():
+            if line.startswith("include_filter="):
+                self.assertIn("content/practice_content.json", line)
+
     def test_assistant_source_checks_do_not_promote_human_review(self):
         content = json.loads((ROOT / "content/study_content.json").read_text())
         records = [content, *content["cards"].values(), *content["routes"].values(), *content["conditions"].values()]

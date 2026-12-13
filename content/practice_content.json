@@ -1,0 +1,474 @@
+{
+  "review_status": "draft",
+  "human_source_review": "pending",
+  "expert_review": "pending",
+  "vignettes": {
+    "condition.aortic-stenosis": "The left ventricle must work harder to eject blood. Imaging shows a narrowed valve opening at the entrance to the aorta.",
+    "condition.mitral-regurgitation": "During a ventricular contraction, blood leaks back into the left atrium. The valve separating the two left chambers has failed to seal.",
+    "condition.coronary-heart-disease": "Plaque has narrowed the vessels that supply the heart muscle itself. Less blood can reach that muscle.",
+    "condition.copd": "A patient with persistent airflow obstruction has damage to the walls between air sacs and chronic bronchitis with thick mucus.",
+    "condition.asthma": "During attacks, a patient's airways become inflamed and narrower. The patient has particular difficulty breathing out.",
+    "condition.gallstones": "A patient develops sudden pain. Imaging shows a hard deposit that formed in the gallbladder and has obstructed a bile duct.",
+    "condition.kidney-stones": "A patient has sharp pain in the flank and groin. A solid mineral deposit formed in the kidney and is moving through the urinary tract.",
+    "condition.bph": "A patient struggles to empty the bladder. Examination shows that noncancerous growth of the prostate has compressed the urethra.",
+    "condition.cataracts": "An older patient reports blurred vision and faded colours. Examination shows a cloudy area within the lens.",
+    "condition.glaucoma": "An eye examination identifies damage to the optic nerve. The patient had noticed no symptoms in the early stages.",
+    "condition.acl-injury": "An athlete lands from a jump and twists a knee. Imaging shows a tear of the anterior cruciate ligament.",
+    "condition.meniscus-tear": "After pivoting on one leg, a patient has a tear in one of the knee's shock-absorbing pads of cartilage."
+  },
+  "systems": {
+    "Circulatory": [
+      "anatomy.heart",
+      "anatomy.heart.chambers",
+      "anatomy.heart.septum",
+      "anatomy.heart.atrium.right",
+      "anatomy.heart.atrium.left",
+      "anatomy.heart.ventricle.right",
+      "anatomy.heart.ventricle.left",
+      "anatomy.heart.valves",
+      "anatomy.heart.valve.tricuspid",
+      "anatomy.heart.valve.pulmonary",
+      "anatomy.heart.valve.mitral",
+      "anatomy.heart.valve.aortic",
+      "anatomy.aorta",
+      "anatomy.coronary.left",
+      "anatomy.coronary.right",
+      "anatomy.vena-cava.superior",
+      "anatomy.vena-cava.inferior",
+      "anatomy.pulmonary-veins",
+      "anatomy.portal-vein",
+      "anatomy.pulmonary-arteries",
+      "anatomy.coronary-sinus",
+      "anatomy.cardiac-veins",
+      "anatomy.aorta.ascending",
+      "anatomy.aorta.arch",
+      "anatomy.aorta.descending",
+      "anatomy.aortic-arch-branches",
+      "anatomy.celiac-trunk",
+      "anatomy.mesenteric-artery.superior",
+      "anatomy.mesenteric-artery.inferior",
+      "anatomy.renal-arteries",
+      "anatomy.renal-veins",
+      "anatomy.hepatic-arteries",
+      "anatomy.coronary.lad",
+      "anatomy.coronary.circumflex",
+      "anatomy.coronary.right-branches",
+      "anatomy.ophthalmic-vessels",
+      "anatomy.central-retinal-vessels",
+      "anatomy.uterine-vessels",
+      "anatomy.hepatic-veins",
+      "anatomy.splenic-vessels",
+      "anatomy.mesenteric-veins",
+      "anatomy.colic-vessels",
+      "anatomy.rectal-vessels",
+      "anatomy.cystic-vessels",
+      "anatomy.iliac-veins",
+      "anatomy.brachiocephalic-veins",
+      "anatomy.carotid-arteries",
+      "anatomy.subclavian-arteries",
+      "anatomy.leg-arteries",
+      "anatomy.internal-jugular-veins",
+      "anatomy.heart.papillary-muscles",
+      "anatomy.venae-cavae",
+      "anatomy.iliac-arteries",
+      "anatomy.leg-veins",
+      "anatomy.arm-arteries",
+      "anatomy.arm-veins"
+    ],
+    "Respiratory": [
+      "anatomy.lungs",
+      "anatomy.lung.left",
+      "anatomy.lung.right",
+      "anatomy.trachea",
+      "anatomy.bronchi",
+      "anatomy.larynx",
+      "anatomy.epiglottis",
+      "anatomy.tracheal-cartilage",
+      "anatomy.lung.right.lobes",
+      "anatomy.lung.left.lobes",
+      "anatomy.lung-hilum",
+      "anatomy.carina",
+      "anatomy.bronchial-cartilage",
+      "anatomy.sinuses",
+      "anatomy.nasal-cartilages"
+    ],
+    "Nervous": [
+      "anatomy.brain",
+      "anatomy.cerebellum",
+      "anatomy.brainstem",
+      "anatomy.thalamus",
+      "anatomy.hypothalamus",
+      "anatomy.corpus-callosum",
+      "anatomy.eyes",
+      "anatomy.cornea",
+      "anatomy.iris",
+      "anatomy.lens",
+      "anatomy.retina",
+      "anatomy.macula",
+      "anatomy.optic-nerves",
+      "anatomy.pupil",
+      "anatomy.ciliary-body",
+      "anatomy.choroid",
+      "anatomy.vitreous",
+      "anatomy.sclera",
+      "anatomy.conjunctiva",
+      "anatomy.optic-chiasm",
+      "anatomy.olfactory-bulbs",
+      "anatomy.pineal-gland",
+      "anatomy.brain-ventricles",
+      "anatomy.dura-mater",
+      "anatomy.spinal-cord",
+      "anatomy.cerebral-hemispheres",
+      "anatomy.motor-cortex",
+      "anatomy.sensory-cortex",
+      "anatomy.auditory-cortex",
+      "anatomy.basal-ganglia",
+      "anatomy.substantia-nigra",
+      "anatomy.fovea",
+      "anatomy.optic-disc",
+      "anatomy.aqueous-humor",
+      "anatomy.eye-drainage",
+      "anatomy.hippocampus",
+      "anatomy.amygdala",
+      "anatomy.orbital-nerves",
+      "anatomy.ear"
+    ],
+    "Digestive": [
+      "anatomy.liver",
+      "anatomy.gallbladder",
+      "anatomy.bile-duct.common",
+      "anatomy.pancreas",
+      "anatomy.small-intestine",
+      "anatomy.colon",
+      "anatomy.appendix",
+      "anatomy.duodenum",
+      "anatomy.jejunum",
+      "anatomy.ileum",
+      "anatomy.ileocecal-valve",
+      "anatomy.cecum",
+      "anatomy.sigmoid-colon",
+      "anatomy.rectum",
+      "anatomy.liver-lobes",
+      "anatomy.cystic-duct",
+      "anatomy.pancreatic-ducts",
+      "anatomy.hepatic-ducts",
+      "anatomy.stomach",
+      "anatomy.esophagus",
+      "anatomy.tongue",
+      "anatomy.teeth",
+      "anatomy.soft-palate",
+      "anatomy.salivary-glands",
+      "anatomy.colon-segments",
+      "anatomy.parotid-glands"
+    ],
+    "Urinary": [
+      "anatomy.kidneys",
+      "anatomy.kidney.left",
+      "anatomy.kidney.right",
+      "anatomy.bladder",
+      "anatomy.ureters",
+      "anatomy.kidney-capsule",
+      "anatomy.renal-cortex",
+      "anatomy.renal-medulla",
+      "anatomy.renal-pyramids",
+      "anatomy.renal-papillae",
+      "anatomy.minor-calyces",
+      "anatomy.major-calyces",
+      "anatomy.renal-pelvis",
+      "anatomy.kidney-hilum",
+      "anatomy.urethra",
+      "anatomy.bladder-trigone"
+    ],
+    "Reproductive": [
+      "anatomy.uterus",
+      "anatomy.ovaries",
+      "anatomy.prostate",
+      "anatomy.fallopian-tubes",
+      "anatomy.tube-infundibulum",
+      "anatomy.cervix",
+      "anatomy.vagina",
+      "anatomy.broad-ligament",
+      "anatomy.uterus-fundus",
+      "anatomy.vas-deferens",
+      "anatomy.seminal-vesicles",
+      "anatomy.ejaculatory-ducts",
+      "anatomy.uterine-ligaments",
+      "anatomy.ovarian-ligaments",
+      "anatomy.testes",
+      "anatomy.epididymis",
+      "anatomy.penis",
+      "anatomy.breasts",
+      "anatomy.prostate-zones",
+      "anatomy.scrotum",
+      "anatomy.vulva"
+    ],
+    "Endocrine": [
+      "anatomy.pituitary",
+      "anatomy.adrenal-glands",
+      "anatomy.thyroid",
+      "anatomy.parathyroid-glands"
+    ],
+    "Lymphatic": [
+      "anatomy.spleen",
+      "anatomy.thymus",
+      "anatomy.lymph-node",
+      "anatomy.tonsils",
+      "anatomy.adenoids",
+      "anatomy.lingual-tonsils"
+    ],
+    "Skeletal": [
+      "anatomy.knee",
+      "anatomy.femur",
+      "anatomy.tibia",
+      "anatomy.knee-cartilage",
+      "anatomy.meniscus",
+      "anatomy.acl",
+      "anatomy.pcl",
+      "anatomy.mcl",
+      "anatomy.lcl",
+      "anatomy.compact-bone",
+      "anatomy.spongy-bone",
+      "anatomy.pelvis",
+      "anatomy.hyoid",
+      "anatomy.patellar-ligament",
+      "anatomy.vertebral-column",
+      "anatomy.sternum",
+      "anatomy.ribs",
+      "anatomy.clavicles",
+      "anatomy.scapulae",
+      "anatomy.humerus",
+      "anatomy.forearm-bones",
+      "anatomy.hand-bones",
+      "anatomy.foot-bones",
+      "anatomy.sacrum",
+      "anatomy.mandible",
+      "anatomy.maxillae",
+      "anatomy.nasal-bones",
+      "anatomy.intervertebral-disks",
+      "anatomy.patella",
+      "anatomy.fibula",
+      "anatomy.coccyx",
+      "anatomy.cervical-vertebrae",
+      "anatomy.thoracic-vertebrae",
+      "anatomy.lumbar-vertebrae",
+      "anatomy.skull",
+      "anatomy.flexor-retinaculum"
+    ],
+    "Muscular": [
+      "anatomy.quadriceps-tendon",
+      "anatomy.extraocular-muscles",
+      "anatomy.levator-palpebrae",
+      "anatomy.larynx-muscles",
+      "anatomy.vocal-folds",
+      "anatomy.diaphragm",
+      "anatomy.pharynx-muscles",
+      "anatomy.intercostal-muscles",
+      "anatomy.pectoralis-major",
+      "anatomy.deltoids",
+      "anatomy.biceps-brachii",
+      "anatomy.triceps-brachii",
+      "anatomy.trapezius",
+      "anatomy.gluteus-maximus",
+      "anatomy.quadriceps",
+      "anatomy.hamstrings",
+      "anatomy.calf-muscles",
+      "anatomy.tibialis-anterior",
+      "anatomy.gluteus-medius",
+      "anatomy.gluteus-minimus",
+      "anatomy.deep-back-muscles",
+      "anatomy.scalenes",
+      "anatomy.sternocleidomastoid",
+      "anatomy.infrahyoid-muscles",
+      "anatomy.prevertebral-muscles",
+      "anatomy.digastric",
+      "anatomy.rotator-cuff",
+      "anatomy.teres-major",
+      "anatomy.forearm-flexors",
+      "anatomy.hip-adductors",
+      "anatomy.sartorius",
+      "anatomy.pelvic-floor",
+      "anatomy.anterior-leg-muscles",
+      "anatomy.fibularis-muscles",
+      "anatomy.deep-calf-muscles",
+      "anatomy.plantaris",
+      "anatomy.foot-muscles",
+      "anatomy.hand-muscles",
+      "anatomy.serratus-posterior",
+      "anatomy.suboccipital-muscles",
+      "anatomy.pectineus",
+      "anatomy.suprahyoid-muscles",
+      "anatomy.tongue-muscles",
+      "anatomy.iliopsoas",
+      "anatomy.muscles-of-mastication",
+      "anatomy.rectus-abdominis",
+      "anatomy.abdominal-obliques",
+      "anatomy.quadratus-lumborum",
+      "anatomy.latissimus-dorsi",
+      "anatomy.serratus-anterior",
+      "anatomy.levator-scapulae",
+      "anatomy.rhomboids",
+      "anatomy.pectoralis-minor",
+      "anatomy.subclavius",
+      "anatomy.anterior-arm-muscles",
+      "anatomy.forearm-extensors",
+      "anatomy.deep-hip-rotators",
+      "anatomy.tensor-fasciae-latae"
+    ],
+    "Integumentary": [
+      "anatomy.skin"
+    ]
+  },
+  "aliases": {
+    "toward either lung": [
+      "pulmonary trunk",
+      "main pulmonary artery"
+    ],
+    "through the body and back": [
+      "systemic circulation"
+    ],
+    "left lung: gas exchange": [
+      "left lung",
+      "left lung gas exchange"
+    ],
+    "right lung: gas exchange": [
+      "right lung",
+      "right lung gas exchange"
+    ],
+    "lateral corticospinal tract in the spinal cord": [
+      "lateral corticospinal tract",
+      "lateral corticospinal tract in spinal cord"
+    ],
+    "mitral valve": [
+      "bicuspid valve",
+      "left atrioventricular valve"
+    ],
+    "tricuspid valve": [
+      "right atrioventricular valve"
+    ],
+    "patella": [
+      "kneecap"
+    ],
+    "clavicle": [
+      "collarbone"
+    ],
+    "sternum": [
+      "breastbone"
+    ],
+    "scapula": [
+      "shoulder blade"
+    ],
+    "femur": [
+      "thigh bone"
+    ],
+    "tibia": [
+      "shin bone"
+    ],
+    "mandible": [
+      "lower jaw"
+    ],
+    "uterus": [
+      "womb"
+    ],
+    "esophagus": [
+      "oesophagus"
+    ],
+    "acl": [
+      "anterior cruciate ligament"
+    ],
+    "pcl": [
+      "posterior cruciate ligament"
+    ],
+    "mcl": [
+      "medial collateral ligament"
+    ],
+    "lcl": [
+      "lateral collateral ligament"
+    ],
+    "heart attack": [
+      "myocardial infarction",
+      "mi"
+    ],
+    "optic chiasm": [
+      "optic chiasma"
+    ],
+    "optic nerve": [
+      "cranial nerve II"
+    ]
+  },
+  "paths": {
+    "vision": {
+      "title": "Visual pathway",
+      "source": "https://www.ncbi.nlm.nih.gov/sites/books/NBK542287/",
+      "scope": "Major pathway for conscious vision. Only some fibres cross at the chiasm.",
+      "steps": [
+        [
+          "Retina",
+          "anatomy.retina"
+        ],
+        [
+          "Optic nerve",
+          "anatomy.optic-nerves"
+        ],
+        [
+          "Optic chiasm",
+          "anatomy.optic-chiasm"
+        ],
+        [
+          "Optic tract",
+          ""
+        ],
+        [
+          "Lateral geniculate nucleus",
+          ""
+        ],
+        [
+          "Optic radiations",
+          ""
+        ],
+        [
+          "Visual cortex",
+          ""
+        ]
+      ]
+    },
+    "motor": {
+      "title": "Lateral corticospinal pathway",
+      "source": "https://www.ncbi.nlm.nih.gov/sites/books/NBK535423/",
+      "scope": "Follow the descending motor fibres that cross in the lower medulla. The cord highlight shows the surrounding structure.",
+      "steps": [
+        [
+          "Motor cortex",
+          "anatomy.motor-cortex"
+        ],
+        [
+          "Corona radiata",
+          ""
+        ],
+        [
+          "Internal capsule",
+          ""
+        ],
+        [
+          "Cerebral peduncle",
+          ""
+        ],
+        [
+          "Pons",
+          ""
+        ],
+        [
+          "Medullary pyramid",
+          ""
+        ],
+        [
+          "Pyramidal decussation",
+          ""
+        ],
+        [
+          "Lateral corticospinal tract in the spinal cord",
+          "anatomy.spinal-cord"
+        ]
+      ]
+    }
+  }
+}
