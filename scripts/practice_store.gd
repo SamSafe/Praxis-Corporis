@@ -50,8 +50,8 @@ func load_progress() -> String:
 	notice = ""
 	if not persist or not FileAccess.file_exists(path):
 		return notice
-	var file := FileAccess.open(path, FileAccess.READ)
 	loaded_hash = FileAccess.get_sha256(path)
+	var file := FileAccess.open(path, FileAccess.READ)
 	var parser := JSON.new()
 	var readable := file != null and file.get_length() <= MAX_BYTES
 	if readable:

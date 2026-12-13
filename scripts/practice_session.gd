@@ -1,9 +1,9 @@
 extends RefCounted
-## One Practice session (ADR 0009, docs/PRACTICE_MODE.md): the items the loaded body can
-## test, the prompts of this session, answer checking and the session's results. It adds
-## no medical content: prompts use the catalogue labels of structures named on study cards.
+## Practice sessions combine spaced reviews with the active reference or study quiz.
 
 const Schedule = preload("res://scripts/practice_schedule.gd")
+const Quiz = preload("res://scripts/practice_quiz.gd")
+var quiz := Quiz.new()
 
 const TYPES := ["find", "name"]
 const MAX_MESHES := 40 # Larger groups (a whole system) are not one thing to find or name.
@@ -27,6 +27,8 @@ var rng := RandomNumberGenerator.new()
 ## too large to be one answer. Item keys use card IDs and labels, not source node IDs,
 ## so progress carries across reference bodies.
 func build_pool(model: Node3D, content: RefCounted) -> void:
+	quiz.build(content.data)
+	quiz.build_atlas(model)
 	pool.clear()
 	by_base.clear()
 	var groups := {}
@@ -79,20 +81,46 @@ static func key(type: String, base: String) -> String:
 
 
 ## Choose this session's prompts from the pool and the student's progress.
-func start(entries: Dictionary, types: Array, day: int, size: int = Schedule.SESSION_SIZE) -> void:
+func candidates_for(types: Array, deck: String, entries: Dictionary, day: int, due_only: bool) -> Array[String]:
+	var candidates: Array[String] = []
+	if deck.is_empty():
+		for part in pool:
+			for type in types:
+				if type in TYPES:
+					candidates.append(key(type, part.base))
+	else:
+		for base in quiz.decks[deck]:
+			candidates.append(key(quiz.records[base].kind, base))
+	if due_only:
+		return candidates.filter(func(k: String) -> bool: return entries.has(k) and Schedule.is_due(entries[k], day))
+	return candidates
+
+
+func start(entries: Dictionary, types: Array, day: int, size: int = Schedule.SESSION_SIZE, deck: String = "", due_only: bool = false) -> void:
 	prompts.clear()
 	results.clear()
 	index = 0
 	score = 0
 	streak = 0
 	best_streak = 0
-	var candidates: Array[String] = []
-	for item in pool:
-		for type in types:
-			if type in TYPES:
-				candidates.append(key(type, item.base))
+	var candidates := candidates_for(types, deck, entries, day, due_only)
 	# One prompt per item: never find and name the same part in one session.
 	var picked := Schedule.pick(entries, candidates, day, candidates.size(), rng)
+	# In a mixed round without due reviews, sample each topic before filling
+	# randomly. Otherwise the small circulation deck rarely gets a turn.
+	if deck == "mixed" and not picked.is_empty() and not entries.has(picked[0]):
+		var featured: Array[String] = []
+		var topics := {}
+		for candidate in picked:
+			if entries.has(candidate):
+				break
+			var topic := candidate.get_slice(":", 0)
+			if not topics.has(topic):
+				featured.append(candidate)
+				topics[topic] = true
+		for candidate in featured:
+			picked.erase(candidate)
+		picked = featured + picked
 	var used := {}
 	for chosen in picked:
 		var parts := chosen.split(":", true, 1)
@@ -111,7 +139,7 @@ func current() -> Dictionary:
 
 
 func item(base: String) -> Dictionary:
-	return by_base.get(base, {})
+	return by_base.get(base, quiz.records.get(base, {}))
 
 
 func finished() -> bool:
