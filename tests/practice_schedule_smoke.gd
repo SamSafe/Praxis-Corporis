@@ -99,6 +99,16 @@ func run() -> void:
 	check(store.save().is_empty(), "The same writer can save repeatedly")
 	check("changed elsewhere" in reread.save(), "A stale writer cannot overwrite progress")
 	check(reread.load_progress().is_empty() and reread.days == store.days, "The newer progress survives")
+	var portable := ProjectSettings.globalize_path(path + ".export.json")
+	check(store.export_progress(portable).is_empty() and not store.export_progress(portable).is_empty(), "Export never replaces another file")
+	check(DirAccess.make_dir_absolute(path + ".lock") == OK and store.save().is_empty(), "Abandoned empty lock recovered")
+	var owner := store.acquire(path + ".lock")
+	check(not owner.is_empty() and "locked" in store.save(), "Live writer stays protected")
+	DirAccess.remove_absolute(owner)
+	DirAccess.remove_absolute(path + ".lock")
+	store.days += 3
+	check(store.replace_progress(portable).is_empty() and store.days == reread.days, "Portable progress imports")
+	check(not store.replace_progress(portable + ".invalid").is_empty() and store.days == reread.days, "Failed import leaves progress intact")
 	for key in reread.items["find:anatomy.aorta|aorta"]:
 		check(reread.items["find:anatomy.aorta|aorta"][key] is int, "Read values are whole numbers: " + key)
 
@@ -113,7 +123,7 @@ func run() -> void:
 	var damaged := Store.new()
 	damaged.path = path
 	var notice := damaged.load_progress()
-	check("could not be read" in notice and damaged.items.is_empty(), "An unreadable file gives a notice and an empty start")
+	check("Recovered" in notice and damaged.items == store.items, "A damaged file recovers the last good backup")
 	check(FileAccess.file_exists(path + ".unreadable") and FileAccess.get_file_as_string(path + ".unreadable") == "{not json", "The unreadable file is kept as a copy")
 	damaged.items["name:anatomy.aorta|aorta"] = Schedule.new_entry()
 	check(damaged.save().is_empty() and Store.valid(JSON.parse_string(FileAccess.get_file_as_string(path))), "Progress saves again after the copy is kept")
@@ -122,7 +132,7 @@ func run() -> void:
 	memory.persist = false
 	memory.items["x"] = Schedule.new_entry()
 	check(memory.save().is_empty() and not FileAccess.file_exists(path + ".never"), "In-memory progress writes nothing")
-	for file in [path, path + ".unreadable"]:
+	for file in [path, path + ".unreadable", path + ".bak", portable]:
 		DirAccess.remove_absolute(file)
 
 	if failures == 0:
