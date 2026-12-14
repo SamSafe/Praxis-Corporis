@@ -71,7 +71,9 @@ Unreviewed medical material stays in private drafts.
 Practice includes Find it, Name it, atlas labels, study and condition quizzes,
 circulation steps, mixed rounds, due-only review and local achievements.
 See [the current scope](PRACTICE_MODE.md) and [ADR 0010](decisions/0010-practice-quizzes.md).
-Multi-select condition cases and tracing a full route on the model remain future work.
+Adaptive rounds, timed exams, clinical vignettes, multi-select anatomy, pathway
+tracing, challenge medals and the mastery overlay are available in the prototype.
+See [ADR 0011](decisions/0011-practice-learning.md).
 
 ## Stage 5 — Private pilot
 

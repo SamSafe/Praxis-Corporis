@@ -18,6 +18,7 @@ or completed asset/performance/medical validation.
 | [0008](0008-model-first-interface.md) | Accepted | Model-first interface: full-width model, contextual controls. |
 | [0009](0009-practice-mode.md) | Accepted | Practice mode over exploration: spaced review on the 3D model, local progress. |
 | [0010](0010-practice-quizzes.md) | Accepted | Catalogue quizzes, atlas labels and local achievements. |
+| [0011](0011-practice-learning.md) | Accepted | Adaptive study, timed exams, guided traces and progress recovery. |
 
 Use [0000-template.md](0000-template.md) for additional significant decisions.
 Supersede accepted records rather than silently reversing them. The working documents

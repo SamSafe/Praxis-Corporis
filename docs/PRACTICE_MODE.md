@@ -2,9 +2,10 @@
 
 ## Available now
 
-Choose a topic and 5, 10 or 20 questions. The setup bar shows how much of that
-topic you have attempted. During a round it tracks answered prompts, including
-one retry per miss. **Due only** restricts a session to scheduled reviews.
+Choose a topic and up to 5, 10 or 20 questions. Traces and challenges have their
+own lengths. The setup bar shows how much of that topic you have attempted.
+During a round it tracks answered prompts, including one retry per miss outside
+exams. **Due only** restricts ordinary rounds to scheduled reviews.
 
 | Topic | What you do |
 | --- | --- |
@@ -14,10 +15,36 @@ one retry per miss. **Due only** restricts a session to scheduled reviews.
 | Conditions | Match a draft summary to one of four conditions, then read its location. All 282 conditions are included. |
 | Circulation | Choose a possible next step. Both lung branches are covered across 18 transitions. |
 | Mixed quiz | Combine the three text topics. Fresh rounds sample each available topic before filling the remaining places. |
+| Linked anatomy | Select all structures in the condition's explicit study list. All 282 conditions are available. The 73 with several linked structures require more than one selection. |
+| Clinical cases | Match one of 12 fictional vignettes to a draft condition. After answering, open **Compare anatomy and sources** to read the normal function, condition and depiction limits. |
+| Trace circulation | Choose a lung and follow the circuit from the vena cava back to the start. |
+| Trace vision or motor pathway | Work through the visual or lateral corticospinal pathway in order. Follow the trail and identify the next step. |
 
 The text quizzes work from any reference. After answering, the model highlights
 explicitly mapped anatomy where available. Missing mappings get a text-only
 notice. A condition highlight identifies a reference location only.
+
+### Choosing a round
+
+Use the system selector to focus on one of 11 study groups. **Weak spots**
+prioritizes previously missed questions by error rate and review level. Beginner
+offers two answers, Standard four and Advanced a typed answer where applicable.
+Linked anatomy uses two, three or four distractors. Find it remains a 3D task.
+Typed answers accept listed synonyms, common acronyms and one small spelling
+error in a longer word. Numbers, side and short terms need closer matches.
+
+**Timed exam** gives the round a shared budget of 30 seconds per question.
+Scores and solutions appear at the end. An unanswered question counts against
+the exam score but leaves its spaced review schedule unchanged.
+
+**Mastery map** uses grey for unseen parts, orange for boxes 1–2, blue for
+boxes 3–4 and green for box 5. It uses the highest available stage among the
+mapped Find, Name, atlas and card questions. **Attempted only** fades unseen
+parts. Click a solid part for a one-question review. The 11 percentages measure
+study cards alone, as the sum of box levels divided by five times the number
+of cards in that system. This is a study indicator, not a competency rating.
+
+### Achievements and history
 
 Correct first attempts earn 10 XP. Each 100 XP adds a level. Answer ten distinct
 questions in a local calendar day to meet the daily goal. Open **Badges** to see
@@ -25,13 +52,28 @@ First steps, Explorer, Spotter, Cartographer, Scholar, Casebook and Full circuit
 Progress comes from the same saved history as spaced review. Repeated correct
 reviews earn XP, but each distinct question counts once toward topic badges.
 
+Three further medals require at least 80% on a challenge. Daily rounds cover five
+systems. Weekly rounds cover all eleven and reset on Monday. Milestones grow from
+four systems at level one to all eleven. Each challenge uses a repeatable selection
+for the local day, week or level. **History** shows the last ten completed rounds
+and personal bests for matching topic, mode, difficulty and length. The file keeps
+365 rounds. Challenge medals and bests derive from that rolling history.
+
+### Local data
+
+Export to a new JSON file. Import previews the counts and asks before replacing
+progress. **Restore backup** uses the last readable version saved before a write.
+A missing or corrupt main file automatically loads a readable backup if available.
+The original unreadable file is copied aside before saving can resume.
+
 If another instance saved first, the stale session shows an unsaved-answer
 warning. End and reopen Practice to load the newer file. Concurrent edits are
-not merged. A crash during the brief save may leave a `practice.json.lock`
-directory. Only remove an abandoned lock after closing every instance.
+not merged. The next save reclaims an empty legacy lock or a lock whose owner
+has exited. Live writers retain their locks.
 
-See [ADR 0010](decisions/0010-practice-quizzes.md). The original design below
-includes future work such as typed answers, multi-select cases and route tracing.
+See [ADR 0011](decisions/0011-practice-learning.md) and the
+[source review](audit/PRACTICE_REVIEW.md). The original proposal below records
+the design history. The section above describes what is available now.
 
 ## Original design
 

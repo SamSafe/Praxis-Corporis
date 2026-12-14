@@ -403,7 +403,9 @@ clipboard acceptance remains part of the private device trial.
 
 **Practice** in the top bar opens [3D challenges and quizzes](PRACTICE_MODE.md).
 Pick 5, 10 or 20 questions. Select **Due only** to stop when scheduled reviews run out.
-**Badges** shows seven achievements, including the progress needed for each locked badge.
+**Badges** shows ten achievements, including the progress needed for each locked badge.
+Use **Weak spots** for previous misses or **Timed exam** for delayed feedback.
+Guided traces and challenges set their own lengths.
 
 - **Entering:** exploring controls, panels and surface labels are put aside, and the
   setup shows question counts for the selected topic. Each 3D session asks once per
@@ -441,6 +443,9 @@ Pick 5, 10 or 20 questions. Select **Due only** to stop when scheduled reviews r
   a part such as the diaphragmatic surface of the liver counts as muscle and fades over
   an organ to find.
 
+`tests\practice_learning_smoke.gd` checks exam timing, adaptive review, pathways,
+cases, achievements and the mastery map. `tests\practice_references_smoke.gd`
+loads all eight prepared references and checks restoration after practice.
 `tests\practice_quiz_smoke.gd` checks atlas coverage, question choices, retries,
 XP, mixed rounds and due-only review.
 `tests\practice_schedule_smoke.gd` checks spacing and progress file conflicts.
