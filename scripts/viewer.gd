@@ -160,6 +160,7 @@ var selection_actions: VBoxContainer
 # and restored on exit.
 var practice_button: Button
 var practice_panel: PanelContainer
+var practice_hub := preload("res://scripts/practice_hub.gd").new()
 var practice_title: Label
 var practice_prompt: Label
 var practice_choices: HFlowContainer
@@ -4129,7 +4130,7 @@ func build_practice_panel(center: Container) -> void:
 	practice_setup.add_theme_constant_override("h_separation", 12)
 	layout.add_child(practice_setup)
 	practice_deck = OptionButton.new()
-	for deck in PracticeQuiz.DECKS:
+	for deck in PracticeQuiz.DECKS + practice_hub.Learning.EXTRA:
 		practice_deck.add_item(deck)
 	UiAccessibility.describe(practice_deck, "Practice topic")
 	practice_setup.add_child(practice_deck)
@@ -4153,7 +4154,9 @@ func build_practice_panel(center: Container) -> void:
 	practice_deck.item_selected.connect(func(_i: int): show_practice_setup(practice_store.notice))
 	for check in [practice_find_check, practice_name_check, practice_due]:
 		check.toggled.connect(func(_on: bool): show_practice_setup(practice_store.notice))
-	practice_badges = make_button("Badges", toggle_practice_badges, practice_setup)
+	add_child(practice_hub)
+	practice_hub.build(self, layout, top)
+	practice_badges = make_button("Badges", toggle_practice_badges, practice_hub.tools)
 	practice_badges.toggle_mode = true
 	practice_rewards = make_label("", 14, UI_ACCENT)
 	practice_rewards.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
@@ -4175,6 +4178,8 @@ func build_practice_panel(center: Container) -> void:
 	practice_start_button.theme_type_variation = "PrimaryButton"
 	practice_next_button = make_button("Next", practice_next, actions, "Go to the next prompt. Enter.")
 	practice_next_button.theme_type_variation = "PrimaryButton"
+	practice_hub.compare = make_button("Compare anatomy and sources", practice_hub.show_comparison, actions)
+	practice_hub.compare.hide()
 	var note := make_label("Draft · not reviewed · for study only", 12, UI_FAINT)
 	note.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 	note.size_flags_vertical = Control.SIZE_SHRINK_CENTER
@@ -4225,6 +4230,12 @@ func practice_types() -> Array[String]:
 
 func toggle_practice_badges() -> void:
 	var stats := PracticeQuiz.progress(practice_store.items, PracticeSchedule.today())
+	var medals := ["Daily challenge", "Weekly challenge", "Milestone"]
+	for challenge in medals:
+		if practice_store.history.any(func(row): return row.mode.begins_with(challenge) and row.score * 5 >= row.total * 4):
+			stats.badges.append(challenge)
+		else:
+			stats.goals.append(challenge + "\nScore 80%")
 	practice_badges.text = "Badges · %d/%d" % [stats.badges.size(), stats.badges.size() + stats.goals.size()]
 	practice_rewards.visible = true
 	practice_rewards.text = "Level %d   ·   %d XP   ·   Daily goal %d/10   ·   %d %s practised" % [1 + int(stats.xp / 100), stats.xp, mini(stats.today, 10), practice_store.days, "day" if practice_store.days == 1 else "days"]
@@ -4238,9 +4249,17 @@ func toggle_practice_badges() -> void:
 		var earned: bool = badge in stats.badges
 		var tile := PanelContainer.new()
 		tile.add_theme_stylebox_override("panel", panel_style(UI_ACCENT_SOFT if earned else UI_RAISED, UI_ACCENT if earned else UI_LINE))
-		var label := make_label(badge + "\nUnlocked" if earned else badge, 13, UI_TEXT if earned else UI_BODY)
+		var stack := VBoxContainer.new()
+		tile.add_child(stack)
+		var medal := preload("res://scripts/practice_medal.gd").new()
+		var names := ["First steps", "Explorer", "Spotter", "Cartographer", "Scholar", "Casebook", "Full circuit"] + medals
+		var index := names.find(badge.get_slice("\n", 0))
+		var rank: int = [0, 1, 1, 2, 2, 2, 3, 0, 2, 3][index]
+		medal.configure(index, earned, rank)
+		stack.add_child(medal)
+		var label := make_label((badge + "\nUnlocked" if earned else badge) + "\n" + medal.TIERS[rank], 13, UI_TEXT if earned else UI_BODY)
 		label.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
-		tile.add_child(label)
+		stack.add_child(label)
 		practice_gallery.add_child(tile)
 
 
@@ -4252,11 +4271,10 @@ func show_practice_setup(notice: String = "") -> void:
 	practice_next_button.visible = false
 	clear_practice_choices()
 	var day := PracticeSchedule.today()
-	var deck: String = PracticeQuiz.KINDS[practice_deck.selected]
-	practice_find_check.visible = deck.is_empty()
-	practice_name_check.visible = deck.is_empty()
+	practice_hub.configure()
+	var deck := practice_hub.deck()
 	var entries := practice_store.items
-	var candidates := practice_session.candidates_for(practice_types(), deck, entries, day, false)
+	var candidates := practice_hub.candidates(day)
 	var due := 0
 	var fresh := 0
 	for key in candidates:
@@ -4264,11 +4282,11 @@ func show_practice_setup(notice: String = "") -> void:
 			fresh += 1
 		elif PracticeSchedule.is_due(entries[key], day):
 			due += 1
-	practice_title.text = "Practice · " + (str(model.body.get("short_label", model.body.label)) if deck in ["", "atlas"] else "All references")
+	practice_title.text = "Practice · " + (str(model.body.get("short_label", model.body.label)) if deck in ["", "atlas"] and practice_deck.visible else "All references")
 	practice_prompt.text = "%d questions   ·   %d due   ·   %d new" % [candidates.size(), due, fresh]
 	practice_meter.max_value = maxi(candidates.size(), 1)
 	practice_meter.value = candidates.size() - fresh
-	practice_start_button.disabled = candidates.is_empty() or (practice_due.button_pressed and due == 0)
+	practice_start_button.disabled = candidates.is_empty() or (practice_due.visible and practice_due.button_pressed and due == 0)
 	toggle_practice_badges()
 	var hints := [
 		"Click a named part or identify a highlight. Hard-to-reach parts switch to a naming question.",
@@ -4278,12 +4296,18 @@ func show_practice_setup(notice: String = "") -> void:
 		"Choose the next step in the heart and lung circulation route.",
 		"Mix study cards, conditions and circulation in one round."
 	]
-	var hint: String = hints[practice_deck.selected]
+	var hint := practice_hub.hint()
+	if hint.is_empty():
+		hint = hints[practice_deck.selected]
 	if candidates.is_empty():
 		hint = "Choose Find it or Name it." if practice_types().is_empty() and deck.is_empty() else "No eligible parts here. Choose a different topic."
-	elif practice_due.button_pressed and due == 0:
+		if practice_hub.mode.selected == 1:
+			hint = "No missed questions here yet. Try another topic or switch to Practice."
+	elif practice_due.visible and practice_due.button_pressed and due == 0:
 		hint = "Caught up! Clear Due only to practise more."
-	practice_feedback.text = (notice + "\n" if not notice.is_empty() else "") + hint + "\nEarn 10 XP per correct first attempt. Missed questions return for one retry."
+	practice_feedback.text = (notice + "\n" if not notice.is_empty() else "") + hint
+	if practice_hub.mode.selected != 2:
+		practice_feedback.text += "\nEarn 10 XP per correct first attempt. Missed questions return for one retry."
 	context.text = "Practice"
 	status.text = "Practice · your exploration comes back when you end practice"
 	var focused := get_viewport().gui_get_focus_owner()
@@ -4291,11 +4315,13 @@ func show_practice_setup(notice: String = "") -> void:
 		practice_start_button.grab_focus()
 
 
-func start_practice_session() -> void:
+func start_practice_session(direct: Array[String] = []) -> void:
 	if not practice_active:
 		return
 	practice_day = PracticeSchedule.today()
-	practice_session.start(practice_store.items, practice_types(), practice_day, practice_length.get_selected_id(), PracticeQuiz.KINDS[practice_deck.selected], practice_due.button_pressed)
+	if not practice_hub.start(practice_day, direct):
+		practice_feedback.text = "No questions available with these filters."
+		return
 	practice_rewards.visible = false
 	practice_gallery.visible = false
 	if practice_session.finished():
@@ -4425,6 +4451,7 @@ func practice_screen_extent(item: Dictionary) -> float:
 
 
 func show_practice_prompt() -> void:
+	practice_hub.compare.hide()
 	var prompt: Dictionary = practice_session.current()
 	var item: Dictionary = practice_session.item(prompt.base)
 	practice_meter.max_value = practice_session.prompts.size()
@@ -4475,12 +4502,12 @@ func show_practice_prompt() -> void:
 		model.set_practice_mask({})
 		practice_front_view()
 		orbit.focus(model.bounds_for("anatomy.body"))
-		practice_prompt.text = practice_session.quiz.question(prompt.base)
+		if prompt.type not in ["case", "nerve", "vignette"]:
+			practice_prompt.text = practice_session.quiz.question(prompt.base)
 	if prompt.type != "find":
-		var options := practice_session.make_choices(prompt.base) if prompt.type == "name" else practice_session.quiz.options(prompt.base, practice_session.rng)
-		for base in options:
-			var choice := make_button(practice_session.item(base).label, practice_choose.bind(base), practice_choices)
-			choice.set_meta("practice_base", base)
+		practice_hub.make_answers(prompt)
+	if practice_session.exam:
+		practice_title.text = "Exam · %d of %d" % [practice_session.index + 1, practice_session.prompts.size()]
 	context.text = "Practice"
 	status.text = "Practice · %s" % ("find the named part" if prompt.type == "find" else "choose an answer")
 	if prompt.type != "find" and practice_choices.get_child_count() > 0:
@@ -4490,6 +4517,9 @@ func show_practice_prompt() -> void:
 
 
 func practice_click(position: Vector2) -> void:
+	if practice_setup.visible and practice_hub.map.button_pressed:
+		practice_hub.pick(position)
+		return
 	var prompt: Dictionary = practice_session.current()
 	if practice_setup.visible or practice_answered or prompt.is_empty() or prompt.type != "find":
 		return
@@ -4499,6 +4529,10 @@ func practice_click(position: Vector2) -> void:
 		return
 	var mesh := int(hit.collider.get_meta("mesh_index"))
 	var correct := practice_session.found(mesh)
+	if practice_session.exam:
+		prompt.given = model.label_for_node(mesh)
+		practice_answer(correct, "")
+		return
 	var item: Dictionary = practice_session.item(prompt.base)
 	# Read the clicked part before the answer's tint fades (and so unpicks) the rest.
 	var clicked_id: String = "" if correct else model.pick(orbit.camera, position)
@@ -4514,6 +4548,10 @@ func practice_choose(base: String) -> void:
 	if practice_setup.visible or practice_answered or prompt.is_empty() or prompt.type == "find":
 		return
 	var correct: bool = base == prompt.base
+	if practice_session.exam:
+		prompt.given = practice_session.item(base).label
+		practice_answer(correct, "")
+		return
 	for child in practice_choices.get_children():
 		var button := child as Button
 		button.disabled = true
@@ -4531,9 +4569,13 @@ func practice_reveal(prompt: Dictionary) -> String:
 	var parts: PackedStringArray = prompt.base.split("|")
 	var ids: Array[String] = []
 	match prompt.type:
+		"case":
+			return practice_hub.reveal_case(prompt.base)
+		"nerve":
+			ids = study_content.structure_ids(practice_session.item(prompt.base).card, model.structures)
 		"card":
 			ids = study_content.structure_ids(parts[1], model.structures)
-		"condition":
+		"condition", "vignette":
 			var focus: String = study_content.condition(parts[1]).focus_id
 			ids = study_content.structure_ids(focus, model.structures)
 		"route":
@@ -4551,10 +4593,15 @@ func practice_reveal(prompt: Dictionary) -> String:
 	for id in ids:
 		bounds = bounds.merge(model.bounds_for(id))
 	orbit.focus(bounds.grow(clampf(bounds.size.length() * 0.6, 0.03, 0.15)))
-	return "Reference location only · disease is not shown." if prompt.type == "condition" else "Related anatomy highlighted."
+	return "Reference location only · disease is not shown." if prompt.type in ["condition", "vignette"] else "Related anatomy highlighted."
 
 
 func practice_answer(correct: bool, wrong_text: String) -> void:
+	if not practice_active or practice_setup.visible or practice_answered or practice_session.finished():
+		return
+	if practice_session.exam and Time.get_ticks_msec() >= practice_hub.deadline:
+		practice_hub._process(0)
+		return
 	practice_answered = true
 	practice_meter.value = practice_session.index + 1
 	practice_day = PracticeSchedule.today()
@@ -4569,11 +4616,25 @@ func practice_answer(correct: bool, wrong_text: String) -> void:
 		practice_store.days += 1
 		practice_store.last_day = practice_day
 	var save_error := practice_store.save()
+	if practice_session.exam:
+		var verdict: String = "Correct" if correct else "Your answer · %s    Answer" % prompt.get("given", "Skipped")
+		practice_hub.answer_log.append("%d. %s · %s" % [practice_session.index + 1, verdict, prompt.get("solution", item.label)])
+		practice_next()
+		if not save_error.is_empty():
+			practice_feedback.text += "\n" + save_error
+		return
 	var lines: Array[String] = []
 	lines.append(("Correct · %s." % item.label) if correct else wrong_text)
 	var overview := str(item.get("explanation", study_content.card(item.card).get("overview", ""))).strip_edges()
 	if not overview.is_empty():
 		lines.append(overview)
+	if prompt.type in ["condition", "case", "vignette"]:
+		practice_hub.compare.show()
+		var id: String = prompt.base if prompt.type == "case" else prompt.base.get_slice("|", 1)
+		var condition := study_content.condition(id)
+		var card := study_content.card(condition.focus_id)
+		if not card.is_empty():
+			lines.append("Normal function · " + str(card.function))
 	var reveal := practice_reveal(prompt)
 	if not reveal.is_empty():
 		lines.append(reveal)
@@ -4606,6 +4667,8 @@ func practice_next() -> void:
 
 
 func show_practice_summary() -> void:
+	var extra := practice_hub.complete(PracticeSchedule.today())
+	practice_answered = false
 	clear_practice_choices()
 	toggle_practice_badges()
 	model.set_related([] as Array[String])
@@ -4616,12 +4679,12 @@ func show_practice_summary() -> void:
 	practice_start_button.disabled = false
 	practice_start_button.text = "Practise again"
 	practice_setup.visible = true
-	if practice_due.button_pressed:
-		var due := practice_session.candidates_for(practice_types(), PracticeQuiz.KINDS[practice_deck.selected], practice_store.items, practice_day, true)
+	if practice_due.visible and practice_due.button_pressed:
+		var due := practice_hub.candidates(practice_day)
 		if due.is_empty():
 			practice_start_button.disabled = true
 			practice_start_button.text = "Caught up"
-	var first := practice_session.first_attempts()
+	var first := practice_session.prompts.size() if practice_session.exam else practice_session.first_attempts()
 	practice_title.text = "Practice · session complete"
 	practice_prompt.text = "%d of %d right first time · best streak %d" % [practice_session.score, first, practice_session.best_streak]
 	var revisit: Array[String] = []
@@ -4637,6 +4700,8 @@ func show_practice_summary() -> void:
 			tomorrow += 1
 	var lines: Array[String] = []
 	lines.append("+%d XP this round." % (practice_session.score * 10))
+	if not extra.is_empty():
+		lines.append(extra)
 	if not revisit.is_empty():
 		lines.append("To revisit: %s." % ", ".join(revisit))
 	lines.append("%d due tomorrow · practised %d %s in a row." % [tomorrow, practice_store.streak, "day" if practice_store.streak == 1 else "days"])
@@ -4655,6 +4720,9 @@ func end_practice() -> void:
 	if not practice_active:
 		return
 	practice_active = false
+	practice_hub.stop_clock()
+	practice_hub.clear_map()
+	practice_session.exam = false
 	practice_session.prompts.clear()
 	refresh_input_hint()
 	practice_answered = false

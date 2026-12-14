@@ -89,14 +89,31 @@ func capture() -> void:
 	viewer.practice_badges.button_pressed = true
 	viewer.toggle_practice_badges()
 	await save_image("06-badges")
-	for deck in [1, 2, 3, 4]:
+	viewer.practice_badges.button_pressed = false
+	var hub = viewer.practice_hub
+	hub.map.button_pressed = true
+	hub.refresh()
+	await save_image("06-mastery")
+	hub.show_history()
+	await save_image("06-history")
+	for deck in [1, 2, 3, 4, 6, 7, 8, 9, 10]:
 		viewer.practice_deck.select(deck)
 		viewer.show_practice_setup()
 		viewer.start_practice_session()
 		await save_image("06-quiz-" + str(deck))
-		viewer.practice_choose(session.current().base)
+		if deck == 6:
+			hub.submit_case()
+		else:
+			viewer.practice_choose(session.current().base)
 		await save_image("06-answer-" + str(deck))
+	viewer.practice_deck.select(2)
+	hub.level.select(2)
+	hub.mode.select(2)
+	viewer.show_practice_setup()
+	viewer.start_practice_session()
+	await save_image("06-exam")
 	await viewer.end_practice()
 	await save_image("07-restored")
 	DirAccess.remove_absolute(viewer.practice_store.path)
+	DirAccess.remove_absolute(viewer.practice_store.path + ".bak")
 	quit()

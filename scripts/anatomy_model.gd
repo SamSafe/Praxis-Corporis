@@ -40,6 +40,7 @@ var isolated_meshes: Dictionary = {}
 # never in undo history, and cleared with the body.
 var related_ids: Array[String] = []
 var related_meshes: Dictionary = {}
+var mastery_colors: Dictionary = {} # Transient practice overlay, keyed by mesh index.
 var selected_meshes: Dictionary = {}
 # Practice mode (ADR 0009): while set, visible anatomy outside these meshes is drawn faded
 # and becomes click-through. Display only, like the related tint.
@@ -519,6 +520,7 @@ func clear_body() -> void:
 	isolated_meshes.clear()
 	related_ids.clear()
 	related_meshes.clear()
+	mastery_colors.clear()
 	selected_meshes.clear()
 	practice_meshes.clear()
 	body = {}
@@ -681,7 +683,12 @@ func refresh_appearance() -> void:
 			# At 14% opacity, lighting at the vertices looks the same and costs far less.
 			material.shading_mode = BaseMaterial3D.SHADING_MODE_PER_VERTEX if visibility == "faded" else BaseMaterial3D.SHADING_MODE_PER_PIXEL
 			material.emission_enabled = is_highlighted or is_related
-			if is_related:
+			if not mastery_colors.is_empty():
+				var tone: Color = mastery_colors.get(index, Color("53657b"))
+				material.albedo_color = Color(tone.r, tone.g, tone.b, material.albedo_color.a)
+				material.emission_enabled = true
+				material.emission = tone * 0.25
+			elif is_related:
 				# Structures a condition names: a cool tint, distinct from the warm selection.
 				var cool := material.albedo_color.lerp(Color(0.3, 0.78, 0.74), 0.6)
 				material.albedo_color = Color(cool.r, cool.g, cool.b, material.albedo_color.a)

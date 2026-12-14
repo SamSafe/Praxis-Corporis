@@ -70,6 +70,7 @@ func run() -> void:
 			await viewer.switch_body(body)
 		await check_body(viewer, body)
 	DirAccess.remove_absolute(path)
+	DirAccess.remove_absolute(path + ".bak")
 	if failures == 0:
 		print("PASS practice mode")
 	quit(1 if failures else 0)

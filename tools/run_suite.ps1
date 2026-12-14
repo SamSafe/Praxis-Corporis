@@ -48,6 +48,8 @@ try {
             $p.Kill(); $p.WaitForExit(); $code = 124
         } else { $code = $p.ExitCode }
         if (Test-Path "$log.err") { Get-Content "$log.err" | Add-Content $log; Remove-Item "$log.err" }
+        # Godot can exit successfully after a runtime error in a signal callback.
+        if ($code -eq 0 -and (Select-String -LiteralPath $log -Pattern '^SCRIPT ERROR:' -Quiet)) { $code = 1 }
         $seconds = [int]((Get-Date) - $started).TotalSeconds
         Add-Content $summary "$code $name" -Encoding utf8
         Write-Host ("{0,-4} {1} ({2}s)" -f $code, $name, $seconds)

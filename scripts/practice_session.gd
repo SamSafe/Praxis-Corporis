@@ -4,6 +4,8 @@ extends RefCounted
 const Schedule = preload("res://scripts/practice_schedule.gd")
 const Quiz = preload("res://scripts/practice_quiz.gd")
 var quiz := Quiz.new()
+var learning := preload("res://scripts/practice_learning.gd").new()
+var exam := false
 
 const TYPES := ["find", "name"]
 const MAX_MESHES := 40 # Larger groups (a whole system) are not one thing to find or name.
@@ -74,6 +76,7 @@ func build_pool(model: Node3D, content: RefCounted) -> void:
 		group.center = bounds.get_center()
 		pool.append(group)
 		by_base[base] = group
+	learning.build(self, model, content)
 
 
 static func key(type: String, base: String) -> String:
@@ -96,19 +99,19 @@ func candidates_for(types: Array, deck: String, entries: Dictionary, day: int, d
 	return candidates
 
 
-func start(entries: Dictionary, types: Array, day: int, size: int = Schedule.SESSION_SIZE, deck: String = "", due_only: bool = false) -> void:
+func start(entries: Dictionary, types: Array, day: int, size: int = Schedule.SESSION_SIZE, deck: String = "", due_only: bool = false, selected: Array[String] = [], ordered: bool = false) -> void:
 	prompts.clear()
 	results.clear()
 	index = 0
 	score = 0
 	streak = 0
 	best_streak = 0
-	var candidates := candidates_for(types, deck, entries, day, due_only)
+	var candidates := selected if not selected.is_empty() else candidates_for(types, deck, entries, day, due_only)
 	# One prompt per item: never find and name the same part in one session.
-	var picked := Schedule.pick(entries, candidates, day, candidates.size(), rng)
+	var picked := candidates if ordered else Schedule.pick(entries, candidates, day, candidates.size(), rng)
 	# In a mixed round without due reviews, sample each topic before filling
 	# randomly. Otherwise the small circulation deck rarely gets a turn.
-	if deck == "mixed" and not picked.is_empty() and not entries.has(picked[0]):
+	if not ordered and deck == "mixed" and not picked.is_empty() and not entries.has(picked[0]):
 		var featured: Array[String] = []
 		var topics := {}
 		for candidate in picked:
@@ -131,7 +134,8 @@ func start(entries: Dictionary, types: Array, day: int, size: int = Schedule.SES
 		if prompts.size() >= size:
 			break
 	# Interleave reviews and new items.
-	Schedule.shuffle(prompts, rng)
+	if not ordered:
+		Schedule.shuffle(prompts, rng)
 
 
 func current() -> Dictionary:
@@ -205,7 +209,7 @@ func record(entries: Dictionary, correct: bool, day: int) -> Dictionary:
 	streak = streak + 1 if correct else 0
 	best_streak = maxi(best_streak, streak)
 	results.append({"key": prompt.key, "label": item(prompt.base).label, "type": prompt.type, "correct": correct, "retry": prompt.retry, "box": int(entry.get("box", -1))})
-	if not correct and not prompt.retry:
+	if not exam and not correct and not prompt.retry:
 		prompts.append({"type": prompt.type, "base": prompt.base, "key": prompt.key, "retry": true})
 	return entry
 
